@@ -4,8 +4,7 @@
  * 由 GitHub Actions 在境外机器上运行，把 TMDB 数据固化成 JSON，
  * 前端再通过 jsDelivr 拉取这份 JSON —— 全程不直连 TMDB。
  *
- * 运行：TMDB_KEY=你的key node scripts/fetch-tmdb.js
- * 输出：data/tmdb-snapshot.json
+ * 每部片额外请求一次 /videos，取官方 YouTube 预告片 ID 存进 yt 字段。
  */
 
 const fs = require('fs');
@@ -35,7 +34,6 @@ const LANG_REGION = {
   da: '丹麦', sv: '瑞典', no: '挪威', pt: '葡萄牙', tr: '土耳其'
 };
 
-// 海报缺失时的兜底图（按类型分配，避免整片空白）
 const POSTER = {
   剧情: 'https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/BZ87bXJ1gojhoGxZypQcvZ4SnZe',
   爱情: 'https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SRZYb13yEoJosWxACTDcy9O6nyh',
@@ -63,13 +61,40 @@ async function api(pathname, params) {
   return r.json();
 }
 
+function pickTrailer(list) {
+  const vids = (list || []).filter(v => v && v.site === 'YouTube' && v.key);
+  if (!vids.length) return '';
+  const score = v => {
+    let s = 0;
+    if (v.type === 'Trailer') s += 100;
+    else if (v.type === 'Teaser') s += 60;
+    else s += 20;
+    if (v.official) s += 30;
+    if (v.iso_639_1 === 'zh') s += 25;
+    else if (v.iso_639_1 === 'en') s += 10;
+    return s;
+  };
+  vids.sort((a, b) => score(b) - score(a));
+  return vids[0].key;
+}
+
+async function fetchTrailer(f) {
+  const kind = f.kind === '剧集' ? '/tv/' : '/movie/';
+  try {
+    const d = await api(kind + f.tmdbId + '/videos', {});
+    return pickTrailer(d.results);
+  } catch (e) {
+    return '';
+  }
+}
+
 function mapItem(m, i, isTv) {
   const raw = isTv ? (m.name || m.original_name || '未命名') : (m.title || m.original_title || '未命名');
   const orig = isTv ? (m.original_name || '') : (m.original_title || '');
   const date = isTv ? (m.first_air_date || '') : (m.release_date || '');
   const year = date ? Number(date.slice(0, 4)) : new Date().getFullYear();
   const genres = (m.genre_ids || []).map(id => GENRE[id]).filter(Boolean);
-  if (!genres.length) genres.push(isTv ? '剧情' : '剧情');
+  if (!genres.length) genres.push('剧情');
   const lang = m.original_language || 'en';
   const popularity = Number(m.popularity || 0);
   const vote = Number(m.vote_average || 0);
@@ -95,6 +120,8 @@ function mapItem(m, i, isTv) {
       ? 'https://image.tmdb.org/t/p/w500' + m.poster_path
       : (POSTER[genres[0]] || POSTER_DEFAULT),
     videoSrc: '',
+    yt: '',
+    bili: '',
     vip: popularity > 120,
     status: 'published',
     heat: Math.max(100, Math.round(popularity * 10)),
@@ -135,6 +162,19 @@ function mapItem(m, i, isTv) {
     process.exit(1);
   }
 
+  let cursor = 0;
+  let hit = 0;
+  async function worker() {
+    while (cursor < films.length) {
+      const f = films[cursor++];
+      const key = await fetchTrailer(f);
+      if (key) { f.yt = key; hit++; }
+      await new Promise(r => setTimeout(r, 40));
+    }
+  }
+  await Promise.all([worker(), worker(), worker(), worker(), worker()]);
+  console.log('[ok] 预告片命中 ' + hit + '/' + films.length);
+
   const now = Date.now();
   films.forEach((f, i) => { f.createdAt = now - i * 60000; });
 
@@ -143,6 +183,7 @@ function mapItem(m, i, isTv) {
     source: 'tmdb',
     lang: LANG,
     count: films.length,
+    trailers: hit,
     films: films
   };
 
