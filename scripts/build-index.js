@@ -114,6 +114,31 @@ async function scanYear(y) {
   await sleep(60);
 }
 
+async function scanChinese() {
+  // 华语片单独扫一遍：年份循环按 popularity 排序，国产片通常挤不进前几页
+  const tasks = [];
+  for (let i = 1; i <= 40; i++) {
+    tasks.push(['/discover/movie', { with_original_language: 'zh', sort_by: 'popularity.desc', 'vote_count.gte': 5, include_adult: 'false', page: i }, 'm']);
+    tasks.push(['/discover/tv', { with_original_language: 'zh', sort_by: 'popularity.desc', 'vote_count.gte': 5, include_adult: 'false', page: i }, 't']);
+  }
+  for (let i = 1; i <= 20; i++) {
+    tasks.push(['/discover/movie', { with_original_language: 'zh', sort_by: 'vote_average.desc', 'vote_count.gte': 50, include_adult: 'false', page: i }, 'm']);
+    tasks.push(['/discover/tv', { with_original_language: 'zh', sort_by: 'vote_average.desc', 'vote_count.gte': 50, include_adult: 'false', page: i }, 't']);
+  }
+  let c = 0;
+  async function worker() {
+    while (c < tasks.length) {
+      const t = tasks[c++];
+      await grab(t[0], t[1], t[2]);
+    }
+  }
+  const n = Math.min(CONC, tasks.length);
+  const pool = [];
+  for (let i = 0; i < n; i++) pool.push(worker());
+  await Promise.all(pool);
+  console.log('[.] 华语片补充完成，累计 ' + items.length + ' 条');
+}
+
 (async () => {
   const t0 = Date.now();
   console.log('[i] 扫描年份 ' + YEAR_FROM + ' - ' + YEAR_TO);
@@ -121,6 +146,7 @@ async function scanYear(y) {
     await scanYear(y);
     if ((YEAR_TO - y) % 20 === 0) console.log('[.] ' + y + ' 累计 ' + items.length + ' 条（请求 ' + reqs + '）');
   }
+  await scanChinese();
   if (items.length < 1000) {
     console.error('[x] 只抓到 ' + items.length + ' 条，异常，放弃写入');
     process.exit(1);
