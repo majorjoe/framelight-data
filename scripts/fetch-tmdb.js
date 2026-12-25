@@ -149,10 +149,17 @@ function mapItem(m, i, isTv) {
 }
 
 (async () => {
+  const MAX_FILMS = 130;
   const groups = [
     { path: '/trending/movie/week', tv: false, label: '本周热门电影' },
+    { path: '/movie/popular', tv: false, label: '热门电影 第 1 页', params: { page: '1' } },
+    { path: '/movie/popular', tv: false, label: '热门电影 第 2 页', params: { page: '2' } },
+    { path: '/movie/now_playing', tv: false, label: '正在上映' },
     { path: '/movie/top_rated', tv: false, label: '高分电影', params: { page: '1' } },
     { path: '/trending/tv/week', tv: true, label: '本周热门剧集' },
+    { path: '/tv/popular', tv: true, label: '热门剧集 第 1 页', params: { page: '1' } },
+    { path: '/tv/popular', tv: true, label: '热门剧集 第 2 页', params: { page: '2' } },
+    { path: '/tv/on_the_air', tv: true, label: '在播剧集' },
     { path: '/tv/top_rated', tv: true, label: '高分剧集', params: { page: '1' } }
   ];
 
@@ -180,6 +187,9 @@ function mapItem(m, i, isTv) {
     console.error('[x] 一条数据都没拿到，检查 Key 是否有效');
     process.exit(1);
   }
+
+  if (films.length > MAX_FILMS) films.length = MAX_FILMS;
+  console.log('[ok] 片库共 ' + films.length + ' 部（上限 ' + MAX_FILMS + '）');
 
   const stats = { ok: 0, empty: 0, fail: 0, errors: [] };
   let cursor = 0;
