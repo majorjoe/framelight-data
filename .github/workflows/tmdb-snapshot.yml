@@ -1,8 +1,9 @@
 name: TMDB 片库快照
 
-# 每天北京时间 04:00 自动抓取一次（cron 用 UTC，20:00 UTC = 次日 04:00 北京）
+# 每小时整点刷新片库快照；每天 20:00 UTC = 北京 04:00 额外重建全库搜索索引
 on:
   schedule:
+    - cron: '0 * * * *'
     - cron: '0 20 * * *'
   workflow_dispatch: {}   # 也可以在 Actions 页面手动点一下立即跑
 
@@ -28,20 +29,28 @@ jobs:
         run: node scripts/fetch-tmdb.js
 
       - name: 构建全库搜索索引
+        if: github.event.schedule == '0 20 * * *' || github.event_name == 'workflow_dispatch'
         env:
           TMDB_KEY: ${{ secrets.TMDB_KEY }}
           TMDB_LANG: zh-CN
           INDEX_YEAR_FROM: '1900'
         run: node scripts/build-index.js
 
+      - name: 写快照版本号
+        run: |
+          mkdir -p data
+          printf '{"at":"%s"}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" > data/version.json
+          cat data/version.json
+
       - name: 提交更新
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/tmdb-snapshot.json data/search-index.json
+          git add data/tmdb-snapshot.json data/version.json
+          if [ -f data/search-index.json ]; then git add data/search-index.json; fi
           if git diff --staged --quiet; then
             echo "快照没有变化，跳过提交"
           else
-            git commit -m "chore: 更新 TMDB 片库快照与搜索索引 $(date -u +%Y-%m-%d)"
+            git commit -m "chore: 更新 TMDB 片库快照 $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi
