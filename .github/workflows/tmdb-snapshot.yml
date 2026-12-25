@@ -1,0 +1,40 @@
+name: TMDB 片库快照
+
+# 每天北京时间 04:00 自动抓取一次（cron 用 UTC，20:00 UTC = 次日 04:00 北京）
+on:
+  schedule:
+    - cron: '0 20 * * *'
+  workflow_dispatch: {}   # 也可以在 Actions 页面手动点一下立即跑
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 抓取 TMDB 并生成快照
+        env:
+          TMDB_KEY: ${{ secrets.TMDB_KEY }}
+          TMDB_LANG: zh-CN
+        run: node scripts/fetch-tmdb.js
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tmdb-snapshot.json
+          if git diff --staged --quiet; then
+            echo "快照没有变化，跳过提交"
+          else
+            git commit -m "chore: 更新 TMDB 片库快照 $(date -u +%Y-%m-%d)"
+            git push
+          fi
