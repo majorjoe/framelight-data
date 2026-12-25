@@ -4,7 +4,8 @@
  * 由 GitHub Actions 在境外机器上运行，把 TMDB 数据固化成 JSON，
  * 前端再通过 jsDelivr 拉取这份 JSON —— 全程不直连 TMDB。
  *
- * 每部片额外请求一次 /videos，取官方 YouTube 预告片 ID 存进 yt 字段。
+ * 每部片额外请求 /videos，取官方 YouTube 预告片 ID 存进 yt 字段。
+ * 预告片标注多为英文（en-US），中文（zh-CN）仅作兜底，否则会大量漏检。
  */
 
 const fs = require('fs');
@@ -80,21 +81,28 @@ function pickTrailer(list) {
 
 async function fetchTrailer(f, stats) {
   const kind = f.kind === '剧集' ? '/tv/' : '/movie/';
-  for (let attempt = 0; attempt < 2; attempt++) {
-    try {
-      const d = await api(kind + f.tmdbId + '/videos', {});
-      const hit = pickTrailer(d.results);
-      if (hit) { stats.ok++; return hit; }
-      stats.empty++;
-      return '';
-    } catch (e) {
-      if (attempt === 1) {
-        stats.fail++;
-        if (stats.errors.length < 6) stats.errors.push(String((e && e.message) || e).slice(0, 90));
-        return '';
+  const langs = ['en-US', 'zh-CN'];
+  let lastErr = null;
+  for (let li = 0; li < langs.length; li++) {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const d = await api(kind + f.tmdbId + '/videos', { language: langs[li] });
+        const hit = pickTrailer(d.results);
+        if (hit) { stats.ok++; return hit; }
+        lastErr = null;
+        break;
+      } catch (e) {
+        lastErr = e;
+        if (attempt === 0) await new Promise(r => setTimeout(r, 300));
       }
-      await new Promise(r => setTimeout(r, 400));
     }
+    if (lastErr) continue;
+  }
+  if (lastErr) {
+    stats.fail++;
+    if (stats.errors.length < 6) stats.errors.push(String((lastErr && lastErr.message) || lastErr).slice(0, 90));
+  } else {
+    stats.empty++;
   }
   return '';
 }
