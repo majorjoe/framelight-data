@@ -62,7 +62,7 @@ async function api(pathname, params) {
 }
 
 function pickTrailer(list) {
-  const vids = (list || []).filter(v => v && v.site === 'YouTube' && v.key);
+  const vids = (list || []).filter(v => v && v.key && String(v.site || '').toLowerCase().indexOf('youtube') >= 0);
   if (!vids.length) return '';
   const score = v => {
     let s = 0;
@@ -78,14 +78,25 @@ function pickTrailer(list) {
   return vids[0].key;
 }
 
-async function fetchTrailer(f) {
+async function fetchTrailer(f, stats) {
   const kind = f.kind === '剧集' ? '/tv/' : '/movie/';
-  try {
-    const d = await api(kind + f.tmdbId + '/videos', {});
-    return pickTrailer(d.results);
-  } catch (e) {
-    return '';
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const d = await api(kind + f.tmdbId + '/videos', {});
+      const hit = pickTrailer(d.results);
+      if (hit) { stats.ok++; return hit; }
+      stats.empty++;
+      return '';
+    } catch (e) {
+      if (attempt === 1) {
+        stats.fail++;
+        if (stats.errors.length < 6) stats.errors.push(String((e && e.message) || e).slice(0, 90));
+        return '';
+      }
+      await new Promise(r => setTimeout(r, 400));
+    }
   }
+  return '';
 }
 
 function mapItem(m, i, isTv) {
@@ -162,18 +173,19 @@ function mapItem(m, i, isTv) {
     process.exit(1);
   }
 
+  const stats = { ok: 0, empty: 0, fail: 0, errors: [] };
   let cursor = 0;
-  let hit = 0;
   async function worker() {
     while (cursor < films.length) {
       const f = films[cursor++];
-      const key = await fetchTrailer(f);
-      if (key) { f.yt = key; hit++; }
-      await new Promise(r => setTimeout(r, 40));
+      const key = await fetchTrailer(f, stats);
+      if (key) f.yt = key;
+      await new Promise(r => setTimeout(r, 60));
     }
   }
-  await Promise.all([worker(), worker(), worker(), worker(), worker()]);
-  console.log('[ok] 预告片命中 ' + hit + '/' + films.length);
+  await Promise.all([worker(), worker()]);
+  console.log('[ok] 预告片 ok=' + stats.ok + ' empty=' + stats.empty + ' fail=' + stats.fail);
+  if (stats.errors.length) console.log('[warn] 样例错误: ' + stats.errors.join(' | '));
 
   const now = Date.now();
   films.forEach((f, i) => { f.createdAt = now - i * 60000; });
@@ -183,7 +195,8 @@ function mapItem(m, i, isTv) {
     source: 'tmdb',
     lang: LANG,
     count: films.length,
-    trailers: hit,
+    trailers: stats.ok,
+    trailerStats: stats,
     films: films
   };
 
