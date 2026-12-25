@@ -1,9 +1,15 @@
 {
- "exportedAt": "2026-12-25T20:15:28.166Z",
+ "exportedAt": "2026-12-25T20:17:15.685Z",
  "source": "tmdb",
  "lang": "zh-CN",
  "count": 80,
  "trailers": 7,
+ "trailerStats": {
+  "ok": 7,
+  "empty": 73,
+  "fail": 0,
+  "errors": []
+ },
  "films": [
   {
    "id": "snap_mv_1003596",
@@ -35,7 +41,7 @@
    "vip": true,
    "status": "published",
    "heat": 12042,
-   "createdAt": 1798229728166
+   "createdAt": 1798229835684
   },
   {
    "id": "snap_mv_1170608",
@@ -67,7 +73,7 @@
    "vip": true,
    "status": "published",
    "heat": 3446,
-   "createdAt": 1798229668166
+   "createdAt": 1798229775684
   },
   {
    "id": "snap_mv_1457866",
@@ -99,7 +105,7 @@
    "vip": true,
    "status": "published",
    "heat": 1795,
-   "createdAt": 1798229608166
+   "createdAt": 1798229715684
   },
   {
    "id": "snap_mv_940009",
@@ -131,7 +137,7 @@
    "vip": true,
    "status": "published",
    "heat": 1923,
-   "createdAt": 1798229548166
+   "createdAt": 1798229655684
   },
   {
    "id": "snap_mv_969681",
@@ -163,7 +169,7 @@
    "vip": true,
    "status": "published",
    "heat": 2455,
-   "createdAt": 1798229488166
+   "createdAt": 1798229595684
   },
   {
    "id": "snap_mv_1368337",
@@ -195,7 +201,7 @@
    "vip": true,
    "status": "published",
    "heat": 1443,
-   "createdAt": 1798229428166
+   "createdAt": 1798229535684
   },
   {
    "id": "snap_mv_1117898",
@@ -227,7 +233,7 @@
    "vip": false,
    "status": "published",
    "heat": 829,
-   "createdAt": 1798229368166
+   "createdAt": 1798229475684
   },
   {
    "id": "snap_mv_1585239",
@@ -258,7 +264,7 @@
    "vip": false,
    "status": "published",
    "heat": 546,
-   "createdAt": 1798229308166
+   "createdAt": 1798229415684
   },
   {
    "id": "snap_mv_1145110",
@@ -289,7 +295,7 @@
    "vip": true,
    "status": "published",
    "heat": 1407,
-   "createdAt": 1798229248166
+   "createdAt": 1798229355684
   },
   {
    "id": "snap_mv_1286656",
@@ -320,7 +326,7 @@
    "vip": false,
    "status": "published",
    "heat": 728,
-   "createdAt": 1798229188166
+   "createdAt": 1798229295684
   },
   {
    "id": "snap_mv_1260649",
@@ -352,7 +358,7 @@
    "vip": false,
    "status": "published",
    "heat": 927,
-   "createdAt": 1798229128166
+   "createdAt": 1798229235684
   },
   {
    "id": "snap_mv_791523",
@@ -384,7 +390,7 @@
    "vip": false,
    "status": "published",
    "heat": 644,
-   "createdAt": 1798229068166
+   "createdAt": 1798229175684
   },
   {
    "id": "snap_mv_1579433",
@@ -415,7 +421,7 @@
    "vip": false,
    "status": "published",
    "heat": 100,
-   "createdAt": 1798229008166
+   "createdAt": 1798229115684
   },
   {
    "id": "snap_mv_1423191",
@@ -447,7 +453,7 @@
    "vip": false,
    "status": "published",
    "heat": 732,
-   "createdAt": 1798228948166
+   "createdAt": 1798229055684
   },
   {
    "id": "snap_mv_1623160",
@@ -479,7 +485,7 @@
    "vip": true,
    "status": "published",
    "heat": 1619,
-   "createdAt": 1798228888166
+   "createdAt": 1798228995684
   },
   {
    "id": "snap_mv_1339713",
@@ -510,7 +516,7 @@
    "vip": false,
    "status": "published",
    "heat": 635,
-   "createdAt": 1798228828166
+   "createdAt": 1798228935684
   },
   {
    "id": "snap_mv_1421903",
@@ -540,7 +546,7 @@
    "vip": false,
    "status": "published",
    "heat": 455,
-   "createdAt": 1798228768166
+   "createdAt": 1798228875684
   },
   {
    "id": "snap_mv_1400940",
@@ -572,7 +578,7 @@
    "vip": false,
    "status": "published",
    "heat": 790,
-   "createdAt": 1798228708166
+   "createdAt": 1798228815684
   },
   {
    "id": "snap_mv_1300926",
@@ -604,7 +610,7 @@
    "vip": false,
    "status": "published",
    "heat": 474,
-   "createdAt": 1798228648166
+   "createdAt": 1798228755684
   },
   {
    "id": "snap_mv_656908",
@@ -636,7 +642,7 @@
    "vip": false,
    "status": "published",
    "heat": 912,
-   "createdAt": 1798228588166
+   "createdAt": 1798228695684
   },
   {
    "id": "snap_mv_1560520",
@@ -668,7 +674,7 @@
    "vip": false,
    "status": "published",
    "heat": 358,
-   "createdAt": 1798228528166
+   "createdAt": 1798228635684
   },
   {
    "id": "snap_mv_980431",
@@ -700,7 +706,7 @@
    "vip": false,
    "status": "published",
    "heat": 344,
-   "createdAt": 1798228468166
+   "createdAt": 1798228575684
   },
   {
    "id": "snap_mv_1007757",
@@ -732,7 +738,7 @@
    "vip": false,
    "status": "published",
    "heat": 206,
-   "createdAt": 1798228408166
+   "createdAt": 1798228515684
   },
   {
    "id": "snap_mv_1632181",
@@ -763,7 +769,7 @@
    "vip": false,
    "status": "published",
    "heat": 100,
-   "createdAt": 1798228348166
+   "createdAt": 1798228455684
   },
   {
    "id": "snap_mv_1311031",
@@ -795,7 +801,7 @@
    "vip": false,
    "status": "published",
    "heat": 254,
-   "createdAt": 1798228288166
+   "createdAt": 1798228395684
   },
   {
    "id": "snap_mv_278",
@@ -826,7 +832,7 @@
    "vip": false,
    "status": "published",
    "heat": 592,
-   "createdAt": 1798228228166
+   "createdAt": 1798228335684
   },
   {
    "id": "snap_mv_1621552",
@@ -858,7 +864,7 @@
    "vip": false,
    "status": "published",
    "heat": 213,
-   "createdAt": 1798228168166
+   "createdAt": 1798228275684
   },
   {
    "id": "snap_mv_238",
@@ -889,7 +895,7 @@
    "vip": false,
    "status": "published",
    "heat": 545,
-   "createdAt": 1798228108166
+   "createdAt": 1798228215684
   },
   {
    "id": "snap_mv_687163",
@@ -921,7 +927,7 @@
    "vip": false,
    "status": "published",
    "heat": 819,
-   "createdAt": 1798228048166
+   "createdAt": 1798228155684
   },
   {
    "id": "snap_mv_389",
@@ -951,7 +957,7 @@
    "vip": false,
    "status": "published",
    "heat": 269,
-   "createdAt": 1798227988166
+   "createdAt": 1798228095684
   },
   {
    "id": "snap_mv_240",
@@ -982,7 +988,7 @@
    "vip": false,
    "status": "published",
    "heat": 273,
-   "createdAt": 1798227928166
+   "createdAt": 1798228035684
   },
   {
    "id": "snap_mv_424",
@@ -1014,7 +1020,7 @@
    "vip": false,
    "status": "published",
    "heat": 239,
-   "createdAt": 1798227868166
+   "createdAt": 1798227975684
   },
   {
    "id": "snap_mv_1218925",
@@ -1046,7 +1052,7 @@
    "vip": false,
    "status": "published",
    "heat": 234,
-   "createdAt": 1798227808166
+   "createdAt": 1798227915684
   },
   {
    "id": "snap_mv_155",
@@ -1078,7 +1084,7 @@
    "vip": false,
    "status": "published",
    "heat": 558,
-   "createdAt": 1798227748166
+   "createdAt": 1798227855684
   },
   {
    "id": "snap_mv_129",
@@ -1110,7 +1116,7 @@
    "vip": false,
    "status": "published",
    "heat": 490,
-   "createdAt": 1798227688166
+   "createdAt": 1798227795684
   },
   {
    "id": "snap_mv_936075",
@@ -1141,7 +1147,7 @@
    "vip": false,
    "status": "published",
    "heat": 348,
-   "createdAt": 1798227628166
+   "createdAt": 1798227735684
   },
   {
    "id": "snap_mv_122",
@@ -1173,7 +1179,7 @@
    "vip": false,
    "status": "published",
    "heat": 397,
-   "createdAt": 1798227568166
+   "createdAt": 1798227675684
   },
   {
    "id": "snap_mv_1232449",
@@ -1204,7 +1210,7 @@
    "vip": false,
    "status": "published",
    "heat": 156,
-   "createdAt": 1798227508166
+   "createdAt": 1798227615684
   },
   {
    "id": "snap_mv_497",
@@ -1236,7 +1242,7 @@
    "vip": false,
    "status": "published",
    "heat": 255,
-   "createdAt": 1798227448166
+   "createdAt": 1798227555684
   },
   {
    "id": "snap_mv_1630423",
@@ -1268,7 +1274,7 @@
    "vip": false,
    "status": "published",
    "heat": 117,
-   "createdAt": 1798227388166
+   "createdAt": 1798227495684
   },
   {
    "id": "snap_tv_224377",
@@ -1299,7 +1305,7 @@
    "vip": false,
    "status": "published",
    "heat": 719,
-   "createdAt": 1798227328166
+   "createdAt": 1798227435684
   },
   {
    "id": "snap_tv_337372",
@@ -1329,7 +1335,7 @@
    "vip": true,
    "status": "published",
    "heat": 16982,
-   "createdAt": 1798227268166
+   "createdAt": 1798227375684
   },
   {
    "id": "snap_tv_296244",
@@ -1361,7 +1367,7 @@
    "vip": false,
    "status": "published",
    "heat": 799,
-   "createdAt": 1798227208166
+   "createdAt": 1798227315684
   },
   {
    "id": "snap_tv_259909",
@@ -1393,7 +1399,7 @@
    "vip": true,
    "status": "published",
    "heat": 1304,
-   "createdAt": 1798227148166
+   "createdAt": 1798227255684
   },
   {
    "id": "snap_tv_254630",
@@ -1425,7 +1431,7 @@
    "vip": false,
    "status": "published",
    "heat": 496,
-   "createdAt": 1798227088166
+   "createdAt": 1798227195684
   },
   {
    "id": "snap_tv_153312",
@@ -1457,7 +1463,7 @@
    "vip": true,
    "status": "published",
    "heat": 1808,
-   "createdAt": 1798227028166
+   "createdAt": 1798227135684
   },
   {
    "id": "snap_tv_82596",
@@ -1488,7 +1494,7 @@
    "vip": false,
    "status": "published",
    "heat": 830,
-   "createdAt": 1798226968166
+   "createdAt": 1798227075684
   },
   {
    "id": "snap_tv_292741",
@@ -1520,7 +1526,7 @@
    "vip": false,
    "status": "published",
    "heat": 733,
-   "createdAt": 1798226908166
+   "createdAt": 1798227015684
   },
   {
    "id": "snap_tv_256726",
@@ -1550,7 +1556,7 @@
    "vip": false,
    "status": "published",
    "heat": 731,
-   "createdAt": 1798226848166
+   "createdAt": 1798226955684
   },
   {
    "id": "snap_tv_220542",
@@ -1582,7 +1588,7 @@
    "vip": false,
    "status": "published",
    "heat": 958,
-   "createdAt": 1798226788166
+   "createdAt": 1798226895684
   },
   {
    "id": "snap_tv_64840",
@@ -1614,7 +1620,7 @@
    "vip": false,
    "status": "published",
    "heat": 415,
-   "createdAt": 1798226728166
+   "createdAt": 1798226835684
   },
   {
    "id": "snap_tv_257161",
@@ -1644,7 +1650,7 @@
    "vip": false,
    "status": "published",
    "heat": 453,
-   "createdAt": 1798226668166
+   "createdAt": 1798226775684
   },
   {
    "id": "snap_tv_124364",
@@ -1676,7 +1682,7 @@
    "vip": true,
    "status": "published",
    "heat": 1499,
-   "createdAt": 1798226608166
+   "createdAt": 1798226715684
   },
   {
    "id": "snap_tv_291074",
@@ -1707,7 +1713,7 @@
    "vip": false,
    "status": "published",
    "heat": 210,
-   "createdAt": 1798226548166
+   "createdAt": 1798226655684
   },
   {
    "id": "snap_tv_259140",
@@ -1739,7 +1745,7 @@
    "vip": false,
    "status": "published",
    "heat": 325,
-   "createdAt": 1798226488166
+   "createdAt": 1798226595684
   },
   {
    "id": "snap_tv_284200",
@@ -1770,7 +1776,7 @@
    "vip": false,
    "status": "published",
    "heat": 363,
-   "createdAt": 1798226428166
+   "createdAt": 1798226535684
   },
   {
    "id": "snap_tv_456",
@@ -1801,7 +1807,7 @@
    "vip": true,
    "status": "published",
    "heat": 2372,
-   "createdAt": 1798226368166
+   "createdAt": 1798226475684
   },
   {
    "id": "snap_tv_81723",
@@ -1831,7 +1837,7 @@
    "vip": false,
    "status": "published",
    "heat": 1016,
-   "createdAt": 1798226308166
+   "createdAt": 1798226415684
   },
   {
    "id": "snap_tv_117488",
@@ -1862,7 +1868,7 @@
    "vip": false,
    "status": "published",
    "heat": 577,
-   "createdAt": 1798226248166
+   "createdAt": 1798226355684
   },
   {
    "id": "snap_tv_84773",
@@ -1893,7 +1899,7 @@
    "vip": false,
    "status": "published",
    "heat": 925,
-   "createdAt": 1798226188166
+   "createdAt": 1798226295684
   },
   {
    "id": "snap_tv_312359",
@@ -1925,7 +1931,7 @@
    "vip": false,
    "status": "published",
    "heat": 326,
-   "createdAt": 1798226128166
+   "createdAt": 1798226235684
   },
   {
    "id": "snap_tv_276161",
@@ -1957,7 +1963,7 @@
    "vip": false,
    "status": "published",
    "heat": 399,
-   "createdAt": 1798226068166
+   "createdAt": 1798226175684
   },
   {
    "id": "snap_tv_299167",
@@ -1988,7 +1994,7 @@
    "vip": false,
    "status": "published",
    "heat": 240,
-   "createdAt": 1798226008166
+   "createdAt": 1798226115684
   },
   {
    "id": "snap_tv_1396",
@@ -2019,7 +2025,7 @@
    "vip": true,
    "status": "published",
    "heat": 1242,
-   "createdAt": 1798225948166
+   "createdAt": 1798226055684
   },
   {
    "id": "snap_tv_278573",
@@ -2050,7 +2056,7 @@
    "vip": false,
    "status": "published",
    "heat": 178,
-   "createdAt": 1798225888166
+   "createdAt": 1798225995684
   },
   {
    "id": "snap_tv_229544",
@@ -2082,7 +2088,7 @@
    "vip": false,
    "status": "published",
    "heat": 100,
-   "createdAt": 1798225828166
+   "createdAt": 1798225935684
   },
   {
    "id": "snap_tv_85077",
@@ -2114,7 +2120,7 @@
    "vip": false,
    "status": "published",
    "heat": 655,
-   "createdAt": 1798225768166
+   "createdAt": 1798225875684
   },
   {
    "id": "snap_tv_214999",
@@ -2145,7 +2151,7 @@
    "vip": false,
    "status": "published",
    "heat": 135,
-   "createdAt": 1798225708166
+   "createdAt": 1798225815684
   },
   {
    "id": "snap_tv_279246",
@@ -2176,7 +2182,7 @@
    "vip": false,
    "status": "published",
    "heat": 344,
-   "createdAt": 1798225648166
+   "createdAt": 1798225755684
   },
   {
    "id": "snap_tv_209867",
@@ -2208,7 +2214,7 @@
    "vip": false,
    "status": "published",
    "heat": 844,
-   "createdAt": 1798225588166
+   "createdAt": 1798225695684
   },
   {
    "id": "snap_tv_273240",
@@ -2238,7 +2244,7 @@
    "vip": false,
    "status": "published",
    "heat": 364,
-   "createdAt": 1798225528166
+   "createdAt": 1798225635684
   },
   {
    "id": "snap_tv_259666",
@@ -2269,7 +2275,7 @@
    "vip": false,
    "status": "published",
    "heat": 100,
-   "createdAt": 1798225468166
+   "createdAt": 1798225575684
   },
   {
    "id": "snap_tv_219246",
@@ -2299,7 +2305,7 @@
    "vip": false,
    "status": "published",
    "heat": 262,
-   "createdAt": 1798225408166
+   "createdAt": 1798225515684
   },
   {
    "id": "snap_tv_246",
@@ -2331,7 +2337,7 @@
    "vip": false,
    "status": "published",
    "heat": 269,
-   "createdAt": 1798225348166
+   "createdAt": 1798225455684
   },
   {
    "id": "snap_tv_322430",
@@ -2361,7 +2367,7 @@
    "vip": false,
    "status": "published",
    "heat": 150,
-   "createdAt": 1798225288166
+   "createdAt": 1798225395684
   },
   {
    "id": "snap_tv_284833",
@@ -2393,7 +2399,7 @@
    "vip": false,
    "status": "published",
    "heat": 246,
-   "createdAt": 1798225228166
+   "createdAt": 1798225335684
   },
   {
    "id": "snap_tv_245026",
@@ -2425,7 +2431,7 @@
    "vip": false,
    "status": "published",
    "heat": 163,
-   "createdAt": 1798225168166
+   "createdAt": 1798225275684
   },
   {
    "id": "snap_tv_37854",
@@ -2457,7 +2463,7 @@
    "vip": false,
    "status": "published",
    "heat": 694,
-   "createdAt": 1798225108166
+   "createdAt": 1798225215684
   },
   {
    "id": "snap_tv_94605",
@@ -2489,7 +2495,7 @@
    "vip": false,
    "status": "published",
    "heat": 415,
-   "createdAt": 1798225048166
+   "createdAt": 1798225155684
   },
   {
    "id": "snap_tv_87108",
@@ -2519,7 +2525,7 @@
    "vip": false,
    "status": "published",
    "heat": 394,
-   "createdAt": 1798224988166
+   "createdAt": 1798225095684
   }
  ]
 }
