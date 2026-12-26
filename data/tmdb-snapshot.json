@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-26T11:28:08.924Z",
+ "exportedAt": "2026-12-26T17:24:12.921Z",
  "source": "tmdb",
  "lang": "zh-CN",
  "count": 130,
@@ -41,7 +41,7 @@
    "vip": true,
    "status": "published",
    "heat": 11201,
-   "createdAt": 1798284488923
+   "createdAt": 1798305852921
   },
   {
    "id": "snap_mv_1170608",
@@ -73,7 +73,7 @@
    "vip": true,
    "status": "published",
    "heat": 3299,
-   "createdAt": 1798284428923
+   "createdAt": 1798305792921
   },
   {
    "id": "snap_mv_1457866",
@@ -105,7 +105,7 @@
    "vip": true,
    "status": "published",
    "heat": 1969,
-   "createdAt": 1798284368923
+   "createdAt": 1798305732921
   },
   {
    "id": "snap_mv_1562642",
@@ -113,7 +113,7 @@
    "title": "鬼影战士",
    "en": "Ghost Soldier",
    "year": 2026,
-   "rating": 8.1,
+   "rating": 8,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -136,7 +136,7 @@
    "vip": false,
    "status": "published",
    "heat": 555,
-   "createdAt": 1798284308923
+   "createdAt": 1798305672921
   },
   {
    "id": "snap_mv_940009",
@@ -168,7 +168,7 @@
    "vip": true,
    "status": "published",
    "heat": 1796,
-   "createdAt": 1798284248923
+   "createdAt": 1798305612921
   },
   {
    "id": "snap_mv_969681",
@@ -200,7 +200,7 @@
    "vip": true,
    "status": "published",
    "heat": 2452,
-   "createdAt": 1798284188923
+   "createdAt": 1798305552921
   },
   {
    "id": "snap_mv_1368337",
@@ -232,7 +232,7 @@
    "vip": true,
    "status": "published",
    "heat": 1487,
-   "createdAt": 1798284128923
+   "createdAt": 1798305492921
   },
   {
    "id": "snap_mv_1145110",
@@ -263,7 +263,7 @@
    "vip": true,
    "status": "published",
    "heat": 1694,
-   "createdAt": 1798284068923
+   "createdAt": 1798305432921
   },
   {
    "id": "snap_mv_1579433",
@@ -271,7 +271,7 @@
    "title": "跨界任务2",
    "en": "크로스 2",
    "year": 2026,
-   "rating": 7.5,
+   "rating": 7.3,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -294,7 +294,7 @@
    "vip": false,
    "status": "published",
    "heat": 400,
-   "createdAt": 1798284008923
+   "createdAt": 1798305372921
   },
   {
    "id": "snap_mv_1117898",
@@ -326,7 +326,38 @@
    "vip": false,
    "status": "published",
    "heat": 835,
-   "createdAt": 1798283948923
+   "createdAt": 1798305312921
+  },
+  {
+   "id": "snap_mv_1585239",
+   "tmdbId": 1585239,
+   "title": "夜店小子",
+   "en": "Club Kid",
+   "year": 2026,
+   "rating": 7.9,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一个事业失败的派对发起人被迫照顾一个他此前根本不知道自己有的儿子，人生面临大转折。",
+   "poster": "https://image.tmdb.org/t/p/w500/qqyBaNdquQ7dZAngX50uYBtTElG.jpg",
+   "videoSrc": "",
+   "yt": "guKEdb_iRXw",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 562,
+   "createdAt": 1798305252921
   },
   {
    "id": "snap_mv_1260649",
@@ -358,38 +389,7 @@
    "vip": true,
    "status": "published",
    "heat": 1317,
-   "createdAt": 1798283888923
-  },
-  {
-   "id": "snap_mv_1585239",
-   "tmdbId": 1585239,
-   "title": "夜店小子",
-   "en": "Club Kid",
-   "year": 2026,
-   "rating": 7.9,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "一个事业失败的派对发起人被迫照顾一个他此前根本不知道自己有的儿子，人生面临大转折。",
-   "poster": "https://image.tmdb.org/t/p/w500/qqyBaNdquQ7dZAngX50uYBtTElG.jpg",
-   "videoSrc": "",
-   "yt": "guKEdb_iRXw",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 562,
-   "createdAt": 1798283828923
+   "createdAt": 1798305192921
   },
   {
    "id": "snap_mv_1421903",
@@ -397,7 +397,7 @@
    "title": "狼人魔咒",
    "en": "Werwulf",
    "year": 2026,
-   "rating": 7.6,
+   "rating": 7.8,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -419,70 +419,7 @@
    "vip": false,
    "status": "published",
    "heat": 606,
-   "createdAt": 1798283768923
-  },
-  {
-   "id": "snap_mv_791523",
-   "tmdbId": 791523,
-   "title": "荒野丛林",
-   "en": "Wildwood",
-   "year": 2026,
-   "rating": 8.3,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "动画",
-    "奇幻",
-    "冒险"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "普鲁和同班同学柯蒂斯误入一片禁忌魔法森林，林中遍布魔法生灵、忠心伙伴与强大劲敌。二人踏上一场凶险万分的营救之旅，要从神秘女子亚历山德拉统领的鸦群手中，救出被掳走的婴儿弟弟麦克。",
-   "poster": "https://image.tmdb.org/t/p/w500/akNZ99hHnUHy7V25GHykEzpeL4d.jpg",
-   "videoSrc": "",
-   "yt": "bJQGtSeLPII",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 664,
-   "createdAt": 1798283708923
-  },
-  {
-   "id": "snap_mv_1286656",
-   "tmdbId": 1286656,
-   "title": "我演洛奇",
-   "en": "I Play Rocky",
-   "year": 2026,
-   "rating": 8.1,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "历史"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
-   "poster": "https://image.tmdb.org/t/p/w500/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
-   "videoSrc": "",
-   "yt": "jq5oCjhQtIc",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 706,
-   "createdAt": 1798283648923
+   "createdAt": 1798305132921
   },
   {
    "id": "snap_mv_1423191",
@@ -514,7 +451,7 @@
    "vip": false,
    "status": "published",
    "heat": 715,
-   "createdAt": 1798283588923
+   "createdAt": 1798305072921
   },
   {
    "id": "snap_mv_1623160",
@@ -546,21 +483,22 @@
    "vip": true,
    "status": "published",
    "heat": 1523,
-   "createdAt": 1798283528923
+   "createdAt": 1798305012921
   },
   {
-   "id": "snap_mv_1339713",
-   "tmdbId": 1339713,
-   "title": "痴迷",
-   "en": "Obsession",
+   "id": "snap_mv_791523",
+   "tmdbId": 791523,
+   "title": "荒野丛林",
+   "en": "Wildwood",
    "year": 2026,
-   "rating": 8.1,
+   "rating": 8.3,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "恐怖",
-    "惊悚"
+    "动画",
+    "奇幻",
+    "冒险"
    ],
    "region": "美国",
    "director": "—",
@@ -569,47 +507,46 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "一个渴望爱情的浪漫主义者打破神秘的“许愿柳”，希望赢得心仪之人的芳心。当愿望如愿实现，他却发现，有些欲望背后隐藏着黑暗而可怕的代价。",
-   "poster": "https://image.tmdb.org/t/p/w500/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
+   "desc": "普鲁和同班同学柯蒂斯误入一片禁忌魔法森林，林中遍布魔法生灵、忠心伙伴与强大劲敌。二人踏上一场凶险万分的营救之旅，要从神秘女子亚历山德拉统领的鸦群手中，救出被掳走的婴儿弟弟麦克。",
+   "poster": "https://image.tmdb.org/t/p/w500/akNZ99hHnUHy7V25GHykEzpeL4d.jpg",
    "videoSrc": "",
-   "yt": "gMC8kkwbIQQ",
+   "yt": "bJQGtSeLPII",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 644,
-   "createdAt": 1798283468923
+   "heat": 664,
+   "createdAt": 1798304952921
   },
   {
-   "id": "snap_mv_656908",
-   "tmdbId": 656908,
-   "title": "罗摩衍那：传奇崛起",
-   "en": "रामायणम्",
+   "id": "snap_mv_1286656",
+   "tmdbId": 1286656,
+   "title": "我演洛奇",
+   "en": "I Play Rocky",
    "year": 2026,
-   "rating": 7.4,
+   "rating": 8.1,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "动作",
-    "冒险",
-    "奇幻"
+    "剧情",
+    "历史"
    ],
-   "region": "印度",
+   "region": "美国",
    "director": "—",
    "cast": [],
    "tags": [
     "TMDB"
    ],
    "badge": "",
-   "desc": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。十四年流放间罗摩降妖除魔，一步步激怒了罗波那。当妻子悉多被掳走，彻底点燃了罗摩心中的战意。改编自印度古代史诗《罗摩衍那》。",
-   "poster": "https://image.tmdb.org/t/p/w500/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
+   "desc": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
+   "poster": "https://image.tmdb.org/t/p/w500/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
    "videoSrc": "",
-   "yt": "AYkPRN874m8",
+   "yt": "jq5oCjhQtIc",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 870,
-   "createdAt": 1798283408923
+   "heat": 706,
+   "createdAt": 1798304892921
   },
   {
    "id": "snap_mv_1400940",
@@ -641,7 +578,70 @@
    "vip": false,
    "status": "published",
    "heat": 778,
-   "createdAt": 1798283348923
+   "createdAt": 1798304832921
+  },
+  {
+   "id": "snap_mv_1339713",
+   "tmdbId": 1339713,
+   "title": "痴迷",
+   "en": "Obsession",
+   "year": 2026,
+   "rating": 8.1,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "恐怖",
+    "惊悚"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一个渴望爱情的浪漫主义者打破神秘的“许愿柳”，希望赢得心仪之人的芳心。当愿望如愿实现，他却发现，有些欲望背后隐藏着黑暗而可怕的代价。",
+   "poster": "https://image.tmdb.org/t/p/w500/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
+   "videoSrc": "",
+   "yt": "gMC8kkwbIQQ",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 644,
+   "createdAt": 1798304772921
+  },
+  {
+   "id": "snap_mv_1300926",
+   "tmdbId": 1300926,
+   "title": "愤怒的小鸟3",
+   "en": "The Angry Birds Movie 3",
+   "year": 2026,
+   "rating": 7.5,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "冒险",
+    "动画",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
+   "poster": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
+   "videoSrc": "",
+   "yt": "FjYzudbOzlY",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 479,
+   "createdAt": 1798304712921
   },
   {
    "id": "snap_mv_1620334",
@@ -673,7 +673,7 @@
    "vip": true,
    "status": "published",
    "heat": 2487,
-   "createdAt": 1798283288923
+   "createdAt": 1798304652921
   },
   {
    "id": "snap_mv_771",
@@ -704,7 +704,7 @@
    "vip": true,
    "status": "published",
    "heat": 1951,
-   "createdAt": 1798283228923
+   "createdAt": 1798304592921
   },
   {
    "id": "snap_mv_693134",
@@ -735,7 +735,7 @@
    "vip": true,
    "status": "published",
    "heat": 1314,
-   "createdAt": 1798283168923
+   "createdAt": 1798304532921
   },
   {
    "id": "snap_mv_1584720",
@@ -765,7 +765,7 @@
    "vip": false,
    "status": "published",
    "heat": 1079,
-   "createdAt": 1798283108923
+   "createdAt": 1798304472921
   },
   {
    "id": "snap_mv_438631",
@@ -796,7 +796,7 @@
    "vip": false,
    "status": "published",
    "heat": 1180,
-   "createdAt": 1798283048923
+   "createdAt": 1798304412921
   },
   {
    "id": "snap_mv_1300968",
@@ -828,7 +828,7 @@
    "vip": false,
    "status": "published",
    "heat": 1171,
-   "createdAt": 1798282988923
+   "createdAt": 1798304352921
   },
   {
    "id": "snap_mv_1003598",
@@ -860,7 +860,7 @@
    "vip": false,
    "status": "published",
    "heat": 1026,
-   "createdAt": 1798282928923
+   "createdAt": 1798304292921
   },
   {
    "id": "snap_mv_755898",
@@ -891,7 +891,7 @@
    "vip": false,
    "status": "published",
    "heat": 1035,
-   "createdAt": 1798282868923
+   "createdAt": 1798304232921
   },
   {
    "id": "snap_mv_299536",
@@ -923,7 +923,39 @@
    "vip": false,
    "status": "published",
    "heat": 893,
-   "createdAt": 1798282808923
+   "createdAt": 1798304172921
+  },
+  {
+   "id": "snap_mv_656908",
+   "tmdbId": 656908,
+   "title": "罗摩衍那：传奇崛起",
+   "en": "रामायणम्",
+   "year": 2026,
+   "rating": 7.4,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "冒险",
+    "奇幻"
+   ],
+   "region": "印度",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。十四年流放间罗摩降妖除魔，一步步激怒了罗波那。当妻子悉多被掳走，彻底点燃了罗摩心中的战意。改编自印度古代史诗《罗摩衍那》。",
+   "poster": "https://image.tmdb.org/t/p/w500/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
+   "videoSrc": "",
+   "yt": "AYkPRN874m8",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 870,
+   "createdAt": 1798304112921
   },
   {
    "id": "snap_mv_687163",
@@ -955,7 +987,70 @@
    "vip": false,
    "status": "published",
    "heat": 843,
-   "createdAt": 1798282748923
+   "createdAt": 1798304052921
+  },
+  {
+   "id": "snap_mv_671",
+   "tmdbId": 671,
+   "title": "哈利·波特与魔法石",
+   "en": "Harry Potter and the Philosopher's Stone",
+   "year": 2001,
+   "rating": 7.9,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "冒险",
+    "奇幻"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "11岁的哈利·波特从小寄住在姨妈家，长期受到不公正的对待。生日当天，海格带来一封霍格沃茨魔法学校的录取通知书，哈利由此得知自己是一名巫师，并开启了全新的魔法世界生活。改编自英国作家J.K.罗琳的同名小说。",
+   "poster": "https://image.tmdb.org/t/p/w500/rUcN8fnvb6R8GY1NttAoLyjsRw0.jpg",
+   "videoSrc": "",
+   "yt": "l91Km49W9qI",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 813,
+   "createdAt": 1798303992921
+  },
+  {
+   "id": "snap_mv_1860352",
+   "tmdbId": 1860352,
+   "title": "无畏战士2：勇士之战",
+   "en": "Jagun Jagun 2 (War of Warriors)",
+   "year": 2026,
+   "rating": 7,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "剧情",
+    "历史"
+   ],
+   "region": "海外",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一名忠心耿耿的盟友试图复活他的挚友奥贡迪吉（Ogundiji）——但昔日的宿敌与一个黑暗的秘密，可能会将这位强大的军阀永远困在来世之中。",
+   "poster": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+   "videoSrc": "",
+   "yt": "9j-NO0VFCH0",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 799,
+   "createdAt": 1798303932921
   },
   {
    "id": "snap_mv_157336",
@@ -987,7 +1082,38 @@
    "vip": false,
    "status": "published",
    "heat": 786,
-   "createdAt": 1798282688923
+   "createdAt": 1798303872921
+  },
+  {
+   "id": "snap_mv_1567605",
+   "tmdbId": 1567605,
+   "title": "寒夜怪谈",
+   "en": "Ebenezer",
+   "year": 2026,
+   "rating": 7.5,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "奇幻",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一位年迈的吝啬商人遭遇故友亡灵及圣诞过去、现在与未来的幽灵造访，被迫直面自己的过往，并踏上一段寻求幸福与救赎的超自然旅程。改编自查尔斯·狄更斯小说《圣诞颂歌》。",
+   "poster": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
+   "videoSrc": "",
+   "yt": "D-n-lqKVr78",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 782,
+   "createdAt": 1798303812921
   },
   {
    "id": "snap_mv_27205",
@@ -1019,7 +1145,7 @@
    "vip": false,
    "status": "published",
    "heat": 734,
-   "createdAt": 1798282628923
+   "createdAt": 1798303752921
   },
   {
    "id": "snap_mv_872585",
@@ -1051,7 +1177,7 @@
    "vip": false,
    "status": "published",
    "heat": 732,
-   "createdAt": 1798282568923
+   "createdAt": 1798303692921
   },
   {
    "id": "snap_mv_24428",
@@ -1083,39 +1209,7 @@
    "vip": false,
    "status": "published",
    "heat": 718,
-   "createdAt": 1798282508923
-  },
-  {
-   "id": "snap_mv_772",
-   "tmdbId": 772,
-   "title": "小鬼当家2",
-   "en": "Home Alone 2: Lost in New York",
-   "year": 1992,
-   "rating": 6.8,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "喜剧",
-    "家庭",
-    "冒险"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "凯文随家人前往佛罗里达度假时，意外独自登上了飞往纽约的航班。他凭借父亲的信用卡入住豪华酒店，尽情享受圣诞假期，却再次遇上曾被自己戏弄过的笨贼哈里和马文。两人企图抢劫玩具店，凯文决定再次挫败他们的计划。",
-   "poster": "https://image.tmdb.org/t/p/w500/isk2N65V1QrtgZqK2ZrkgF2Td0Z.jpg",
-   "videoSrc": "",
-   "yt": "k0kJieJ1k6k",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 860,
-   "createdAt": 1798282448923
+   "createdAt": 1798303632921
   },
   {
    "id": "snap_mv_1480276",
@@ -1147,21 +1241,20 @@
    "vip": false,
    "status": "published",
    "heat": 659,
-   "createdAt": 1798282388923
+   "createdAt": 1798303572921
   },
   {
-   "id": "snap_mv_1567605",
-   "tmdbId": 1567605,
-   "title": "寒夜怪谈",
-   "en": "Ebenezer",
+   "id": "snap_mv_1765072",
+   "tmdbId": 1765072,
+   "title": "一切如你所见",
+   "en": "You Can See Everything",
    "year": 2026,
-   "rating": 7.5,
+   "rating": 8.3,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "奇幻",
-    "喜剧"
+    "纪录"
    ],
    "region": "美国",
    "director": "—",
@@ -1170,15 +1263,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "一位年迈的吝啬商人遭遇故友亡灵及圣诞过去、现在与未来的幽灵造访，被迫直面自己的过往，并踏上一段寻求幸福与救赎的超自然旅程。改编自查尔斯·狄更斯小说《圣诞颂歌》。",
-   "poster": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
+   "desc": "在被判入狱前的34天，臭名昭著的硅谷创始人伊丽莎白·霍姆斯邀请了一支持怀疑态度的摄制组记录她的一举一动。起初这是一部关于神秘罪犯的私密肖像，却演变成一场持续3年、坠入深渊的迷幻之旅。",
+   "poster": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
    "videoSrc": "",
-   "yt": "D-n-lqKVr78",
+   "yt": "IEx8D1Wb__U",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 782,
-   "createdAt": 1798282328923
+   "heat": 605,
+   "createdAt": 1798303512921
   },
   {
    "id": "snap_mv_299534",
@@ -1210,112 +1303,52 @@
    "vip": false,
    "status": "published",
    "heat": 602,
-   "createdAt": 1798282268923
+   "createdAt": 1798303452921
   },
   {
-   "id": "snap_mv_1765072",
-   "tmdbId": 1765072,
-   "title": "一切如你所见",
-   "en": "You Can See Everything",
+   "id": "snap_mv_1875708",
+   "tmdbId": 1875708,
+   "title": "Recep İvedik 8 - Bölüm 2: Köstebek",
+   "en": "Recep İvedik 8 - Bölüm 2: Köstebek",
    "year": 2026,
-   "rating": 8.3,
+   "rating": 0,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "纪录"
+    "剧情"
    ],
-   "region": "美国",
+   "region": "土耳其",
    "director": "—",
    "cast": [],
    "tags": [
     "TMDB"
    ],
    "badge": "",
-   "desc": "在被判入狱前的34天，臭名昭著的硅谷创始人伊丽莎白·霍姆斯邀请了一支持怀疑态度的摄制组记录她的一举一动。起初这是一部关于神秘罪犯的私密肖像，却演变成一场持续3年、坠入深渊的迷幻之旅。",
-   "poster": "https://image.tmdb.org/t/p/w500/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
+   "desc": "（TMDB 暂无中文简介）",
+   "poster": "https://image.tmdb.org/t/p/w500/hviAvNTKn8T9EiL7UfHmWRHICHj.jpg",
    "videoSrc": "",
-   "yt": "IEx8D1Wb__U",
+   "yt": "",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 605,
-   "createdAt": 1798282208923
+   "heat": 600,
+   "createdAt": 1798303392921
   },
   {
-   "id": "snap_mv_671",
-   "tmdbId": 671,
-   "title": "哈利·波特与魔法石",
-   "en": "Harry Potter and the Philosopher's Stone",
-   "year": 2001,
-   "rating": 7.9,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "冒险",
-    "奇幻"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "11岁的哈利·波特从小寄住在姨妈家，长期受到不公正的对待。生日当天，海格带来一封霍格沃茨魔法学校的录取通知书，哈利由此得知自己是一名巫师，并开启了全新的魔法世界生活。改编自英国作家J.K.罗琳的同名小说。",
-   "poster": "https://image.tmdb.org/t/p/w500/rUcN8fnvb6R8GY1NttAoLyjsRw0.jpg",
-   "videoSrc": "",
-   "yt": "l91Km49W9qI",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 813,
-   "createdAt": 1798282148923
-  },
-  {
-   "id": "snap_mv_278",
-   "tmdbId": 278,
-   "title": "肖申克的救赎",
-   "en": "The Shawshank Redemption",
-   "year": 1994,
-   "rating": 8.7,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "犯罪"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "银行家安迪·杜弗伦被控谋杀妻子及其情人，含冤入狱，被判两个终身监禁。在肖申克监狱中，他与同为囚犯的瑞德逐渐建立起深厚友谊，并在残酷的牢狱生活中始终怀抱对自由的希望。改编自斯蒂芬·金的同名中篇小说。",
-   "poster": "https://image.tmdb.org/t/p/w500/aAdnwqwkKX5PPcr8EdtaiA8AZVl.jpg",
-   "videoSrc": "",
-   "yt": "PLl99DlL6b4",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 569,
-   "createdAt": 1798282088923
-  },
-  {
-   "id": "snap_mv_1515392",
-   "tmdbId": 1515392,
-   "title": "超级倒霉日",
-   "en": "Bad Day",
+   "id": "snap_mv_1137888",
+   "tmdbId": 1137888,
+   "title": "丢失的圣诞礼物",
+   "en": "The Man with the Bag",
    "year": 2026,
-   "rating": 6.2,
+   "rating": 6.5,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "喜剧"
+    "家庭",
+    "喜剧",
+    "动作"
    ],
    "region": "美国",
    "director": "—",
@@ -1324,46 +1357,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "在人生中最糟糕最混乱的一天，单亲妈妈乔伊努力兑现对女儿的一个小小承诺。",
-   "poster": "https://image.tmdb.org/t/p/w500/vcnI9AjHLgLtSA6xPLoo0pMgDfl.jpg",
+   "desc": "圣诞老人的标志性红色礼物袋遭一名心怀怨恨的精灵盗走，圣诞节岌岌可危。为了追回礼物袋，圣诞老人找来一名身处淘气名单上的窃贼，后者集结一群身怀绝技的罪犯，在精灵和驯鹿的帮助下，策划一场意想不到的劫案。",
+   "poster": "https://image.tmdb.org/t/p/w500/f3NfaHrYoLlPpMMIoI5DkPdtkhY.jpg",
    "videoSrc": "",
-   "yt": "zHSYXDLH4io",
+   "yt": "PEVkJHLq4rQ",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 528,
-   "createdAt": 1798282028923
-  },
-  {
-   "id": "snap_mv_1263337",
-   "tmdbId": 1263337,
-   "title": "野兽之心",
-   "en": "Heart of the Beast",
-   "year": 2026,
-   "rating": 7.9,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "冒险",
-    "惊悚"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "在一场惨烈的坠机事故后，前特种部队军官詹姆斯·贝尔蒙特与他的军犬奥丁绝处逢生，被困于极寒险恶的阿拉斯加荒野。面对严酷极端的自然天险，一人一犬陷入了一场生死一线的极限求生战。",
-   "poster": "https://image.tmdb.org/t/p/w500/k1nznc9xTRkRq0BNu7qOXE3NSlU.jpg",
-   "videoSrc": "",
-   "yt": "UkMuGKqAux4",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 567,
-   "createdAt": 1798281968923
+   "heat": 580,
+   "createdAt": 1798303332921
   },
   {
    "id": "snap_mv_1560520",
@@ -1395,7 +1397,7 @@
    "vip": false,
    "status": "published",
    "heat": 362,
-   "createdAt": 1798281908923
+   "createdAt": 1798303272921
   },
   {
    "id": "snap_mv_980431",
@@ -1427,7 +1429,7 @@
    "vip": false,
    "status": "published",
    "heat": 359,
-   "createdAt": 1798281848923
+   "createdAt": 1798303212921
   },
   {
    "id": "snap_mv_1007757",
@@ -1459,7 +1461,7 @@
    "vip": false,
    "status": "published",
    "heat": 201,
-   "createdAt": 1798281788923
+   "createdAt": 1798303152921
   },
   {
    "id": "snap_mv_1632181",
@@ -1490,7 +1492,7 @@
    "vip": false,
    "status": "published",
    "heat": 100,
-   "createdAt": 1798281728923
+   "createdAt": 1798303092921
   },
   {
    "id": "snap_mv_1311031",
@@ -1522,7 +1524,38 @@
    "vip": false,
    "status": "published",
    "heat": 261,
-   "createdAt": 1798281668923
+   "createdAt": 1798303032921
+  },
+  {
+   "id": "snap_mv_278",
+   "tmdbId": 278,
+   "title": "肖申克的救赎",
+   "en": "The Shawshank Redemption",
+   "year": 1994,
+   "rating": 8.7,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "犯罪"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "银行家安迪·杜弗伦被控谋杀妻子及其情人，含冤入狱，被判两个终身监禁。在肖申克监狱中，他与同为囚犯的瑞德逐渐建立起深厚友谊，并在残酷的牢狱生活中始终怀抱对自由的希望。改编自斯蒂芬·金的同名中篇小说。",
+   "poster": "https://image.tmdb.org/t/p/w500/aAdnwqwkKX5PPcr8EdtaiA8AZVl.jpg",
+   "videoSrc": "",
+   "yt": "PLl99DlL6b4",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 569,
+   "createdAt": 1798302972921
   },
   {
    "id": "snap_mv_1621552",
@@ -1554,7 +1587,7 @@
    "vip": false,
    "status": "published",
    "heat": 206,
-   "createdAt": 1798281608923
+   "createdAt": 1798302912921
   },
   {
    "id": "snap_mv_238",
@@ -1585,7 +1618,7 @@
    "vip": false,
    "status": "published",
    "heat": 540,
-   "createdAt": 1798281548923
+   "createdAt": 1798302852921
   },
   {
    "id": "snap_mv_389",
@@ -1615,7 +1648,7 @@
    "vip": false,
    "status": "published",
    "heat": 269,
-   "createdAt": 1798281488923
+   "createdAt": 1798302792921
   },
   {
    "id": "snap_mv_240",
@@ -1646,7 +1679,7 @@
    "vip": false,
    "status": "published",
    "heat": 268,
-   "createdAt": 1798281428923
+   "createdAt": 1798302732921
   },
   {
    "id": "snap_mv_424",
@@ -1678,7 +1711,7 @@
    "vip": false,
    "status": "published",
    "heat": 245,
-   "createdAt": 1798281368923
+   "createdAt": 1798302672921
   },
   {
    "id": "snap_mv_1218925",
@@ -1710,7 +1743,7 @@
    "vip": false,
    "status": "published",
    "heat": 235,
-   "createdAt": 1798281308923
+   "createdAt": 1798302612921
   },
   {
    "id": "snap_mv_155",
@@ -1742,7 +1775,7 @@
    "vip": false,
    "status": "published",
    "heat": 520,
-   "createdAt": 1798281248923
+   "createdAt": 1798302552921
   },
   {
    "id": "snap_mv_129",
@@ -1774,7 +1807,7 @@
    "vip": false,
    "status": "published",
    "heat": 482,
-   "createdAt": 1798281188923
+   "createdAt": 1798302492921
   },
   {
    "id": "snap_mv_1232449",
@@ -1805,7 +1838,7 @@
    "vip": false,
    "status": "published",
    "heat": 166,
-   "createdAt": 1798281128923
+   "createdAt": 1798302432921
   },
   {
    "id": "snap_mv_936075",
@@ -1836,7 +1869,7 @@
    "vip": false,
    "status": "published",
    "heat": 381,
-   "createdAt": 1798281068923
+   "createdAt": 1798302372921
   },
   {
    "id": "snap_mv_122",
@@ -1868,7 +1901,7 @@
    "vip": false,
    "status": "published",
    "heat": 390,
-   "createdAt": 1798281008923
+   "createdAt": 1798302312921
   },
   {
    "id": "snap_mv_497",
@@ -1900,7 +1933,7 @@
    "vip": false,
    "status": "published",
    "heat": 242,
-   "createdAt": 1798280948923
+   "createdAt": 1798302252921
   },
   {
    "id": "snap_mv_1630423",
@@ -1932,7 +1965,7 @@
    "vip": false,
    "status": "published",
    "heat": 111,
-   "createdAt": 1798280888923
+   "createdAt": 1798302192921
   },
   {
    "id": "snap_tv_224377",
@@ -1940,7 +1973,7 @@
    "title": "哈利·波特",
    "en": "Harry Potter",
    "year": 2026,
-   "rating": 7.2,
+   "rating": 7.4,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
@@ -1963,7 +1996,7 @@
    "vip": true,
    "status": "published",
    "heat": 5193,
-   "createdAt": 1798280828923
+   "createdAt": 1798302132921
   },
   {
    "id": "snap_tv_259909",
@@ -1995,69 +2028,7 @@
    "vip": true,
    "status": "published",
    "heat": 1421,
-   "createdAt": 1798280768923
-  },
-  {
-   "id": "snap_tv_256726",
-   "tmdbId": 256726,
-   "title": "梦响年代",
-   "en": "천천히 강렬하게",
-   "year": 2026,
-   "rating": 7.8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "韩国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
-   "poster": "https://image.tmdb.org/t/p/w500/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
-   "videoSrc": "",
-   "yt": "jotnnMcKTBU",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 953,
-   "createdAt": 1798280708923
-  },
-  {
-   "id": "snap_tv_296244",
-   "tmdbId": 296244,
-   "title": "弗里斯科之王",
-   "en": "Frisco King",
-   "year": 2026,
-   "rating": 8.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "剧情",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小生意发展成了大生意。《塔尔萨之王》衍生剧集。",
-   "poster": "https://image.tmdb.org/t/p/w500/scTaQfpDxon6junpUPL1WVj7TcN.jpg",
-   "videoSrc": "",
-   "yt": "s3EPaBCzwXM",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 829,
-   "createdAt": 1798280648923
+   "createdAt": 1798302072921
   },
   {
    "id": "snap_tv_337372",
@@ -2087,19 +2058,20 @@
    "vip": true,
    "status": "published",
    "heat": 15927,
-   "createdAt": 1798280588923
+   "createdAt": 1798302012921
   },
   {
-   "id": "snap_tv_82596",
-   "tmdbId": 82596,
-   "title": "艾米丽在巴黎",
-   "en": "Emily in Paris",
-   "year": 2020,
-   "rating": 7.5,
+   "id": "snap_tv_296244",
+   "tmdbId": 296244,
+   "title": "弗里斯科之王",
+   "en": "Frisco King",
+   "year": 2026,
+   "rating": 8.3,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
+    "犯罪",
     "剧情",
     "喜剧"
    ],
@@ -2110,23 +2082,23 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "芝加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理想工作，她一面拥抱充满挑战的新生活，一面努力兼顾职业、友情和爱情。",
-   "poster": "https://image.tmdb.org/t/p/w500/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg",
+   "desc": "新奥尔良黑帮分子小拉塞尔·李·华盛顿来到德克萨斯州弗里斯科，在那里，他凭借一个雄心勃勃的门徒、一个忠诚的司机和一个不断壮大的古怪合作伙伴网络，将小生意发展成了大生意。《塔尔萨之王》衍生剧集。",
+   "poster": "https://image.tmdb.org/t/p/w500/scTaQfpDxon6junpUPL1WVj7TcN.jpg",
    "videoSrc": "",
-   "yt": "lptctjAT-Mk",
+   "yt": "s3EPaBCzwXM",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 1070,
-   "createdAt": 1798280528923
+   "heat": 829,
+   "createdAt": 1798301952921
   },
   {
-   "id": "snap_tv_302986",
-   "tmdbId": 302986,
-   "title": "重返你的球场",
-   "en": "너의 그라운드",
+   "id": "snap_tv_256726",
+   "tmdbId": 256726,
+   "title": "梦响年代",
+   "en": "천천히 강렬하게",
    "year": 2026,
-   "rating": 0,
+   "rating": 7.9,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
@@ -2140,15 +2112,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "本剧讲述因一次挫折而停下脚步的棒球选手，在遇见律师出身的经纪人后，重新开启回归赛场旅程的故事。",
-   "poster": "https://image.tmdb.org/t/p/w500/kfHlAMeiLptNio2ESFuhPEJuc5D.jpg",
+   "desc": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
+   "poster": "https://image.tmdb.org/t/p/w500/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
    "videoSrc": "",
-   "yt": "j4UIYHK-F28",
+   "yt": "jotnnMcKTBU",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 123,
-   "createdAt": 1798280468923
+   "heat": 953,
+   "createdAt": 1798301892921
   },
   {
    "id": "snap_tv_254630",
@@ -2180,39 +2152,7 @@
    "vip": false,
    "status": "published",
    "heat": 498,
-   "createdAt": 1798280408923
-  },
-  {
-   "id": "snap_tv_153312",
-   "tmdbId": 153312,
-   "title": "塔尔萨之王",
-   "en": "Tulsa King",
-   "year": 2022,
-   "rating": 8.3,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "剧情",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
-   "poster": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
-   "videoSrc": "",
-   "yt": "aaQSScwZPbA",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1671,
-   "createdAt": 1798280348923
+   "createdAt": 1798301832921
   },
   {
    "id": "snap_tv_292741",
@@ -2244,7 +2184,68 @@
    "vip": false,
    "status": "published",
    "heat": 717,
-   "createdAt": 1798280288923
+   "createdAt": 1798301772921
+  },
+  {
+   "id": "snap_tv_82596",
+   "tmdbId": 82596,
+   "title": "艾米丽在巴黎",
+   "en": "Emily in Paris",
+   "year": 2020,
+   "rating": 7.5,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "芝加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理想工作，她一面拥抱充满挑战的新生活，一面努力兼顾职业、友情和爱情。",
+   "poster": "https://image.tmdb.org/t/p/w500/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg",
+   "videoSrc": "",
+   "yt": "lptctjAT-Mk",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 1070,
+   "createdAt": 1798301712921
+  },
+  {
+   "id": "snap_tv_302986",
+   "tmdbId": 302986,
+   "title": "重返你的球场",
+   "en": "너의 그라운드",
+   "year": 2026,
+   "rating": 0,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "韩国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "本剧讲述因一次挫折而停下脚步的棒球选手，在遇见律师出身的经纪人后，重新开启回归赛场旅程的故事。",
+   "poster": "https://image.tmdb.org/t/p/w500/kfHlAMeiLptNio2ESFuhPEJuc5D.jpg",
+   "videoSrc": "",
+   "yt": "j4UIYHK-F28",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 123,
+   "createdAt": 1798301652921
   },
   {
    "id": "snap_tv_64840",
@@ -2276,22 +2277,22 @@
    "vip": false,
    "status": "published",
    "heat": 449,
-   "createdAt": 1798280228923
+   "createdAt": 1798301592921
   },
   {
-   "id": "snap_tv_220542",
-   "tmdbId": 220542,
-   "title": "药屋少女的呢喃",
-   "en": "薬屋のひとりごと",
-   "year": 2023,
-   "rating": 8.7,
+   "id": "snap_tv_73223",
+   "tmdbId": 73223,
+   "title": "黑色五叶草",
+   "en": "ブラッククローバー",
+   "year": 2017,
+   "rating": 8.5,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
     "动画",
-    "悬疑",
-    "剧情"
+    "动作",
+    "奇幻"
    ],
    "region": "日本",
    "director": "—",
@@ -2300,76 +2301,47 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "花街出身的药师少女猫猫被拐入后宫做下人，凭借对毒药与药物的丰富知识和敏锐的洞察力，卷入宫中接连发生的疑难事件，并与神秘宦官壬氏一同揭开重重谜团。",
-   "poster": "https://image.tmdb.org/t/p/w500/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
+   "desc": "两个孤儿一起长大，情同手足，却为争夺这个世界最高的魔法等级“魔法帝”的称号成为了对手。",
+   "poster": "https://image.tmdb.org/t/p/w500/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
    "videoSrc": "",
-   "yt": "3lfb_KeqdEM",
+   "yt": "QwNWY6z93O4",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 985,
-   "createdAt": 1798280168923
+   "heat": 338,
+   "createdAt": 1798301532921
   },
   {
-   "id": "snap_tv_284200",
-   "tmdbId": 284200,
-   "title": "新聊斋",
-   "en": "新聊斋",
-   "year": 2026,
-   "rating": 7.8,
+   "id": "snap_tv_153312",
+   "tmdbId": 153312,
+   "title": "塔尔萨之王",
+   "en": "Tulsa King",
+   "year": 2022,
+   "rating": 8.3,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
+    "犯罪",
     "剧情",
-    "奇幻"
+    "喜剧"
    ],
-   "region": "中国大陆",
+   "region": "美国",
    "director": "—",
    "cast": [],
    "tags": [
     "TMDB"
    ],
    "badge": "",
-   "desc": "市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。",
-   "poster": "https://image.tmdb.org/t/p/w500/dng0wh3j1DgTc6YCdCnNd4oxnmu.jpg",
+   "desc": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
+   "poster": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
    "videoSrc": "",
-   "yt": "MV5opBO-RCI",
+   "yt": "aaQSScwZPbA",
    "bili": "",
-   "vip": false,
+   "vip": true,
    "status": "published",
-   "heat": 400,
-   "createdAt": 1798280108923
-  },
-  {
-   "id": "snap_tv_297430",
-   "tmdbId": 297430,
-   "title": "紫色大丽花",
-   "en": "紫色大丽花",
-   "year": 2026,
-   "rating": 9.5,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "中国大陆",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。",
-   "poster": "https://image.tmdb.org/t/p/w500/ca6Jb9iBOJqt0w9EQV3mHBjuZc4.jpg",
-   "videoSrc": "",
-   "yt": "eAcXEEsGr0M",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 212,
-   "createdAt": 1798280048923
+   "heat": 1671,
+   "createdAt": 1798301472921
   },
   {
    "id": "snap_tv_124364",
@@ -2401,20 +2373,21 @@
    "vip": true,
    "status": "published",
    "heat": 1525,
-   "createdAt": 1798279988923
+   "createdAt": 1798301412921
   },
   {
-   "id": "snap_tv_320909",
-   "tmdbId": 320909,
-   "title": "萤火虫的出嫁",
-   "en": "ホタルの嫁入り",
-   "year": 2026,
+   "id": "snap_tv_220542",
+   "tmdbId": 220542,
+   "title": "药屋少女的呢喃",
+   "en": "薬屋のひとりごと",
+   "year": 2023,
    "rating": 8.7,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
     "动画",
+    "悬疑",
     "剧情"
    ],
    "region": "日本",
@@ -2424,47 +2397,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "在女人被视为家中财产的时代。故事起始生于名门世家又天生丽质，却被宣告时日无多的伯爵家千金·桐谷纱都子。她的梦想是嫁入名门，成为父亲的骄傲。可是在某天夜里，她遭不明人士算计，被绑架了。面对正好在紧要关头时出现的杀手·后藤进平，纱都子情急之下撒谎说道：“我们结婚吧！只要跟我在一起，便能获得一切。”认定纱都子是“真命天女”，疯狂爱着她的进平；以及在自身使命与对进平的感情间摇摆不定的纱都子。在此展现的，是两人专一却不被容许的恋情。这是个爱太沉重的杀手与命不久矣千金的狂爱故事。",
-   "poster": "https://image.tmdb.org/t/p/w500/1Ai8YqNqe2PYEJGvWRdGTAnpBEr.jpg",
+   "desc": "花街出身的药师少女猫猫被拐入后宫做下人，凭借对毒药与药物的丰富知识和敏锐的洞察力，卷入宫中接连发生的疑难事件，并与神秘宦官壬氏一同揭开重重谜团。",
+   "poster": "https://image.tmdb.org/t/p/w500/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
    "videoSrc": "",
-   "yt": "kLfQNqd_NA0",
+   "yt": "3lfb_KeqdEM",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 273,
-   "createdAt": 1798279928923
-  },
-  {
-   "id": "snap_tv_236356",
-   "tmdbId": 236356,
-   "title": "家族计划",
-   "en": "가족계획",
-   "year": 2024,
-   "rating": 8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "犯罪",
-    "喜剧"
-   ],
-   "region": "韩国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "讲述为了生存而伪装成家人的特殊能力者们，面对威胁他们的穷凶极恶的犯罪分子，用与众不同的方式将其消灭的故事。",
-   "poster": "https://image.tmdb.org/t/p/w500/bcQ1FqHOS4XO8WjuNg9zEUxDHcW.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 358,
-   "createdAt": 1798279868923
+   "heat": 985,
+   "createdAt": 1798301352921
   },
   {
    "id": "snap_tv_291507",
@@ -2495,453 +2436,22 @@
    "vip": false,
    "status": "published",
    "heat": 517,
-   "createdAt": 1798279808923
+   "createdAt": 1798301292921
   },
   {
-   "id": "snap_tv_37854",
-   "tmdbId": 37854,
-   "title": "航海王",
-   "en": "ワンピース",
-   "year": 1999,
-   "rating": 8.8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动作",
-    "喜剧",
-    "动画"
-   ],
-   "region": "日本",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "拥有财富、名声、势力，拥有整个世界的海贼王 – 哥尔·D·罗杰，他在临刑前的一句话，让人们趋之若鹜奔向大海。“想要我的财宝吗？想要的话可以全部给你，去找吧！我把所有财宝都放在那里。”于是所有男子汉航向伟大的航路追逐梦想，世界开始迎接“大海贼时代”。",
-   "poster": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
-   "videoSrc": "",
-   "yt": "1KMcoJBMWE4",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 760,
-   "createdAt": 1798279748923
-  },
-  {
-   "id": "snap_tv_456",
-   "tmdbId": 456,
-   "title": "辛普森一家",
-   "en": "The Simpsons",
-   "year": 1989,
-   "rating": 8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动画",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "辛普森一家是来自美国普通的五口之家，荷马是春田镇核能工厂的安全检查员，母亲马芝曾经是一个很有思想的女性，自从嫁给荷马后渐渐地适应了主妇生活的定式。巴特是家中的长子，天性顽皮的巴特经常爱玩一些恶作剧，以至于经常惹麻烦。妹妹丽莎是一个很聪明的孩子，同时还是素食主义者，佛教徒，爵士乐。小女马姬是一个永远长不大的孩子。故事设定于虚构小镇春田镇，从许多角度对美国的文化与社会、人的条件和电视本身进行了幽默的嘲讽，经久不衰。",
-   "poster": "https://image.tmdb.org/t/p/w500/muSolUGIvAjrH7VynyJwOyMAtsY.jpg",
-   "videoSrc": "",
-   "yt": "_jgYEYERYFQ",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2281,
-   "createdAt": 1798279688923
-  },
-  {
-   "id": "snap_tv_33238",
-   "tmdbId": 33238,
-   "title": "Running Man",
-   "en": "런닝맨",
-   "year": 2010,
+   "id": "snap_tv_213375",
+   "tmdbId": 213375,
+   "title": "幻视任务",
+   "en": "VisionQuest",
+   "year": 2026,
    "rating": 8.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧"
-   ],
-   "region": "韩国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "韩国顶尖艺人们完成散落各处的任务，在不停的奔跑与紧张刺激的对决中，全面公开韩国各地标不为人知的另一面。",
-   "poster": "https://image.tmdb.org/t/p/w500/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
-   "videoSrc": "",
-   "yt": "v90RObJapJI",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 4807,
-   "createdAt": 1798279628923
-  },
-  {
-   "id": "snap_tv_94722",
-   "tmdbId": 94722,
-   "title": "每日新闻",
-   "en": "Tagesschau",
-   "year": 1952,
-   "rating": 6.7,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "德国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "今日新闻是德国的一档电视新闻节目，1952年12月26日开播，起初由西北德广播公司制作，现由位于汉堡的“ARD时事”制作，在ARD平台上对德国全国播出，德国公共广播联盟部分成员台及tagesschau24、3sat、Phoenix、ARD-alpha电视台同步转播，其中20:00档为主新闻时段，时长15分钟。",
-   "poster": "https://image.tmdb.org/t/p/w500/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 4395,
-   "createdAt": 1798279568923
-  },
-  {
-   "id": "snap_tv_11890",
-   "tmdbId": 11890,
-   "title": "好时光坏时光",
-   "en": "Goede Tijden, Slechte Tijden",
-   "year": 1990,
-   "rating": 4.8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "海外",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "荷兰最长寿的肥皂剧，围绕阿尔伯茨、桑德斯、德容、范霍滕和鲍惠斯几个家族在虚构小镇梅尔戴克的生活展开，讲述他们的爱恨情仇与家族纠葛。",
-   "poster": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 3568,
-   "createdAt": 1798279508923
-  },
-  {
-   "id": "snap_tv_22980",
-   "tmdbId": 22980,
-   "title": "安迪·科恩的现场观察",
-   "en": "Watch What Happens Live with Andy Cohen",
-   "year": 2009,
-   "rating": 4.9,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "布拉沃电视台的高管安迪·科恩与名人和真人秀明星一起畅聊流行文化议题。",
-   "poster": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2938,
-   "createdAt": 1798279448923
-  },
-  {
-   "id": "snap_tv_72879",
-   "tmdbId": 72879,
-   "title": "明天属于我们",
-   "en": "Demain nous appartient",
-   "year": 2017,
-   "rating": 6.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "剧情"
-   ],
-   "region": "法国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "这个故事聚焦于法国塞特的人们。他们的生活被家庭纷争、爱情和日常琐事所点缀，但同时也被涉及警察调查、秘密和背叛的阴谋所笼罩。",
-   "poster": "https://image.tmdb.org/t/p/w500/zd4wQCN8rOC8zNd12IU2PLiRACx.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2738,
-   "createdAt": 1798279388923
-  },
-  {
-   "id": "snap_tv_65733",
-   "tmdbId": 65733,
-   "title": "哆啦A梦",
-   "en": "ドラえもん",
-   "year": 2005,
-   "rating": 8.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动作",
-    "动画",
-    "喜剧"
-   ],
-   "region": "日本",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "水田山葵版电视动画（水田わさび版）简称水田版动画，又称朝日电视台版《哆啦A梦》第二季动画、第三代《哆啦A梦》动画、《哆啦A梦》动画第三版、《哆啦A梦》第三版动画、第三代《哆啦A梦》动画等。自2005年4月15日开始，在朝日电视台上映的电视动画，目前仍持续播映中，因哆啦A梦声优为水田山葵而得名。日语中将前作大山版简称作“のぶドラ”（直译：羡代哆啦/Nobu Dora），本作水田版简称作“わさドラ”（直译：山葵哆啦/Wasa Dora）。\n\n台湾华视在播出时为了与称为《哆啦A梦》的大山版分别，将其称作《新哆啦A梦》；在中国常称《哆啦A梦新番》；在香港则不做任何分别续用《多啦A梦》，然而在英文版电子节目表或播放平台上则使用了《New Doraemon》。",
-   "poster": "https://image.tmdb.org/t/p/w500/2R1F6QbSefVGTwUgpDTRgFUAZin.jpg",
-   "videoSrc": "",
-   "yt": "b-nqKIJczVE",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2838,
-   "createdAt": 1798279328923
-  },
-  {
-   "id": "snap_tv_50821",
-   "tmdbId": 50821,
-   "title": "Barátok közt",
-   "en": "Barátok közt",
-   "year": 1998,
-   "rating": 3.8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "家庭"
-   ],
-   "region": "海外",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "（TMDB 暂无中文简介）",
-   "poster": "https://image.tmdb.org/t/p/w500/mT6VFzwGPddwGjWGxzNOy4JVL8.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2282,
-   "createdAt": 1798279268923
-  },
-  {
-   "id": "snap_tv_2734",
-   "tmdbId": 2734,
-   "title": "法律与秩序：特殊受害者",
-   "en": "Law & Order: Special Victims Unit",
-   "year": 1999,
-   "rating": 8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "剧情",
-    "悬疑"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
-   "poster": "https://image.tmdb.org/t/p/w500/aRsqepBpM6QcwiAhOE1fWkpAnO5.jpg",
-   "videoSrc": "",
-   "yt": "O53wYUc_fA4",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2887,
-   "createdAt": 1798279208923
-  },
-  {
-   "id": "snap_tv_2261",
-   "tmdbId": 2261,
-   "title": "约翰尼·卡森今夜秀",
-   "en": "The Tonight Show Starring Johnny Carson",
-   "year": 1962,
-   "rating": 7.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "《约翰尼·卡森今夜秀》是一部从1962年至1992年由约翰尼·卡森主持的谈话类节目，属于《今夜秀》系列的一部分。该节目最初是在深夜时段播出。在最初的十年间，卡森主持的《今夜秀》以纽约市为基地，并不时前往加利福尼亚州的伯班克录制；直至1972年5月，节目永久迁至伯班克制作。2002年，《约翰尼·卡森今夜秀》在《电视指南》评选的“史上50大电视节目”中位列第12名。",
-   "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
-   "videoSrc": "",
-   "yt": "zyl4Vvjc7pI",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2201,
-   "createdAt": 1798279148923
-  },
-  {
-   "id": "snap_tv_13945",
-   "tmdbId": 13945,
-   "title": "好时光，坏时光",
-   "en": "Gute Zeiten, schlechte Zeiten",
-   "year": 1992,
-   "rating": 5.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "德国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "这部电视剧讲述的是来自柏林的一群年轻人的故事。他们有的还在读高中，有的已经在念大学或当学徒。年轻人生活中经历的所有高潮和低谷都是这部电视剧关注的对象，从恋爱到分手，阴谋、权势斗争甚至死亡。",
-   "poster": "https://image.tmdb.org/t/p/w500/qujVFLAlBnPU9mZElV4NZgL8iXT.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2493,
-   "createdAt": 1798279088923
-  },
-  {
-   "id": "snap_tv_1399",
-   "tmdbId": 1399,
-   "title": "权力的游戏",
-   "en": "Game of Thrones",
-   "year": 2011,
-   "rating": 8.5,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
     "奇幻",
-    "剧情",
-    "动作"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "改编自乔治·R·R·马丁的奇幻小说系列《冰与火之歌》。维斯特洛大陆上，七大贵族家族为争夺铁王座展开斗争。权谋、战争与背叛不断交织，各方势力为统治七大王国展开生死较量。",
-   "poster": "https://image.tmdb.org/t/p/w500/38mXOIoDceMzlcbuNClVnVYvSiY.jpg",
-   "videoSrc": "",
-   "yt": "KPLWWIOCOOQ",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2719,
-   "createdAt": 1798279028923
-  },
-  {
-   "id": "snap_tv_14424",
-   "tmdbId": 14424,
-   "title": "Malhação",
-   "en": "Malhação",
-   "year": 1995,
-   "rating": 6.3,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧",
     "剧情"
    ],
-   "region": "葡萄牙",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "（TMDB 暂无中文简介）",
-   "poster": "https://image.tmdb.org/t/p/w500/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2078,
-   "createdAt": 1798278968923
-  },
-  {
-   "id": "snap_tv_59941",
-   "tmdbId": 59941,
-   "title": "肥伦今夜秀",
-   "en": "The Tonight Show Starring Jimmy Fallon",
-   "year": 2014,
-   "rating": 5.8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧"
-   ],
    "region": "美国",
    "director": "—",
    "cast": [],
@@ -2949,89 +2459,28 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": " ",
-   "poster": "https://image.tmdb.org/t/p/w500/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
+   "desc": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
+   "poster": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
    "videoSrc": "",
-   "yt": "q-0YafsWK_M",
+   "yt": "sXKnmgmbkoE",
    "bili": "",
-   "vip": true,
+   "vip": false,
    "status": "published",
-   "heat": 2370,
-   "createdAt": 1798278908923
+   "heat": 497,
+   "createdAt": 1798301232921
   },
   {
-   "id": "snap_tv_2224",
-   "tmdbId": 2224,
-   "title": "每日秀",
-   "en": "The Daily Show",
-   "year": 1996,
-   "rating": 6.4,
+   "id": "snap_tv_84773",
+   "tmdbId": 84773,
+   "title": "指环王：力量之戒",
+   "en": "The Lord of the Rings: The Rings of Power",
+   "year": 2022,
+   "rating": 7.2,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "“世界上最假新闻团队”针砭时弊，探讨新闻、政治和流行文化领域中的重大事件。",
-   "poster": "https://image.tmdb.org/t/p/w500/friVBwYyvAscEMF8N7JTcDiR1xV.jpg",
-   "videoSrc": "",
-   "yt": "",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2139,
-   "createdAt": 1798278848923
-  },
-  {
-   "id": "snap_tv_498",
-   "tmdbId": 498,
-   "title": "大卫·莱特曼深夜秀",
-   "en": "Late Show with David Letterman",
-   "year": 1993,
-   "rating": 6.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "《大卫·莱特曼深夜秀》（Late Show with David Letterman）是美国CBS电视台的一档夜间脱口秀节目，由大卫·莱特曼主持。该节目于1993年8月30日首次播出，由莱特曼的制作公司Worldwide Pants Incorporated和CBS电视制作工作室联合制作。节目中的音乐总监及现场乐队——CBS交响乐团的领队是保罗·沙佛。首席编剧为马特·罗伯茨，播音员为艾伦·卡尔特。在美国各大主流深夜节目中，《大卫·莱特曼深夜秀》在累积平均观众数方面排名第二，播出集数方面位列第三。2009年，该节目的广告收入高达2.71亿美元，在同类节目中居首。\n\n在美国大多数市场，《大卫·莱特曼深夜秀》通常于东部/太平洋时间晚上11点35分播出，但录制时间为周一至周三下午4点30分，周四则分别在下午3点30分和6点进行两次录制。通常情况下，周四录的第二期节目会在当周周五播出。\n\n2002年，《大卫·莱特曼深夜秀》被《电视指南》（TV Guide）评为“有史以来最伟大的50个电视节目”中的第七名。根据与Worldwide Pants签订的合同，CBS已将该节目的播出合约延续至2014年；届时，大卫·莱特曼将超越约翰尼·卡森，成为任职时间最长的深夜脱口秀主持人。",
-   "poster": "https://image.tmdb.org/t/p/w500/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
-   "videoSrc": "",
-   "yt": "L8G-TBQQYF8",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2033,
-   "createdAt": 1798278788923
-  },
-  {
-   "id": "snap_tv_37606",
-   "tmdbId": 37606,
-   "title": "阿甘妙世界",
-   "en": "The Amazing World of Gumball",
-   "year": 2011,
-   "rating": 8.5,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动画",
-    "家庭",
+    "动作",
     "奇幻"
    ],
    "region": "美国",
@@ -3041,324 +2490,45 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "口香糖沃特森的生活，一只 12 岁的猫，在埃尔莫尔上中学。 在他的宠物、养兄弟和最好的朋友达尔文沃特森的陪伴下，他经常发现自己卷入了城市周围的各种恶作剧，在此期间他与各种家庭成员互动：阿奈斯、理查德和妮可沃特森，以及其他各种市民。",
-   "poster": "https://image.tmdb.org/t/p/w500/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
+   "desc": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到地图的最边缘，这些领土和角色将联手创造传奇，即使他们不在人世后仍流芳百世。\n\n本剧设定在托尔金的《霍比特人》和《指环王》事件前的数千年，将带领观众回到那个年代。",
+   "poster": "https://image.tmdb.org/t/p/w500/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
    "videoSrc": "",
-   "yt": "v27QcfOoonI",
+   "yt": "x8UAUAuKNcU",
    "bili": "",
-   "vip": true,
+   "vip": false,
    "status": "published",
-   "heat": 2179,
-   "createdAt": 1798278728923
+   "heat": 942,
+   "createdAt": 1798301172921
   },
   {
-   "id": "snap_tv_206559",
-   "tmdbId": 206559,
-   "title": "比勒陀利亚医院",
-   "en": "Binnelanders",
-   "year": 2005,
-   "rating": 5.5,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "海外",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "一部南非阿非利卡语肥皂剧。该剧以虚构的比内兰德诊所为中心，该诊所位于比勒陀利亚及其周边地区，剧情围绕着医院员工及病人们的磨难、创伤和困扰展开。",
-   "poster": "https://image.tmdb.org/t/p/w500/3bzECfllho8PphdYujLUIuhncJD.jpg",
-   "videoSrc": "",
-   "yt": "Uegxh8K8g3E",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1901,
-   "createdAt": 1798278668923
-  },
-  {
-   "id": "snap_tv_549",
-   "tmdbId": 549,
-   "title": "法律与秩序",
-   "en": "Law & Order",
-   "year": 1990,
-   "rating": 7.3,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "剧情"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "本片融警匪与法庭于一体的电视剧，片中讲述的犯罪基本原于真实生活，往往是近期报纸上的头条新闻。节目分为两部分，上半部分介绍警察研究现场，征询证人，提审嫌疑犯等一系列的侦破活动，后半部分详尽记录了案件侦破的后期工作，案件转交到检查官手里，检查官衡量案情，起诉，直到庭审，节奏紧凑，扣人心弦。由于最终坏人不一定被绳之于法，所以观众看的时候往往暗自捏一把汗。",
-   "poster": "https://image.tmdb.org/t/p/w500/lI6PP0ct9PV87MQweejpBIPzWOU.jpg",
-   "videoSrc": "",
-   "yt": "RzN8cPlcMTU",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2375,
-   "createdAt": 1798278608923
-  },
-  {
-   "id": "snap_tv_2661",
-   "tmdbId": 2661,
-   "title": "假面骑士",
-   "en": "仮面ライダー",
-   "year": 1971,
-   "rating": 6.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动作",
-    "奇幻",
-    "剧情"
-   ],
-   "region": "日本",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "“假面骑士系列”为1971年开始的石森章太郎为原作并由东映制作的特摄电视剧系列。系列的首部《假面骑士》于1971年4月3日播出后，受到各个年龄层观众的喜爱，并引申出更多的假面骑士后续作品。其中的主角“假面骑士”最初由漫画家石森章太郎担任形象设计，并由东映的平山亨与阿部征司负责企划并命名。所以昭和假面骑士系列均会注明原作“石森章太郎”来纪念他。石森章太郎于1998年1月28日去世后，东映株式会社所创作的平成假面骑士系列和令和假面骑士系列作品也均会注明原作“石森章太郎”来纪念他。",
-   "poster": "https://image.tmdb.org/t/p/w500/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
-   "videoSrc": "",
-   "yt": "FY4TBfTLPEM",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2414,
-   "createdAt": 1798278548923
-  },
-  {
-   "id": "snap_tv_57775",
-   "tmdbId": 57775,
-   "title": "樱桃小丸子",
-   "en": "ちびまる子ちゃん",
-   "year": 1990,
-   "rating": 7.7,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动画",
-    "喜剧"
-   ],
-   "region": "日本",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "小丸子是一名小学二年级的女生，她活泼、好动、懒惰、什么事情都拖到最后一刻才做、学习不认真、成绩平平、经常和姐姐斗气、爱幻想、做事没恒心……在小丸子身上我们或多或少都看到了自己童年的影子。如果小丸子算是一个“怪人”的话，那么她的周围可谓“怪人”多多，有点神经质的班长丸尾同学、权利欲极强的女副班长、经常和小丸子一起疯的爷爷，讨人厌的宾治同学等等，这群性格各异、精力充沛的小孩、大人们，每天都在演绎着生活的趣事，伴随着小丸子一天天长大。",
-   "poster": "https://image.tmdb.org/t/p/w500/zKFr5sAMBGwu9Scv5e6v5c7oU1I.jpg",
-   "videoSrc": "",
-   "yt": "QhYZOyOiHKI",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2202,
-   "createdAt": 1798278488923
-  },
-  {
-   "id": "snap_tv_1416",
-   "tmdbId": 1416,
-   "title": "实习医生格蕾",
-   "en": "Grey's Anatomy",
-   "year": 2005,
-   "rating": 8.2,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "西雅图格雷斯医院迎来新一批实习生，梅雷迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需要以良好表现争夺住院医师正式席位。进入医院伊始，梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注定充满高密度的压力竞争与荷尔蒙……",
-   "poster": "https://image.tmdb.org/t/p/w500/3kI8vHDly1RVE5FrWDozY2Km8fI.jpg",
-   "videoSrc": "",
-   "yt": "qbkEtYz9acA",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2095,
-   "createdAt": 1798278428923
-  },
-  {
-   "id": "snap_tv_61818",
-   "tmdbId": 61818,
-   "title": "塞斯晚间脱口秀",
-   "en": "Late Night with Seth Meyers",
-   "year": 2014,
-   "rating": 5.1,
+   "id": "snap_tv_231620",
+   "tmdbId": 231620,
+   "title": "现在就出发",
+   "en": "现在就出发",
+   "year": 2023,
+   "rating": 6.7,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
     "喜剧"
    ],
-   "region": "美国",
+   "region": "中国大陆",
    "director": "—",
    "cast": [],
    "tags": [
     "TMDB"
    ],
    "badge": "",
-   "desc": "塞斯·迈尔斯是《周六夜现场》王牌栏目《周末更新》的元老级主播，如今他将接棒吉米·法伦成为NBC《深夜秀》的新任主持人。这档汇聚顶级明星、经典喜剧与巅峰音乐人的深夜脱口秀，即将迎来这位艾美奖获奖编剧的独特幽默。作为《周六夜现场》的首席编剧，迈尔斯以机敏才思与精准笑点著称，其犀利的讽刺段子更是深入人心。随着吉米·法伦移师《今夜秀》，迈尔斯正式告别工作十余年的《周六夜现场》，开启《深夜秀》的全新征程。",
-   "poster": "https://image.tmdb.org/t/p/w500/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
+   "desc": "《现在就出发》是由腾讯视频出品，一生向扬联合出品出的户外真人秀 。节目一方面为观众展现了祖国引人入胜的山河风光、自然美景，另一方面展现出嘉宾们与大自然相处的生活观，带领观众一起逃离都市水泥森林，打造秘境里的充电之旅。",
+   "poster": "https://image.tmdb.org/t/p/w500/dtW4geMnFX2YCx6n3Ao0LkR14Hu.jpg",
    "videoSrc": "",
-   "yt": "rLwbzGyC6t4",
+   "yt": "kDS4KD1VRaQ",
    "bili": "",
-   "vip": true,
+   "vip": false,
    "status": "published",
-   "heat": 1893,
-   "createdAt": 1798278368923
-  },
-  {
-   "id": "snap_tv_63770",
-   "tmdbId": 63770,
-   "title": "斯蒂芬·科尔伯特深夜秀",
-   "en": "The Late Show with Stephen Colbert",
-   "year": 2015,
-   "rating": 6.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "斯蒂芬·科尔伯特将他标志性的讽刺和喜剧带到了《斯蒂芬·科尔伯特深夜秀》中，这是一档排名第一的深夜节目。在节目中，他与各种各样的嘉宾谈论政治、娱乐、商业、音乐、科技等领域的新闻和热点话题。该节目由乐队指挥乔恩·巴蒂斯特（Jon Batiste）和他的乐队“留下的人”（Stay Human）伴奏，这档获得艾美奖提名的节目在著名的埃德·沙利文剧院播出。斯蒂芬·科尔伯特、克里斯·利赫特（Chris Licht）、汤姆·珀塞尔（Tom Purcell）和乔恩·斯图尔特（Jon Stewart）担任执行制片人。巴里·朱利安（Barry Julien）和丹尼斯·雷里格（Denise Rehrig）担任联合执行制片人。",
-   "poster": "https://image.tmdb.org/t/p/w500/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
-   "videoSrc": "",
-   "yt": "aPIf3YMiUwc",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1828,
-   "createdAt": 1798278308923
-  },
-  {
-   "id": "snap_tv_4614",
-   "tmdbId": 4614,
-   "title": "海军罪案调查处",
-   "en": "NCIS",
-   "year": 2003,
-   "rating": 7.6,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "剧情",
-    "动作"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "NCIS（海军犯罪调查机构）是一部关于一支特工小组的动作剧集，这支小组隶属五角大楼的特别部门，肩负着调查任何有一丝证据证明与海军及海军陆战队人员有关的犯罪，且不论其级别或职位的高低。领导这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调查员与审问员是个机智、强硬并且为了完成任务愿意打破常规的人。直接受Gibbs领导的是Anthony DiNozzo特工，作为一名前重案组探员，其出色的本能来自于大量的调查经验。之后加入他们俩的是Kate Todd，一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。还有从事技术分析工作的Abby Sciuto，是一名天才科学家，她那黑色幽默与哥特风格的装扮相得益彰。新加入小队的是Timothy McGee，麻省理工学院（MIT，剧中经常会提到）的毕业生，他对电脑的精通使他在Gibbs率领的小组中成为一名见习特工。在小组背后默默支持的是法医Donald \\\"Ducky\\\" Mallard，他见多识广。从谋杀、间谍活动到恐怖活动、盗窃潜艇，这些特工们为了调查所有与海军及海军陆战队相关的犯罪活动，足迹遍布全世界。",
-   "poster": "https://image.tmdb.org/t/p/w500/eNvZwtRpfdCFRECiaRfuC1DrVIu.jpg",
-   "videoSrc": "",
-   "yt": "BhtDgn31XZo",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2006,
-   "createdAt": 1798278248923
-  },
-  {
-   "id": "snap_tv_1434",
-   "tmdbId": 1434,
-   "title": "恶搞之家",
-   "en": "Family Guy",
-   "year": 1999,
-   "rating": 7.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动画",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "一部病态、扭曲、政治不正确，却又「妙不可言」的动画剧集，讲述问题重重的格里芬一家的种种冒险。笨手笨脚的皮特和任劳任怨的露易丝育有三个孩子：斯图威，聪明却残忍的婴儿，一心要杀死母亲、统治世界；梅格，家里的老大，也是全镇最不受欢迎的女孩；克里斯，排行老二，脑子不太聪明，却对电影满腔热情。还有家里最后一位成员布莱恩：一条会说话的狗，远不只是宠物，他一边啜着马提尼，一边管着斯图威，也理清自己生活里的一堆麻烦。",
-   "poster": "https://image.tmdb.org/t/p/w500/gRi80SuiWoTlmBwkznXOSjo8bTS.jpg",
-   "videoSrc": "",
-   "yt": "x-jJ41Qhqb0",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1925,
-   "createdAt": 1798278188923
-  },
-  {
-   "id": "snap_tv_5920",
-   "tmdbId": 5920,
-   "title": "超感神探",
-   "en": "The Mentalist",
-   "year": 2008,
-   "rating": 8.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "剧情",
-    "悬疑"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "《超感神探》英文片名为《The Mentalist》，由美国 CBS 发行，金球奖提名者西蒙·贝克 (Simon Baker) 主演，饰演一位过去曾长期在媒体上发表各类关于精神疾病和超自然感觉的文章，并且一直担任电视谈话节目的嘉宾。他俨然是一个心理专家，但这位“半名人”自己也承认，他所谓的“超自然能力”纯粹是糊弄人的骗局－－只不过他的观察力和感知力远比别人强而已。如今，从“名人圈”里“卸甲归田”的简 (Jane) 当上了加利福尼亚调查局 (CBI) 专案调查组的独立顾问。他利用自己的“超感”特长连续破获了多起公众关注度高的疑难悬案，惊人的破案效率和成功记录让很多人连呼“神人” 。但是在调查局内，大家都知道简的底细－－他是个缺乏纪律感、不愿意按规矩办事的家伙。\n\n古板严肃、一切只知道照本宣科的高级特工里斯本（Teresa Lisbon，罗宾·唐尼 Robin Tunney 饰，代表作《越狱 Prison Break》）拿简非常头疼。她不喜欢简公私不明、轻重不分的性格。但另一方面，她也不得不承认：简的作用无人可替代，他的判断力对同事们来说非常有价值。\n\n里斯本手下的得力乾将包括聪明的金博尔·乔（Kimball Cho，蒂姆·康 Tim Kang 饰， 代表作《第一滴血 Rambo》）和韦恩·瑞斯比（Wayne Rigsby，欧文·约曼 Owain Yeoman 饰，代表作《The Nine》），还有一名毫无经验的新手格蕾丝·范·佩尔特（Grace Van Pelt，阿曼达·莱赫提 Amanda Righetti 饰）。",
-   "poster": "https://image.tmdb.org/t/p/w500/iabiheoeDk9uEZrsFJRySIEPNap.jpg",
-   "videoSrc": "",
-   "yt": "GXEocd6WZog",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2025,
-   "createdAt": 1798278128923
+   "heat": 599,
+   "createdAt": 1798301112921
   },
   {
    "id": "snap_tv_107113",
@@ -3390,7 +2560,870 @@
    "vip": true,
    "status": "published",
    "heat": 1796,
-   "createdAt": 1798278068923
+   "createdAt": 1798301052921
+  },
+  {
+   "id": "snap_tv_37854",
+   "tmdbId": 37854,
+   "title": "航海王",
+   "en": "ワンピース",
+   "year": 1999,
+   "rating": 8.8,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "喜剧",
+    "动画"
+   ],
+   "region": "日本",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "拥有财富、名声、势力，拥有整个世界的海贼王 – 哥尔·D·罗杰，他在临刑前的一句话，让人们趋之若鹜奔向大海。“想要我的财宝吗？想要的话可以全部给你，去找吧！我把所有财宝都放在那里。”于是所有男子汉航向伟大的航路追逐梦想，世界开始迎接“大海贼时代”。",
+   "poster": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
+   "videoSrc": "",
+   "yt": "1KMcoJBMWE4",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 760,
+   "createdAt": 1798300992921
+  },
+  {
+   "id": "snap_tv_33238",
+   "tmdbId": 33238,
+   "title": "Running Man",
+   "en": "런닝맨",
+   "year": 2010,
+   "rating": 8.1,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧"
+   ],
+   "region": "韩国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "韩国顶尖艺人们完成散落各处的任务，在不停的奔跑与紧张刺激的对决中，全面公开韩国各地标不为人知的另一面。",
+   "poster": "https://image.tmdb.org/t/p/w500/15SMnscZqd7HZ0bzruatOcKUlOV.jpg",
+   "videoSrc": "",
+   "yt": "v90RObJapJI",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 4807,
+   "createdAt": 1798300932921
+  },
+  {
+   "id": "snap_tv_94722",
+   "tmdbId": 94722,
+   "title": "每日新闻",
+   "en": "Tagesschau",
+   "year": 1952,
+   "rating": 6.7,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "德国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "今日新闻是德国的一档电视新闻节目，1952年12月26日开播，起初由西北德广播公司制作，现由位于汉堡的“ARD时事”制作，在ARD平台上对德国全国播出，德国公共广播联盟部分成员台及tagesschau24、3sat、Phoenix、ARD-alpha电视台同步转播，其中20:00档为主新闻时段，时长15分钟。",
+   "poster": "https://image.tmdb.org/t/p/w500/7dFZJ2ZJJdcmkp05B9NWlqTJ5tq.jpg",
+   "videoSrc": "",
+   "yt": "",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 4395,
+   "createdAt": 1798300872921
+  },
+  {
+   "id": "snap_tv_11890",
+   "tmdbId": 11890,
+   "title": "好时光坏时光",
+   "en": "Goede Tijden, Slechte Tijden",
+   "year": 1990,
+   "rating": 4.8,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "海外",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "荷兰最长寿的肥皂剧，围绕阿尔伯茨、桑德斯、德容、范霍滕和鲍惠斯几个家族在虚构小镇梅尔戴克的生活展开，讲述他们的爱恨情仇与家族纠葛。",
+   "poster": "https://image.tmdb.org/t/p/w500/p1oXgtJ0q0wAcEp3tHA5DpiynxL.jpg",
+   "videoSrc": "",
+   "yt": "",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 3568,
+   "createdAt": 1798300812921
+  },
+  {
+   "id": "snap_tv_22980",
+   "tmdbId": 22980,
+   "title": "安迪·科恩的现场观察",
+   "en": "Watch What Happens Live with Andy Cohen",
+   "year": 2009,
+   "rating": 4.9,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "布拉沃电视台的高管安迪·科恩与名人和真人秀明星一起畅聊流行文化议题。",
+   "poster": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+   "videoSrc": "",
+   "yt": "",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2938,
+   "createdAt": 1798300752921
+  },
+  {
+   "id": "snap_tv_72879",
+   "tmdbId": 72879,
+   "title": "明天属于我们",
+   "en": "Demain nous appartient",
+   "year": 2017,
+   "rating": 6.1,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "犯罪",
+    "剧情"
+   ],
+   "region": "法国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "这个故事聚焦于法国塞特的人们。他们的生活被家庭纷争、爱情和日常琐事所点缀，但同时也被涉及警察调查、秘密和背叛的阴谋所笼罩。",
+   "poster": "https://image.tmdb.org/t/p/w500/zd4wQCN8rOC8zNd12IU2PLiRACx.jpg",
+   "videoSrc": "",
+   "yt": "",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2738,
+   "createdAt": 1798300692921
+  },
+  {
+   "id": "snap_tv_65733",
+   "tmdbId": 65733,
+   "title": "哆啦A梦",
+   "en": "ドラえもん",
+   "year": 2005,
+   "rating": 8.1,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "动画",
+    "喜剧"
+   ],
+   "region": "日本",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "水田山葵版电视动画（水田わさび版）简称水田版动画，又称朝日电视台版《哆啦A梦》第二季动画、第三代《哆啦A梦》动画、《哆啦A梦》动画第三版、《哆啦A梦》第三版动画、第三代《哆啦A梦》动画等。自2005年4月15日开始，在朝日电视台上映的电视动画，目前仍持续播映中，因哆啦A梦声优为水田山葵而得名。日语中将前作大山版简称作“のぶドラ”（直译：羡代哆啦/Nobu Dora），本作水田版简称作“わさドラ”（直译：山葵哆啦/Wasa Dora）。\n\n台湾华视在播出时为了与称为《哆啦A梦》的大山版分别，将其称作《新哆啦A梦》；在中国常称《哆啦A梦新番》；在香港则不做任何分别续用《多啦A梦》，然而在英文版电子节目表或播放平台上则使用了《New Doraemon》。",
+   "poster": "https://image.tmdb.org/t/p/w500/2R1F6QbSefVGTwUgpDTRgFUAZin.jpg",
+   "videoSrc": "",
+   "yt": "b-nqKIJczVE",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2838,
+   "createdAt": 1798300632921
+  },
+  {
+   "id": "snap_tv_50821",
+   "tmdbId": 50821,
+   "title": "Barátok közt",
+   "en": "Barátok közt",
+   "year": 1998,
+   "rating": 3.8,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "家庭"
+   ],
+   "region": "海外",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "（TMDB 暂无中文简介）",
+   "poster": "https://image.tmdb.org/t/p/w500/mT6VFzwGPddwGjWGxzNOy4JVL8.jpg",
+   "videoSrc": "",
+   "yt": "",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2282,
+   "createdAt": 1798300572921
+  },
+  {
+   "id": "snap_tv_2734",
+   "tmdbId": 2734,
+   "title": "法律与秩序：特殊受害者",
+   "en": "Law & Order: Special Victims Unit",
+   "year": 1999,
+   "rating": 8,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "犯罪",
+    "剧情",
+    "悬疑"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "被残忍杀害的年轻女子、被虐的婴儿、被近亲性侵害的女童、家暴阴影下手足无措的妇女、失调扭曲的家庭关系、很想用心但每每力有未迨的父母、杵在社会家庭人际边缘人性的灰色地带。SVU每回总是触动那块让人无从防备的柔软地带，可爱的孩童，无辜的弱势个体（受性侵害者、同性恋、精神病患），每个人都多少有些经验感触的亲子、家庭关系。不见得得是多复杂的剧情，像今天，忙于工作单亲母亲剧烈摇晃死自己的一岁多幼女(Shake Syndrome)，幼小无辜的女孩在母亲一时的暴怒下被辗压击碎，但另一方面你多了解那种拉扯在工作亲子关系中的心力交瘁，可爱时像天使哭闹起来却像恶魔一样让你抓狂的孩子，要怎么以审判指控那、为了不舍得看到无恢复希望的孩子继续受到病痛折磨而毅然决定停止呼吸器，哪怕这将使自己已因杀罪被起诉的母亲？是以就算这是再滥情的一种搬演、操控，每每总还是让观众溃不成军...",
+   "poster": "https://image.tmdb.org/t/p/w500/aRsqepBpM6QcwiAhOE1fWkpAnO5.jpg",
+   "videoSrc": "",
+   "yt": "O53wYUc_fA4",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2887,
+   "createdAt": 1798300512921
+  },
+  {
+   "id": "snap_tv_2261",
+   "tmdbId": 2261,
+   "title": "约翰尼·卡森今夜秀",
+   "en": "The Tonight Show Starring Johnny Carson",
+   "year": 1962,
+   "rating": 7.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "《约翰尼·卡森今夜秀》是一部从1962年至1992年由约翰尼·卡森主持的谈话类节目，属于《今夜秀》系列的一部分。该节目最初是在深夜时段播出。在最初的十年间，卡森主持的《今夜秀》以纽约市为基地，并不时前往加利福尼亚州的伯班克录制；直至1972年5月，节目永久迁至伯班克制作。2002年，《约翰尼·卡森今夜秀》在《电视指南》评选的“史上50大电视节目”中位列第12名。",
+   "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+   "videoSrc": "",
+   "yt": "zyl4Vvjc7pI",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2201,
+   "createdAt": 1798300452921
+  },
+  {
+   "id": "snap_tv_13945",
+   "tmdbId": 13945,
+   "title": "好时光，坏时光",
+   "en": "Gute Zeiten, schlechte Zeiten",
+   "year": 1992,
+   "rating": 5.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "德国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "这部电视剧讲述的是来自柏林的一群年轻人的故事。他们有的还在读高中，有的已经在念大学或当学徒。年轻人生活中经历的所有高潮和低谷都是这部电视剧关注的对象，从恋爱到分手，阴谋、权势斗争甚至死亡。",
+   "poster": "https://image.tmdb.org/t/p/w500/qujVFLAlBnPU9mZElV4NZgL8iXT.jpg",
+   "videoSrc": "",
+   "yt": "",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2493,
+   "createdAt": 1798300392921
+  },
+  {
+   "id": "snap_tv_1399",
+   "tmdbId": 1399,
+   "title": "权力的游戏",
+   "en": "Game of Thrones",
+   "year": 2011,
+   "rating": 8.5,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "奇幻",
+    "剧情",
+    "动作"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "改编自乔治·R·R·马丁的奇幻小说系列《冰与火之歌》。维斯特洛大陆上，七大贵族家族为争夺铁王座展开斗争。权谋、战争与背叛不断交织，各方势力为统治七大王国展开生死较量。",
+   "poster": "https://image.tmdb.org/t/p/w500/38mXOIoDceMzlcbuNClVnVYvSiY.jpg",
+   "videoSrc": "",
+   "yt": "KPLWWIOCOOQ",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2719,
+   "createdAt": 1798300332921
+  },
+  {
+   "id": "snap_tv_14424",
+   "tmdbId": 14424,
+   "title": "Malhação",
+   "en": "Malhação",
+   "year": 1995,
+   "rating": 6.3,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧",
+    "剧情"
+   ],
+   "region": "葡萄牙",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "（TMDB 暂无中文简介）",
+   "poster": "https://image.tmdb.org/t/p/w500/bF24r2FxsjzgkJcrbBU8RC9JVoU.jpg",
+   "videoSrc": "",
+   "yt": "",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2078,
+   "createdAt": 1798300272921
+  },
+  {
+   "id": "snap_tv_59941",
+   "tmdbId": 59941,
+   "title": "肥伦今夜秀",
+   "en": "The Tonight Show Starring Jimmy Fallon",
+   "year": 2014,
+   "rating": 5.8,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": " ",
+   "poster": "https://image.tmdb.org/t/p/w500/1N4o5PmmqhlVDrcdJ2RlCFWbLGX.jpg",
+   "videoSrc": "",
+   "yt": "q-0YafsWK_M",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2370,
+   "createdAt": 1798300212921
+  },
+  {
+   "id": "snap_tv_456",
+   "tmdbId": 456,
+   "title": "辛普森一家",
+   "en": "The Simpsons",
+   "year": 1989,
+   "rating": 8,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "辛普森一家是来自美国普通的五口之家，荷马是春田镇核能工厂的安全检查员，母亲马芝曾经是一个很有思想的女性，自从嫁给荷马后渐渐地适应了主妇生活的定式。巴特是家中的长子，天性顽皮的巴特经常爱玩一些恶作剧，以至于经常惹麻烦。妹妹丽莎是一个很聪明的孩子，同时还是素食主义者，佛教徒，爵士乐。小女马姬是一个永远长不大的孩子。故事设定于虚构小镇春田镇，从许多角度对美国的文化与社会、人的条件和电视本身进行了幽默的嘲讽，经久不衰。",
+   "poster": "https://image.tmdb.org/t/p/w500/muSolUGIvAjrH7VynyJwOyMAtsY.jpg",
+   "videoSrc": "",
+   "yt": "_jgYEYERYFQ",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2281,
+   "createdAt": 1798300152921
+  },
+  {
+   "id": "snap_tv_2224",
+   "tmdbId": 2224,
+   "title": "每日秀",
+   "en": "The Daily Show",
+   "year": 1996,
+   "rating": 6.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "“世界上最假新闻团队”针砭时弊，探讨新闻、政治和流行文化领域中的重大事件。",
+   "poster": "https://image.tmdb.org/t/p/w500/friVBwYyvAscEMF8N7JTcDiR1xV.jpg",
+   "videoSrc": "",
+   "yt": "",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2139,
+   "createdAt": 1798300092921
+  },
+  {
+   "id": "snap_tv_498",
+   "tmdbId": 498,
+   "title": "大卫·莱特曼深夜秀",
+   "en": "Late Show with David Letterman",
+   "year": 1993,
+   "rating": 6.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "《大卫·莱特曼深夜秀》（Late Show with David Letterman）是美国CBS电视台的一档夜间脱口秀节目，由大卫·莱特曼主持。该节目于1993年8月30日首次播出，由莱特曼的制作公司Worldwide Pants Incorporated和CBS电视制作工作室联合制作。节目中的音乐总监及现场乐队——CBS交响乐团的领队是保罗·沙佛。首席编剧为马特·罗伯茨，播音员为艾伦·卡尔特。在美国各大主流深夜节目中，《大卫·莱特曼深夜秀》在累积平均观众数方面排名第二，播出集数方面位列第三。2009年，该节目的广告收入高达2.71亿美元，在同类节目中居首。\n\n在美国大多数市场，《大卫·莱特曼深夜秀》通常于东部/太平洋时间晚上11点35分播出，但录制时间为周一至周三下午4点30分，周四则分别在下午3点30分和6点进行两次录制。通常情况下，周四录的第二期节目会在当周周五播出。\n\n2002年，《大卫·莱特曼深夜秀》被《电视指南》（TV Guide）评为“有史以来最伟大的50个电视节目”中的第七名。根据与Worldwide Pants签订的合同，CBS已将该节目的播出合约延续至2014年；届时，大卫·莱特曼将超越约翰尼·卡森，成为任职时间最长的深夜脱口秀主持人。",
+   "poster": "https://image.tmdb.org/t/p/w500/fTBC5EpsgKmli9VQcJMtqQ08Qj4.jpg",
+   "videoSrc": "",
+   "yt": "L8G-TBQQYF8",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2033,
+   "createdAt": 1798300032921
+  },
+  {
+   "id": "snap_tv_37606",
+   "tmdbId": 37606,
+   "title": "阿甘妙世界",
+   "en": "The Amazing World of Gumball",
+   "year": 2011,
+   "rating": 8.5,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "家庭",
+    "奇幻"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "口香糖沃特森的生活，一只 12 岁的猫，在埃尔莫尔上中学。 在他的宠物、养兄弟和最好的朋友达尔文沃特森的陪伴下，他经常发现自己卷入了城市周围的各种恶作剧，在此期间他与各种家庭成员互动：阿奈斯、理查德和妮可沃特森，以及其他各种市民。",
+   "poster": "https://image.tmdb.org/t/p/w500/VYnnyA2hyxi3VUPgCA71mMtt69.jpg",
+   "videoSrc": "",
+   "yt": "v27QcfOoonI",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2179,
+   "createdAt": 1798299972921
+  },
+  {
+   "id": "snap_tv_206559",
+   "tmdbId": 206559,
+   "title": "比勒陀利亚医院",
+   "en": "Binnelanders",
+   "year": 2005,
+   "rating": 5.5,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "海外",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一部南非阿非利卡语肥皂剧。该剧以虚构的比内兰德诊所为中心，该诊所位于比勒陀利亚及其周边地区，剧情围绕着医院员工及病人们的磨难、创伤和困扰展开。",
+   "poster": "https://image.tmdb.org/t/p/w500/3bzECfllho8PphdYujLUIuhncJD.jpg",
+   "videoSrc": "",
+   "yt": "Uegxh8K8g3E",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1901,
+   "createdAt": 1798299912921
+  },
+  {
+   "id": "snap_tv_549",
+   "tmdbId": 549,
+   "title": "法律与秩序",
+   "en": "Law & Order",
+   "year": 1990,
+   "rating": 7.3,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "犯罪",
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "本片融警匪与法庭于一体的电视剧，片中讲述的犯罪基本原于真实生活，往往是近期报纸上的头条新闻。节目分为两部分，上半部分介绍警察研究现场，征询证人，提审嫌疑犯等一系列的侦破活动，后半部分详尽记录了案件侦破的后期工作，案件转交到检查官手里，检查官衡量案情，起诉，直到庭审，节奏紧凑，扣人心弦。由于最终坏人不一定被绳之于法，所以观众看的时候往往暗自捏一把汗。",
+   "poster": "https://image.tmdb.org/t/p/w500/lI6PP0ct9PV87MQweejpBIPzWOU.jpg",
+   "videoSrc": "",
+   "yt": "RzN8cPlcMTU",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2375,
+   "createdAt": 1798299852921
+  },
+  {
+   "id": "snap_tv_2661",
+   "tmdbId": 2661,
+   "title": "假面骑士",
+   "en": "仮面ライダー",
+   "year": 1971,
+   "rating": 6.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "奇幻",
+    "剧情"
+   ],
+   "region": "日本",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "“假面骑士系列”为1971年开始的石森章太郎为原作并由东映制作的特摄电视剧系列。系列的首部《假面骑士》于1971年4月3日播出后，受到各个年龄层观众的喜爱，并引申出更多的假面骑士后续作品。其中的主角“假面骑士”最初由漫画家石森章太郎担任形象设计，并由东映的平山亨与阿部征司负责企划并命名。所以昭和假面骑士系列均会注明原作“石森章太郎”来纪念他。石森章太郎于1998年1月28日去世后，东映株式会社所创作的平成假面骑士系列和令和假面骑士系列作品也均会注明原作“石森章太郎”来纪念他。",
+   "poster": "https://image.tmdb.org/t/p/w500/fIJNVBa6MJStPiOvhLV69nAdu0e.jpg",
+   "videoSrc": "",
+   "yt": "FY4TBfTLPEM",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2414,
+   "createdAt": 1798299792921
+  },
+  {
+   "id": "snap_tv_57775",
+   "tmdbId": 57775,
+   "title": "樱桃小丸子",
+   "en": "ちびまる子ちゃん",
+   "year": 1990,
+   "rating": 7.7,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "喜剧"
+   ],
+   "region": "日本",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "小丸子是一名小学二年级的女生，她活泼、好动、懒惰、什么事情都拖到最后一刻才做、学习不认真、成绩平平、经常和姐姐斗气、爱幻想、做事没恒心……在小丸子身上我们或多或少都看到了自己童年的影子。如果小丸子算是一个“怪人”的话，那么她的周围可谓“怪人”多多，有点神经质的班长丸尾同学、权利欲极强的女副班长、经常和小丸子一起疯的爷爷，讨人厌的宾治同学等等，这群性格各异、精力充沛的小孩、大人们，每天都在演绎着生活的趣事，伴随着小丸子一天天长大。",
+   "poster": "https://image.tmdb.org/t/p/w500/zKFr5sAMBGwu9Scv5e6v5c7oU1I.jpg",
+   "videoSrc": "",
+   "yt": "QhYZOyOiHKI",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2202,
+   "createdAt": 1798299732921
+  },
+  {
+   "id": "snap_tv_1416",
+   "tmdbId": 1416,
+   "title": "实习医生格蕾",
+   "en": "Grey's Anatomy",
+   "year": 2005,
+   "rating": 8.2,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "西雅图格雷斯医院迎来新一批实习生，梅雷迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需要以良好表现争夺住院医师正式席位。进入医院伊始，梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人，竟然是神经外科医生德立克·舍伯，两人纠葛就此开始；克里斯蒂娜吸引了胸外科医师普雷斯顿·伯克的注意，因为他们同样高傲和野心勃勃；乔治悄悄爱着梅雷迪斯；美丽的伊泽贝尔第一时间掀起流言，一年的实习期注定充满高密度的压力竞争与荷尔蒙……",
+   "poster": "https://image.tmdb.org/t/p/w500/3kI8vHDly1RVE5FrWDozY2Km8fI.jpg",
+   "videoSrc": "",
+   "yt": "qbkEtYz9acA",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2095,
+   "createdAt": 1798299672921
+  },
+  {
+   "id": "snap_tv_61818",
+   "tmdbId": 61818,
+   "title": "塞斯晚间脱口秀",
+   "en": "Late Night with Seth Meyers",
+   "year": 2014,
+   "rating": 5.1,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "塞斯·迈尔斯是《周六夜现场》王牌栏目《周末更新》的元老级主播，如今他将接棒吉米·法伦成为NBC《深夜秀》的新任主持人。这档汇聚顶级明星、经典喜剧与巅峰音乐人的深夜脱口秀，即将迎来这位艾美奖获奖编剧的独特幽默。作为《周六夜现场》的首席编剧，迈尔斯以机敏才思与精准笑点著称，其犀利的讽刺段子更是深入人心。随着吉米·法伦移师《今夜秀》，迈尔斯正式告别工作十余年的《周六夜现场》，开启《深夜秀》的全新征程。",
+   "poster": "https://image.tmdb.org/t/p/w500/u0ttHM5ZQCvnfL0lkueEgS4h2nI.jpg",
+   "videoSrc": "",
+   "yt": "rLwbzGyC6t4",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1893,
+   "createdAt": 1798299612921
+  },
+  {
+   "id": "snap_tv_63770",
+   "tmdbId": 63770,
+   "title": "斯蒂芬·科尔伯特深夜秀",
+   "en": "The Late Show with Stephen Colbert",
+   "year": 2015,
+   "rating": 6.1,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "斯蒂芬·科尔伯特将他标志性的讽刺和喜剧带到了《斯蒂芬·科尔伯特深夜秀》中，这是一档排名第一的深夜节目。在节目中，他与各种各样的嘉宾谈论政治、娱乐、商业、音乐、科技等领域的新闻和热点话题。该节目由乐队指挥乔恩·巴蒂斯特（Jon Batiste）和他的乐队“留下的人”（Stay Human）伴奏，这档获得艾美奖提名的节目在著名的埃德·沙利文剧院播出。斯蒂芬·科尔伯特、克里斯·利赫特（Chris Licht）、汤姆·珀塞尔（Tom Purcell）和乔恩·斯图尔特（Jon Stewart）担任执行制片人。巴里·朱利安（Barry Julien）和丹尼斯·雷里格（Denise Rehrig）担任联合执行制片人。",
+   "poster": "https://image.tmdb.org/t/p/w500/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
+   "videoSrc": "",
+   "yt": "aPIf3YMiUwc",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1828,
+   "createdAt": 1798299552921
+  },
+  {
+   "id": "snap_tv_4614",
+   "tmdbId": 4614,
+   "title": "海军罪案调查处",
+   "en": "NCIS",
+   "year": 2003,
+   "rating": 7.6,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "犯罪",
+    "剧情",
+    "动作"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "NCIS（海军犯罪调查机构）是一部关于一支特工小组的动作剧集，这支小组隶属五角大楼的特别部门，肩负着调查任何有一丝证据证明与海军及海军陆战队人员有关的犯罪，且不论其级别或职位的高低。领导这支小组并独立于海军指挥系统的是NCIS特工Leroy Jethro Gibbs，这名经验丰富的调查员与审问员是个机智、强硬并且为了完成任务愿意打破常规的人。直接受Gibbs领导的是Anthony DiNozzo特工，作为一名前重案组探员，其出色的本能来自于大量的调查经验。之后加入他们俩的是Kate Todd，一个美丽而又坚强的前特勤处特工，曾与Gibbs短兵相接。还有从事技术分析工作的Abby Sciuto，是一名天才科学家，她那黑色幽默与哥特风格的装扮相得益彰。新加入小队的是Timothy McGee，麻省理工学院（MIT，剧中经常会提到）的毕业生，他对电脑的精通使他在Gibbs率领的小组中成为一名见习特工。在小组背后默默支持的是法医Donald \\\"Ducky\\\" Mallard，他见多识广。从谋杀、间谍活动到恐怖活动、盗窃潜艇，这些特工们为了调查所有与海军及海军陆战队相关的犯罪活动，足迹遍布全世界。",
+   "poster": "https://image.tmdb.org/t/p/w500/eNvZwtRpfdCFRECiaRfuC1DrVIu.jpg",
+   "videoSrc": "",
+   "yt": "BhtDgn31XZo",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2006,
+   "createdAt": 1798299492921
+  },
+  {
+   "id": "snap_tv_1434",
+   "tmdbId": 1434,
+   "title": "恶搞之家",
+   "en": "Family Guy",
+   "year": 1999,
+   "rating": 7.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一部病态、扭曲、政治不正确，却又「妙不可言」的动画剧集，讲述问题重重的格里芬一家的种种冒险。笨手笨脚的皮特和任劳任怨的露易丝育有三个孩子：斯图威，聪明却残忍的婴儿，一心要杀死母亲、统治世界；梅格，家里的老大，也是全镇最不受欢迎的女孩；克里斯，排行老二，脑子不太聪明，却对电影满腔热情。还有家里最后一位成员布莱恩：一条会说话的狗，远不只是宠物，他一边啜着马提尼，一边管着斯图威，也理清自己生活里的一堆麻烦。",
+   "poster": "https://image.tmdb.org/t/p/w500/gRi80SuiWoTlmBwkznXOSjo8bTS.jpg",
+   "videoSrc": "",
+   "yt": "x-jJ41Qhqb0",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1925,
+   "createdAt": 1798299432921
+  },
+  {
+   "id": "snap_tv_5920",
+   "tmdbId": 5920,
+   "title": "超感神探",
+   "en": "The Mentalist",
+   "year": 2008,
+   "rating": 8.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "犯罪",
+    "剧情",
+    "悬疑"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "《超感神探》英文片名为《The Mentalist》，由美国 CBS 发行，金球奖提名者西蒙·贝克 (Simon Baker) 主演，饰演一位过去曾长期在媒体上发表各类关于精神疾病和超自然感觉的文章，并且一直担任电视谈话节目的嘉宾。他俨然是一个心理专家，但这位“半名人”自己也承认，他所谓的“超自然能力”纯粹是糊弄人的骗局－－只不过他的观察力和感知力远比别人强而已。如今，从“名人圈”里“卸甲归田”的简 (Jane) 当上了加利福尼亚调查局 (CBI) 专案调查组的独立顾问。他利用自己的“超感”特长连续破获了多起公众关注度高的疑难悬案，惊人的破案效率和成功记录让很多人连呼“神人” 。但是在调查局内，大家都知道简的底细－－他是个缺乏纪律感、不愿意按规矩办事的家伙。\n\n古板严肃、一切只知道照本宣科的高级特工里斯本（Teresa Lisbon，罗宾·唐尼 Robin Tunney 饰，代表作《越狱 Prison Break》）拿简非常头疼。她不喜欢简公私不明、轻重不分的性格。但另一方面，她也不得不承认：简的作用无人可替代，他的判断力对同事们来说非常有价值。\n\n里斯本手下的得力乾将包括聪明的金博尔·乔（Kimball Cho，蒂姆·康 Tim Kang 饰， 代表作《第一滴血 Rambo》）和韦恩·瑞斯比（Wayne Rigsby，欧文·约曼 Owain Yeoman 饰，代表作《The Nine》），还有一名毫无经验的新手格蕾丝·范·佩尔特（Grace Van Pelt，阿曼达·莱赫提 Amanda Righetti 饰）。",
+   "poster": "https://image.tmdb.org/t/p/w500/iabiheoeDk9uEZrsFJRySIEPNap.jpg",
+   "videoSrc": "",
+   "yt": "GXEocd6WZog",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2025,
+   "createdAt": 1798299372921
   },
   {
    "id": "snap_tv_15226",
@@ -3422,7 +3455,7 @@
    "vip": true,
    "status": "published",
    "heat": 1637,
-   "createdAt": 1798278008923
+   "createdAt": 1798299312921
   },
   {
    "id": "snap_tv_291",
@@ -3452,7 +3485,7 @@
    "vip": true,
    "status": "published",
    "heat": 1440,
-   "createdAt": 1798277948923
+   "createdAt": 1798299252921
   },
   {
    "id": "snap_tv_79744",
@@ -3484,7 +3517,7 @@
    "vip": true,
    "status": "published",
    "heat": 1965,
-   "createdAt": 1798277888923
+   "createdAt": 1798299192921
   },
   {
    "id": "snap_tv_1622",
@@ -3516,7 +3549,7 @@
    "vip": true,
    "status": "published",
    "heat": 1692,
-   "createdAt": 1798277828923
+   "createdAt": 1798299132921
   },
   {
    "id": "snap_tv_4057",
@@ -3548,7 +3581,7 @@
    "vip": true,
    "status": "published",
    "heat": 1745,
-   "createdAt": 1798277768923
+   "createdAt": 1798299072921
   },
   {
    "id": "snap_tv_14686",
@@ -3578,7 +3611,7 @@
    "vip": true,
    "status": "published",
    "heat": 1279,
-   "createdAt": 1798277708923
+   "createdAt": 1798299012921
   },
   {
    "id": "snap_tv_45789",
@@ -3608,7 +3641,7 @@
    "vip": true,
    "status": "published",
    "heat": 1276,
-   "createdAt": 1798277648923
+   "createdAt": 1798298952921
   },
   {
    "id": "snap_tv_65701",
@@ -3638,7 +3671,7 @@
    "vip": true,
    "status": "published",
    "heat": 1487,
-   "createdAt": 1798277588923
+   "createdAt": 1798298892921
   },
   {
    "id": "snap_tv_14610",
@@ -3668,7 +3701,7 @@
    "vip": true,
    "status": "published",
    "heat": 1312,
-   "createdAt": 1798277528923
+   "createdAt": 1798298832921
   },
   {
    "id": "snap_tv_4656",
@@ -3698,7 +3731,7 @@
    "vip": true,
    "status": "published",
    "heat": 1563,
-   "createdAt": 1798277468923
+   "createdAt": 1798298772921
   },
   {
    "id": "snap_tv_112470",
@@ -3728,7 +3761,7 @@
    "vip": true,
    "status": "published",
    "heat": 1348,
-   "createdAt": 1798277408923
+   "createdAt": 1798298712921
   },
   {
    "id": "snap_tv_16807",
@@ -3758,7 +3791,7 @@
    "vip": false,
    "status": "published",
    "heat": 1134,
-   "createdAt": 1798277348923
+   "createdAt": 1798298652921
   },
   {
    "id": "snap_tv_72896",
@@ -3788,7 +3821,7 @@
    "vip": false,
    "status": "published",
    "heat": 1141,
-   "createdAt": 1798277288923
+   "createdAt": 1798298592921
   },
   {
    "id": "snap_tv_1871",
@@ -3819,7 +3852,7 @@
    "vip": false,
    "status": "published",
    "heat": 1044,
-   "createdAt": 1798277228923
+   "createdAt": 1798298532921
   },
   {
    "id": "snap_tv_81329",
@@ -3849,7 +3882,7 @@
    "vip": false,
    "status": "published",
    "heat": 960,
-   "createdAt": 1798277168923
+   "createdAt": 1798298472921
   },
   {
    "id": "snap_tv_70672",
@@ -3879,7 +3912,7 @@
    "vip": false,
    "status": "published",
    "heat": 1171,
-   "createdAt": 1798277108923
+   "createdAt": 1798298412921
   },
   {
    "id": "snap_tv_7967",
@@ -3909,7 +3942,7 @@
    "vip": false,
    "status": "published",
    "heat": 1044,
-   "createdAt": 1798277048923
+   "createdAt": 1798298352921
   },
   {
    "id": "snap_tv_312359",
@@ -3941,7 +3974,7 @@
    "vip": false,
    "status": "published",
    "heat": 334,
-   "createdAt": 1798276988923
+   "createdAt": 1798298292921
   },
   {
    "id": "snap_tv_276161",
@@ -3973,7 +4006,7 @@
    "vip": false,
    "status": "published",
    "heat": 430,
-   "createdAt": 1798276928923
+   "createdAt": 1798298232921
   },
   {
    "id": "snap_tv_299167",
@@ -4004,7 +4037,7 @@
    "vip": false,
    "status": "published",
    "heat": 255,
-   "createdAt": 1798276868923
+   "createdAt": 1798298172921
   },
   {
    "id": "snap_tv_1396",
@@ -4035,38 +4068,7 @@
    "vip": true,
    "status": "published",
    "heat": 1286,
-   "createdAt": 1798276808923
-  },
-  {
-   "id": "snap_tv_278573",
-   "tmdbId": 278573,
-   "title": "21世纪大君夫人",
-   "en": "21세기 대군부인",
-   "year": 2026,
-   "rating": 8.9,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧",
-    "剧情"
-   ],
-   "region": "韩国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "欢迎来到21世纪的韩国，一个传统与现代交织的君主立宪制国家。在光鲜亮丽的外表下，隐藏着壁垒分明的社会阶级制度。成熙周，一位才华洋溢的财阀继承人兼首席执行官，似乎拥有一切，但出身平民的她却始终得不到应有的尊重。在诞日宴上与理安大君相遇后，她决心掌握自己的命运。她拥有一切，唯独缺少身份；而他空有尊贵的身份，实际上却一无所有。两人缔结了世纪婚约。他们能否打破社会壁垒，开创属于自己的命运？",
-   "poster": "https://image.tmdb.org/t/p/w500/etY1kHe8NTFFNHdL6FmJcNuvCLW.jpg",
-   "videoSrc": "",
-   "yt": "MOXFNE9x1G4",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 181,
-   "createdAt": 1798276748923
+   "createdAt": 1798298112921
   }
  ]
 }
