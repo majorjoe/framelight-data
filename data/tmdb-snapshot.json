@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-27T08:17:40.854Z",
+ "exportedAt": "2026-12-27T15:53:28.111Z",
  "source": "tmdb",
  "lang": "zh-CN",
  "count": 130,
@@ -41,7 +41,7 @@
    "vip": true,
    "status": "published",
    "heat": 10707,
-   "createdAt": 1798359460853
+   "createdAt": 1798386808110
   },
   {
    "id": "snap_mv_1170608",
@@ -73,7 +73,7 @@
    "vip": true,
    "status": "published",
    "heat": 3245,
-   "createdAt": 1798359400853
+   "createdAt": 1798386748110
   },
   {
    "id": "snap_mv_1457866",
@@ -81,7 +81,7 @@
    "title": "克里夫·布斯的惊险再冒险",
    "en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
    "year": 2026,
-   "rating": 7.4,
+   "rating": 7.3,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -104,7 +104,7 @@
    "vip": true,
    "status": "published",
    "heat": 2213,
-   "createdAt": 1798359340853
+   "createdAt": 1798386688110
   },
   {
    "id": "snap_mv_940009",
@@ -136,38 +136,7 @@
    "vip": true,
    "status": "published",
    "heat": 1682,
-   "createdAt": 1798359280853
-  },
-  {
-   "id": "snap_mv_1562642",
-   "tmdbId": 1562642,
-   "title": "鬼影战士",
-   "en": "Ghost Soldier",
-   "year": 2026,
-   "rating": 7.9,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "动作",
-    "惊悚"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "亨利·“菲兹”·菲茨杰拉德独自隐居家乡，过着与世隔绝的生活。当一家实力雄厚的外国企业企图强占当地居民的土地时，他被迫挺身而出。身为前特种部队士兵和先进武器研发人员，他凭借精湛的军事技能展开反击。",
-   "poster": "https://image.tmdb.org/t/p/w500/joSkX4O55b68q5gDRlHuQGtGVa2.jpg",
-   "videoSrc": "",
-   "yt": "UKaWzMf9Ybc",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1551,
-   "createdAt": 1798359220853
+   "createdAt": 1798386628110
   },
   {
    "id": "snap_mv_969681",
@@ -199,7 +168,38 @@
    "vip": true,
    "status": "published",
    "heat": 2488,
-   "createdAt": 1798359160853
+   "createdAt": 1798386568110
+  },
+  {
+   "id": "snap_mv_1562642",
+   "tmdbId": 1562642,
+   "title": "鬼影战士",
+   "en": "Ghost Soldier",
+   "year": 2026,
+   "rating": 7.8,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "惊悚"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "亨利·“菲兹”·菲茨杰拉德独自隐居家乡，过着与世隔绝的生活。当一家实力雄厚的外国企业企图强占当地居民的土地时，他被迫挺身而出。身为前特种部队士兵和先进武器研发人员，他凭借精湛的军事技能展开反击。",
+   "poster": "https://image.tmdb.org/t/p/w500/joSkX4O55b68q5gDRlHuQGtGVa2.jpg",
+   "videoSrc": "",
+   "yt": "UKaWzMf9Ybc",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1551,
+   "createdAt": 1798386508110
   },
   {
    "id": "snap_mv_1368337",
@@ -231,7 +231,7 @@
    "vip": true,
    "status": "published",
    "heat": 1570,
-   "createdAt": 1798359100853
+   "createdAt": 1798386448110
   },
   {
    "id": "snap_mv_1145110",
@@ -239,7 +239,7 @@
    "title": "国王",
    "en": "किंग",
    "year": 2026,
-   "rating": 5.8,
+   "rating": 5.9,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -262,22 +262,21 @@
    "vip": true,
    "status": "published",
    "heat": 1808,
-   "createdAt": 1798359040853
+   "createdAt": 1798386388110
   },
   {
-   "id": "snap_mv_1117898",
-   "tmdbId": 1117898,
-   "title": "戴帽子的猫",
-   "en": "The Cat in the Hat",
+   "id": "snap_mv_1567605",
+   "tmdbId": 1567605,
+   "title": "寒夜怪谈",
+   "en": "Ebenezer",
    "year": 2026,
-   "rating": 7,
+   "rating": 7.5,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "动画",
     "奇幻",
-    "冒险"
+    "喜剧"
    ],
    "region": "美国",
    "director": "—",
@@ -286,15 +285,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
-   "poster": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
+   "desc": "一位年迈的吝啬商人遭遇故友亡灵及圣诞过去、现在与未来的幽灵造访，被迫直面自己的过往，并踏上一段寻求幸福与救赎的超自然旅程。改编自查尔斯·狄更斯小说《圣诞颂歌》。",
+   "poster": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
    "videoSrc": "",
-   "yt": "tkZpcypT8Z4",
+   "yt": "D-n-lqKVr78",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 781,
-   "createdAt": 1798358980853
+   "heat": 782,
+   "createdAt": 1798386328110
   },
   {
    "id": "snap_mv_1585239",
@@ -325,7 +324,39 @@
    "vip": false,
    "status": "published",
    "heat": 593,
-   "createdAt": 1798358920853
+   "createdAt": 1798386268110
+  },
+  {
+   "id": "snap_mv_1117898",
+   "tmdbId": 1117898,
+   "title": "戴帽子的猫",
+   "en": "The Cat in the Hat",
+   "year": 2026,
+   "rating": 7.1,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "奇幻",
+    "冒险"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
+   "poster": "https://image.tmdb.org/t/p/w500/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
+   "videoSrc": "",
+   "yt": "tkZpcypT8Z4",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 781,
+   "createdAt": 1798386208110
   },
   {
    "id": "snap_mv_1579433",
@@ -333,7 +364,7 @@
    "title": "跨界任务2",
    "en": "크로스 2",
    "year": 2026,
-   "rating": 7.2,
+   "rating": 7.1,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -356,37 +387,7 @@
    "vip": false,
    "status": "published",
    "heat": 546,
-   "createdAt": 1798358860853
-  },
-  {
-   "id": "snap_mv_1421903",
-   "tmdbId": 1421903,
-   "title": "狼人魔咒",
-   "en": "Werwulf",
-   "year": 2026,
-   "rating": 7.7,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "恐怖"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "1305年的英格兰，一名哑巴农民每逢月圆便会诅咒般地变成嗜血狼人。当国王派遣猎狼队清剿狼群，他被迫加入队伍，在竭力隐藏秘密的同时，挣扎于拯救家人与自身灵魂的命运之间。",
-   "poster": "https://image.tmdb.org/t/p/w500/2rnCOUzwymilUMstsBOPsGCL1rR.jpg",
-   "videoSrc": "",
-   "yt": "CL1EFACsWag",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 877,
-   "createdAt": 1798358800853
+   "createdAt": 1798386148110
   },
   {
    "id": "snap_mv_1260649",
@@ -394,7 +395,7 @@
    "title": "勇敢者游戏3：失控世界",
    "en": "Jumanji: Open World",
    "year": 2026,
-   "rating": 7.2,
+   "rating": 7.1,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -418,38 +419,7 @@
    "vip": true,
    "status": "published",
    "heat": 1641,
-   "createdAt": 1798358740853
-  },
-  {
-   "id": "snap_mv_1286656",
-   "tmdbId": 1286656,
-   "title": "我演洛奇",
-   "en": "I Play Rocky",
-   "year": 2026,
-   "rating": 8.1,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "历史"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
-   "poster": "https://image.tmdb.org/t/p/w500/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
-   "videoSrc": "",
-   "yt": "jq5oCjhQtIc",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 703,
-   "createdAt": 1798358680853
+   "createdAt": 1798386088110
   },
   {
    "id": "snap_mv_1623160",
@@ -481,70 +451,7 @@
    "vip": true,
    "status": "published",
    "heat": 1441,
-   "createdAt": 1798358620853
-  },
-  {
-   "id": "snap_mv_1339713",
-   "tmdbId": 1339713,
-   "title": "痴迷",
-   "en": "Obsession",
-   "year": 2026,
-   "rating": 8.1,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "恐怖",
-    "惊悚"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "一个渴望爱情的浪漫主义者打破神秘的“许愿柳”，希望赢得心仪之人的芳心。当愿望如愿实现，他却发现，有些欲望背后隐藏着黑暗而可怕的代价。",
-   "poster": "https://image.tmdb.org/t/p/w500/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
-   "videoSrc": "",
-   "yt": "gMC8kkwbIQQ",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 726,
-   "createdAt": 1798358560853
-  },
-  {
-   "id": "snap_mv_1400940",
-   "tmdbId": 1400940,
-   "title": "泥面人",
-   "en": "Clayface",
-   "year": 2026,
-   "rating": 7.7,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "恐怖",
-    "惊悚",
-    "科幻"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
-   "poster": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-   "videoSrc": "",
-   "yt": "f7jlCqdtwdM",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 779,
-   "createdAt": 1798358500853
+   "createdAt": 1798386028110
   },
   {
    "id": "snap_mv_791523",
@@ -576,7 +483,37 @@
    "vip": false,
    "status": "published",
    "heat": 693,
-   "createdAt": 1798358440853
+   "createdAt": 1798385968110
+  },
+  {
+   "id": "snap_mv_1421903",
+   "tmdbId": 1421903,
+   "title": "狼人魔咒",
+   "en": "Werwulf",
+   "year": 2026,
+   "rating": 7.6,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "恐怖"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "1305年的英格兰，一名哑巴农民每逢月圆便会诅咒般地变成嗜血狼人。当国王派遣猎狼队清剿狼群，他被迫加入队伍，在竭力隐藏秘密的同时，挣扎于拯救家人与自身灵魂的命运之间。",
+   "poster": "https://image.tmdb.org/t/p/w500/2rnCOUzwymilUMstsBOPsGCL1rR.jpg",
+   "videoSrc": "",
+   "yt": "CL1EFACsWag",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 877,
+   "createdAt": 1798385908110
   },
   {
    "id": "snap_mv_1423191",
@@ -608,22 +545,21 @@
    "vip": false,
    "status": "published",
    "heat": 775,
-   "createdAt": 1798358380853
+   "createdAt": 1798385848110
   },
   {
-   "id": "snap_mv_1300926",
-   "tmdbId": 1300926,
-   "title": "愤怒的小鸟3",
-   "en": "The Angry Birds Movie 3",
+   "id": "snap_mv_1339713",
+   "tmdbId": 1339713,
+   "title": "痴迷",
+   "en": "Obsession",
    "year": 2026,
-   "rating": 7.1,
+   "rating": 8.1,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "冒险",
-    "动画",
-    "喜剧"
+    "恐怖",
+    "惊悚"
    ],
    "region": "美国",
    "director": "—",
@@ -632,15 +568,78 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
-   "poster": "https://image.tmdb.org/t/p/w500/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
+   "desc": "一个渴望爱情的浪漫主义者打破神秘的“许愿柳”，希望赢得心仪之人的芳心。当愿望如愿实现，他却发现，有些欲望背后隐藏着黑暗而可怕的代价。",
+   "poster": "https://image.tmdb.org/t/p/w500/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
    "videoSrc": "",
-   "yt": "FjYzudbOzlY",
+   "yt": "gMC8kkwbIQQ",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 490,
-   "createdAt": 1798358320853
+   "heat": 726,
+   "createdAt": 1798385788110
+  },
+  {
+   "id": "snap_mv_1400940",
+   "tmdbId": 1400940,
+   "title": "泥面人",
+   "en": "Clayface",
+   "year": 2026,
+   "rating": 7.7,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "恐怖",
+    "惊悚",
+    "科幻"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
+   "poster": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+   "videoSrc": "",
+   "yt": "f7jlCqdtwdM",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 779,
+   "createdAt": 1798385728110
+  },
+  {
+   "id": "snap_mv_1286656",
+   "tmdbId": 1286656,
+   "title": "我演洛奇",
+   "en": "I Play Rocky",
+   "year": 2026,
+   "rating": 8.1,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "历史"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
+   "poster": "https://image.tmdb.org/t/p/w500/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
+   "videoSrc": "",
+   "yt": "jq5oCjhQtIc",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 703,
+   "createdAt": 1798385668110
   },
   {
    "id": "snap_mv_1620334",
@@ -672,7 +671,7 @@
    "vip": true,
    "status": "published",
    "heat": 2971,
-   "createdAt": 1798358260853
+   "createdAt": 1798385608110
   },
   {
    "id": "snap_mv_771",
@@ -703,7 +702,7 @@
    "vip": true,
    "status": "published",
    "heat": 1920,
-   "createdAt": 1798358200853
+   "createdAt": 1798385548110
   },
   {
    "id": "snap_mv_693134",
@@ -734,7 +733,7 @@
    "vip": true,
    "status": "published",
    "heat": 1342,
-   "createdAt": 1798358140853
+   "createdAt": 1798385488110
   },
   {
    "id": "snap_mv_438631",
@@ -765,7 +764,7 @@
    "vip": true,
    "status": "published",
    "heat": 1216,
-   "createdAt": 1798358080853
+   "createdAt": 1798385428110
   },
   {
    "id": "snap_mv_1300968",
@@ -797,7 +796,7 @@
    "vip": true,
    "status": "published",
    "heat": 1244,
-   "createdAt": 1798358020853
+   "createdAt": 1798385368110
   },
   {
    "id": "snap_mv_1584720",
@@ -827,7 +826,7 @@
    "vip": false,
    "status": "published",
    "heat": 919,
-   "createdAt": 1798357960853
+   "createdAt": 1798385308110
   },
   {
    "id": "snap_mv_755898",
@@ -858,7 +857,7 @@
    "vip": false,
    "status": "published",
    "heat": 1080,
-   "createdAt": 1798357900853
+   "createdAt": 1798385248110
   },
   {
    "id": "snap_mv_1003598",
@@ -890,7 +889,7 @@
    "vip": false,
    "status": "published",
    "heat": 948,
-   "createdAt": 1798357840853
+   "createdAt": 1798385188110
   },
   {
    "id": "snap_mv_299536",
@@ -922,7 +921,7 @@
    "vip": false,
    "status": "published",
    "heat": 911,
-   "createdAt": 1798357780853
+   "createdAt": 1798385128110
   },
   {
    "id": "snap_mv_656908",
@@ -947,14 +946,14 @@
    ],
    "badge": "",
    "desc": "魔王罗波那作恶多端，欲用武力一统三界。毗湿奴神化身罗摩降临凡尘，担起守护众生的重任。十四年流放间罗摩降妖除魔，一步步激怒了罗波那。当妻子悉多被掳走，彻底点燃了罗摩心中的战意。改编自印度古代史诗《罗摩衍那》。",
-   "poster": "https://image.tmdb.org/t/p/w500/1MLxagPVcCTdHfMP4FiqmnyLnIi.jpg",
+   "poster": "https://image.tmdb.org/t/p/w500/e26ButjPABmEnMREeOBCaPGj2HA.jpg",
    "videoSrc": "",
    "yt": "AYkPRN874m8",
    "bili": "",
    "vip": false,
    "status": "published",
    "heat": 876,
-   "createdAt": 1798357720853
+   "createdAt": 1798385068110
   },
   {
    "id": "snap_mv_772",
@@ -986,39 +985,7 @@
    "vip": false,
    "status": "published",
    "heat": 867,
-   "createdAt": 1798357660853
-  },
-  {
-   "id": "snap_mv_687163",
-   "tmdbId": 687163,
-   "title": "挽救计划",
-   "en": "Project Hail Mary",
-   "year": 2026,
-   "rating": 8.6,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "科幻",
-    "冒险",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "太阳正在被“吃”掉，绝望吞噬地球。一名“平凡”的中学教师格雷斯背负全人类的希望，踏上“太空不归路”。末路孤旅中，他意外遇到一位外星萌友，一个同样身陷绝境的外星工程师，这对“宇宙搭子”成了两个文明最后的救命稻草。他们能否在资源紧缺的情况下攻克重重科学谜题，寻回唯一的希望火种？改编自安迪·威尔的同名畅销科幻小说。",
-   "poster": "https://image.tmdb.org/t/p/w500/qf8HaEGNUFXU6nVAq9BVEk4Tiqb.jpg",
-   "videoSrc": "",
-   "yt": "Q2UjkMU_ZWQ",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 936,
-   "createdAt": 1798357600853
+   "createdAt": 1798385008110
   },
   {
    "id": "snap_mv_671",
@@ -1049,7 +1016,7 @@
    "vip": false,
    "status": "published",
    "heat": 1079,
-   "createdAt": 1798357540853
+   "createdAt": 1798384948110
   },
   {
    "id": "snap_mv_1860352",
@@ -1081,7 +1048,7 @@
    "vip": false,
    "status": "published",
    "heat": 333,
-   "createdAt": 1798357480853
+   "createdAt": 1798384888110
   },
   {
    "id": "snap_mv_157336",
@@ -1113,38 +1080,7 @@
    "vip": false,
    "status": "published",
    "heat": 850,
-   "createdAt": 1798357420853
-  },
-  {
-   "id": "snap_mv_1567605",
-   "tmdbId": 1567605,
-   "title": "寒夜怪谈",
-   "en": "Ebenezer",
-   "year": 2026,
-   "rating": 7.5,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "奇幻",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "一位年迈的吝啬商人遭遇故友亡灵及圣诞过去、现在与未来的幽灵造访，被迫直面自己的过往，并踏上一段寻求幸福与救赎的超自然旅程。改编自查尔斯·狄更斯小说《圣诞颂歌》。",
-   "poster": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
-   "videoSrc": "",
-   "yt": "D-n-lqKVr78",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 782,
-   "createdAt": 1798357360853
+   "createdAt": 1798384828110
   },
   {
    "id": "snap_mv_27205",
@@ -1176,7 +1112,7 @@
    "vip": false,
    "status": "published",
    "heat": 810,
-   "createdAt": 1798357300853
+   "createdAt": 1798384768110
   },
   {
    "id": "snap_mv_872585",
@@ -1208,39 +1144,7 @@
    "vip": false,
    "status": "published",
    "heat": 785,
-   "createdAt": 1798357240853
-  },
-  {
-   "id": "snap_mv_24428",
-   "tmdbId": 24428,
-   "title": "复仇者联盟",
-   "en": "The Avengers",
-   "year": 2012,
-   "rating": 8.1,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "科幻",
-    "动作",
-    "冒险"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "当雷神的邪恶弟弟洛基获得宇宙魔方的强大力量，神盾局局长尼克·弗瑞随即启动超级英雄招募计划，以应对地球面临的空前危机。钢铁侠、美国队长、绿巨人、雷神、黑寡妇和鹰眼组成复仇者联盟，共同守护地球。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
-   "poster": "https://image.tmdb.org/t/p/w500/pOjGpquNBARqOAm3clMWSP7bAWm.jpg",
-   "videoSrc": "",
-   "yt": "hIR8Ar-Z4hw",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 743,
-   "createdAt": 1798357180853
+   "createdAt": 1798384708110
   },
   {
    "id": "snap_mv_1480276",
@@ -1272,7 +1176,39 @@
    "vip": false,
    "status": "published",
    "heat": 723,
-   "createdAt": 1798357120853
+   "createdAt": 1798384648110
+  },
+  {
+   "id": "snap_mv_24428",
+   "tmdbId": 24428,
+   "title": "复仇者联盟",
+   "en": "The Avengers",
+   "year": 2012,
+   "rating": 8.1,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "科幻",
+    "动作",
+    "冒险"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "当雷神的邪恶弟弟洛基获得宇宙魔方的强大力量，神盾局局长尼克·弗瑞随即启动超级英雄招募计划，以应对地球面临的空前危机。钢铁侠、美国队长、绿巨人、雷神、黑寡妇和鹰眼组成复仇者联盟，共同守护地球。改编自漫威漫画旗下《复仇者联盟》系列漫画及相关角色。",
+   "poster": "https://image.tmdb.org/t/p/w500/pOjGpquNBARqOAm3clMWSP7bAWm.jpg",
+   "videoSrc": "",
+   "yt": "hIR8Ar-Z4hw",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 743,
+   "createdAt": 1798384588110
   },
   {
    "id": "snap_mv_1765072",
@@ -1280,7 +1216,7 @@
    "title": "一切如你所见",
    "en": "You Can See Everything",
    "year": 2026,
-   "rating": 8.3,
+   "rating": 8.2,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -1302,7 +1238,7 @@
    "vip": false,
    "status": "published",
    "heat": 648,
-   "createdAt": 1798357060853
+   "createdAt": 1798384528110
   },
   {
    "id": "snap_mv_299534",
@@ -1334,7 +1270,7 @@
    "vip": false,
    "status": "published",
    "heat": 594,
-   "createdAt": 1798357000853
+   "createdAt": 1798384468110
   },
   {
    "id": "snap_mv_1875708",
@@ -1364,22 +1300,22 @@
    "vip": false,
    "status": "published",
    "heat": 623,
-   "createdAt": 1798356940853
+   "createdAt": 1798384408110
   },
   {
-   "id": "snap_mv_1137888",
-   "tmdbId": 1137888,
-   "title": "丢失的圣诞礼物",
-   "en": "The Man with the Bag",
+   "id": "snap_mv_687163",
+   "tmdbId": 687163,
+   "title": "挽救计划",
+   "en": "Project Hail Mary",
    "year": 2026,
-   "rating": 6.5,
+   "rating": 8.6,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "家庭",
-    "喜剧",
-    "动作"
+    "科幻",
+    "冒险",
+    "喜剧"
    ],
    "region": "美国",
    "director": "—",
@@ -1388,15 +1324,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "圣诞老人的标志性红色礼物袋遭一名心怀怨恨的精灵盗走，圣诞节岌岌可危。为了追回礼物袋，圣诞老人找来一名身处淘气名单上的窃贼，后者集结一群身怀绝技的罪犯，在精灵和驯鹿的帮助下，策划一场意想不到的劫案。",
-   "poster": "https://image.tmdb.org/t/p/w500/f3NfaHrYoLlPpMMIoI5DkPdtkhY.jpg",
+   "desc": "太阳正在被“吃”掉，绝望吞噬地球。一名“平凡”的中学教师格雷斯背负全人类的希望，踏上“太空不归路”。末路孤旅中，他意外遇到一位外星萌友，一个同样身陷绝境的外星工程师，这对“宇宙搭子”成了两个文明最后的救命稻草。他们能否在资源紧缺的情况下攻克重重科学谜题，寻回唯一的希望火种？改编自安迪·威尔的同名畅销科幻小说。",
+   "poster": "https://image.tmdb.org/t/p/w500/qf8HaEGNUFXU6nVAq9BVEk4Tiqb.jpg",
    "videoSrc": "",
-   "yt": "PEVkJHLq4rQ",
+   "yt": "Q2UjkMU_ZWQ",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 576,
-   "createdAt": 1798356880853
+   "heat": 936,
+   "createdAt": 1798384348110
   },
   {
    "id": "snap_mv_1560520",
@@ -1428,7 +1364,7 @@
    "vip": false,
    "status": "published",
    "heat": 367,
-   "createdAt": 1798356820853
+   "createdAt": 1798384288110
   },
   {
    "id": "snap_mv_980431",
@@ -1460,7 +1396,7 @@
    "vip": false,
    "status": "published",
    "heat": 383,
-   "createdAt": 1798356760853
+   "createdAt": 1798384228110
   },
   {
    "id": "snap_mv_1007757",
@@ -1492,7 +1428,7 @@
    "vip": false,
    "status": "published",
    "heat": 225,
-   "createdAt": 1798356700853
+   "createdAt": 1798384168110
   },
   {
    "id": "snap_mv_1632181",
@@ -1523,7 +1459,7 @@
    "vip": false,
    "status": "published",
    "heat": 100,
-   "createdAt": 1798356640853
+   "createdAt": 1798384108110
   },
   {
    "id": "snap_mv_1311031",
@@ -1555,7 +1491,7 @@
    "vip": false,
    "status": "published",
    "heat": 277,
-   "createdAt": 1798356580853
+   "createdAt": 1798384048110
   },
   {
    "id": "snap_mv_278",
@@ -1586,7 +1522,7 @@
    "vip": false,
    "status": "published",
    "heat": 589,
-   "createdAt": 1798356520853
+   "createdAt": 1798383988110
   },
   {
    "id": "snap_mv_1621552",
@@ -1618,7 +1554,7 @@
    "vip": false,
    "status": "published",
    "heat": 197,
-   "createdAt": 1798356460853
+   "createdAt": 1798383928110
   },
   {
    "id": "snap_mv_238",
@@ -1649,7 +1585,7 @@
    "vip": false,
    "status": "published",
    "heat": 556,
-   "createdAt": 1798356400853
+   "createdAt": 1798383868110
   },
   {
    "id": "snap_mv_389",
@@ -1679,7 +1615,7 @@
    "vip": false,
    "status": "published",
    "heat": 280,
-   "createdAt": 1798356340853
+   "createdAt": 1798383808110
   },
   {
    "id": "snap_mv_240",
@@ -1710,7 +1646,7 @@
    "vip": false,
    "status": "published",
    "heat": 298,
-   "createdAt": 1798356280853
+   "createdAt": 1798383748110
   },
   {
    "id": "snap_mv_424",
@@ -1742,7 +1678,7 @@
    "vip": false,
    "status": "published",
    "heat": 264,
-   "createdAt": 1798356220853
+   "createdAt": 1798383688110
   },
   {
    "id": "snap_mv_1218925",
@@ -1774,7 +1710,7 @@
    "vip": false,
    "status": "published",
    "heat": 252,
-   "createdAt": 1798356160853
+   "createdAt": 1798383628110
   },
   {
    "id": "snap_mv_155",
@@ -1806,7 +1742,7 @@
    "vip": false,
    "status": "published",
    "heat": 562,
-   "createdAt": 1798356100853
+   "createdAt": 1798383568110
   },
   {
    "id": "snap_mv_129",
@@ -1838,7 +1774,7 @@
    "vip": false,
    "status": "published",
    "heat": 481,
-   "createdAt": 1798356040853
+   "createdAt": 1798383508110
   },
   {
    "id": "snap_mv_1232449",
@@ -1869,7 +1805,7 @@
    "vip": false,
    "status": "published",
    "heat": 178,
-   "createdAt": 1798355980853
+   "createdAt": 1798383448110
   },
   {
    "id": "snap_mv_936075",
@@ -1900,7 +1836,7 @@
    "vip": false,
    "status": "published",
    "heat": 430,
-   "createdAt": 1798355920853
+   "createdAt": 1798383388110
   },
   {
    "id": "snap_mv_122",
@@ -1932,7 +1868,7 @@
    "vip": false,
    "status": "published",
    "heat": 408,
-   "createdAt": 1798355860853
+   "createdAt": 1798383328110
   },
   {
    "id": "snap_mv_497",
@@ -1964,7 +1900,7 @@
    "vip": false,
    "status": "published",
    "heat": 271,
-   "createdAt": 1798355800853
+   "createdAt": 1798383268110
   },
   {
    "id": "snap_mv_1630423",
@@ -1996,7 +1932,7 @@
    "vip": false,
    "status": "published",
    "heat": 103,
-   "createdAt": 1798355740853
+   "createdAt": 1798383208110
   },
   {
    "id": "snap_tv_224377",
@@ -2004,7 +1940,7 @@
    "title": "哈利·波特",
    "en": "Harry Potter",
    "year": 2026,
-   "rating": 7.7,
+   "rating": 7.8,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
@@ -2027,7 +1963,7 @@
    "vip": true,
    "status": "published",
    "heat": 5984,
-   "createdAt": 1798355680853
+   "createdAt": 1798383148110
   },
   {
    "id": "snap_tv_259909",
@@ -2059,7 +1995,7 @@
    "vip": true,
    "status": "published",
    "heat": 1449,
-   "createdAt": 1798355620853
+   "createdAt": 1798383088110
   },
   {
    "id": "snap_tv_337372",
@@ -2089,7 +2025,7 @@
    "vip": true,
    "status": "published",
    "heat": 14872,
-   "createdAt": 1798355560853
+   "createdAt": 1798383028110
   },
   {
    "id": "snap_tv_296244",
@@ -2121,38 +2057,69 @@
    "vip": false,
    "status": "published",
    "heat": 785,
-   "createdAt": 1798355500853
+   "createdAt": 1798382968110
   },
   {
-   "id": "snap_tv_82596",
-   "tmdbId": 82596,
-   "title": "艾米丽在巴黎",
-   "en": "Emily in Paris",
-   "year": 2020,
-   "rating": 7.5,
+   "id": "snap_tv_256726",
+   "tmdbId": 256726,
+   "title": "梦响年代",
+   "en": "천천히 강렬하게",
+   "year": 2026,
+   "rating": 8,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
-    "剧情",
-    "喜剧"
+    "剧情"
    ],
-   "region": "美国",
+   "region": "韩国",
    "director": "—",
    "cast": [],
    "tags": [
     "TMDB"
    ],
    "badge": "",
-   "desc": "芝加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理想工作，她一面拥抱充满挑战的新生活，一面努力兼顾职业、友情和爱情。",
-   "poster": "https://image.tmdb.org/t/p/w500/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg",
+   "desc": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
+   "poster": "https://image.tmdb.org/t/p/w500/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
    "videoSrc": "",
-   "yt": "lptctjAT-Mk",
+   "yt": "jotnnMcKTBU",
    "bili": "",
-   "vip": true,
+   "vip": false,
    "status": "published",
-   "heat": 1217,
-   "createdAt": 1798355440853
+   "heat": 1089,
+   "createdAt": 1798382908110
+  },
+  {
+   "id": "snap_tv_224021",
+   "tmdbId": 224021,
+   "title": "奥勒谋杀案",
+   "en": "Åremorden",
+   "year": 2025,
+   "rating": 6.7,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "犯罪",
+    "悬疑"
+   ],
+   "region": "瑞典",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "斯德哥尔摩警察汉娜遭停职，身边的伴侣也离他而去，她只好搬到姐姐位于奥勒的小屋散散心。圣露西亚节当晚，一名年轻女子在冰天雪地之中失踪了，汉娜忍不住开始调查此案，而当地警察丹尼尔因为家庭问题和警力不足，也不得不接受汉娜的帮助。但问题是，他们能够彼此信任吗？",
+   "poster": "https://image.tmdb.org/t/p/w500/dfePY5GqjIiOTat71aW5HQBMZsU.jpg",
+   "videoSrc": "",
+   "yt": "BY7ChjDm0GY",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 112,
+   "createdAt": 1798382848110
   },
   {
    "id": "snap_tv_254630",
@@ -2184,20 +2151,19 @@
    "vip": false,
    "status": "published",
    "heat": 521,
-   "createdAt": 1798355380853
+   "createdAt": 1798382788110
   },
   {
-   "id": "snap_tv_153312",
-   "tmdbId": 153312,
-   "title": "塔尔萨之王",
-   "en": "Tulsa King",
-   "year": 2022,
-   "rating": 8.3,
+   "id": "snap_tv_82596",
+   "tmdbId": 82596,
+   "title": "艾米丽在巴黎",
+   "en": "Emily in Paris",
+   "year": 2020,
+   "rating": 7.5,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
-    "犯罪",
     "剧情",
     "喜剧"
    ],
@@ -2208,45 +2174,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
-   "poster": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
+   "desc": "芝加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理想工作，她一面拥抱充满挑战的新生活，一面努力兼顾职业、友情和爱情。",
+   "poster": "https://image.tmdb.org/t/p/w500/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg",
    "videoSrc": "",
-   "yt": "aaQSScwZPbA",
+   "yt": "lptctjAT-Mk",
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1739,
-   "createdAt": 1798355320853
-  },
-  {
-   "id": "snap_tv_256726",
-   "tmdbId": 256726,
-   "title": "梦响年代",
-   "en": "천천히 강렬하게",
-   "year": 2026,
-   "rating": 8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "韩国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
-   "poster": "https://image.tmdb.org/t/p/w500/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
-   "videoSrc": "",
-   "yt": "jotnnMcKTBU",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 1089,
-   "createdAt": 1798355260853
+   "heat": 1217,
+   "createdAt": 1798382728110
   },
   {
    "id": "snap_tv_292741",
@@ -2278,70 +2214,7 @@
    "vip": false,
    "status": "published",
    "heat": 716,
-   "createdAt": 1798355200853
-  },
-  {
-   "id": "snap_tv_64840",
-   "tmdbId": 64840,
-   "title": "信号",
-   "en": "시그널",
-   "year": 2016,
-   "rating": 8.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "悬疑",
-    "奇幻"
-   ],
-   "region": "韩国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "一台连接过去与现在的老式无线电，让生活在不同时代的刑警取得联系。他们跨越时空追查陈年悬案，试图揭开真相、改变命运。",
-   "poster": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
-   "videoSrc": "",
-   "yt": "JnX9ctyNrAI",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 431,
-   "createdAt": 1798355140853
-  },
-  {
-   "id": "snap_tv_456",
-   "tmdbId": 456,
-   "title": "辛普森一家",
-   "en": "The Simpsons",
-   "year": 1989,
-   "rating": 8,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动画",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "辛普森一家是来自美国普通的五口之家，荷马是春田镇核能工厂的安全检查员，母亲马芝曾经是一个很有思想的女性，自从嫁给荷马后渐渐地适应了主妇生活的定式。巴特是家中的长子，天性顽皮的巴特经常爱玩一些恶作剧，以至于经常惹麻烦。妹妹丽莎是一个很聪明的孩子，同时还是素食主义者，佛教徒，爵士乐。小女马姬是一个永远长不大的孩子。故事设定于虚构小镇春田镇，从许多角度对美国的文化与社会、人的条件和电视本身进行了幽默的嘲讽，经久不衰。",
-   "poster": "https://image.tmdb.org/t/p/w500/muSolUGIvAjrH7VynyJwOyMAtsY.jpg",
-   "videoSrc": "",
-   "yt": "_jgYEYERYFQ",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2304,
-   "createdAt": 1798355080853
+   "createdAt": 1798382668110
   },
   {
    "id": "snap_tv_73223",
@@ -2373,22 +2246,85 @@
    "vip": false,
    "status": "published",
    "heat": 368,
-   "createdAt": 1798355020853
+   "createdAt": 1798382608110
   },
   {
-   "id": "snap_tv_124364",
-   "tmdbId": 124364,
-   "title": "梦魇绝镇",
-   "en": "FROM",
-   "year": 2022,
-   "rating": 8.5,
+   "id": "snap_tv_64840",
+   "tmdbId": 64840,
+   "title": "信号",
+   "en": "시그널",
+   "year": 2016,
+   "rating": 8.1,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
+    "犯罪",
     "悬疑",
-    "剧情",
     "奇幻"
+   ],
+   "region": "韩国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一台连接过去与现在的老式无线电，让生活在不同时代的刑警取得联系。他们跨越时空追查陈年悬案，试图揭开真相、改变命运。",
+   "poster": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
+   "videoSrc": "",
+   "yt": "JnX9ctyNrAI",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 431,
+   "createdAt": 1798382548110
+  },
+  {
+   "id": "snap_tv_207347",
+   "tmdbId": 207347,
+   "title": "青之箱",
+   "en": "アオのハコ",
+   "year": 2024,
+   "rating": 7.9,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "剧情"
+   ],
+   "region": "日本",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "进入中高一贯制体育强校──荣明高校男子羽毛球部的一年级生猪股大喜，每天早晨在晨练时都会遇到比他大一岁的的鹿野千夏学姐，并对她产生了爱慕之情。千夏是女子篮球队的王牌，无论在校内还是校外都是备受瞩目的高岭之花。就这样，忙于社团活动、恋爱和学习的高中生活就这样开始了，而在某一天……",
+   "poster": "https://image.tmdb.org/t/p/w500/fTt9CEgDgxP8tNiQisNBTnRRpEk.jpg",
+   "videoSrc": "",
+   "yt": "tcK9Eghsfq8",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 361,
+   "createdAt": 1798382488110
+  },
+  {
+   "id": "snap_tv_153312",
+   "tmdbId": 153312,
+   "title": "塔尔萨之王",
+   "en": "Tulsa King",
+   "year": 2022,
+   "rating": 8.3,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "犯罪",
+    "剧情",
+    "喜剧"
    ],
    "region": "美国",
    "director": "—",
@@ -2397,15 +2333,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-   "poster": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+   "desc": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
+   "poster": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
    "videoSrc": "",
-   "yt": "pDHqAj4eJcM",
+   "yt": "aaQSScwZPbA",
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1726,
-   "createdAt": 1798354960853
+   "heat": 1739,
+   "createdAt": 1798382428110
   },
   {
    "id": "snap_tv_220542",
@@ -2437,53 +2373,22 @@
    "vip": false,
    "status": "published",
    "heat": 983,
-   "createdAt": 1798354900853
+   "createdAt": 1798382368110
   },
   {
-   "id": "snap_tv_213375",
-   "tmdbId": 213375,
-   "title": "幻视任务",
-   "en": "VisionQuest",
-   "year": 2026,
-   "rating": 8.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "奇幻",
-    "剧情"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "重启后的幻视隐居避世，试图摆脱将他武器化的人，并通过与体内的AI人格交流寻找存在意义，其中包括恶名昭彰的奥创。然而高额悬赏打破了平静，他被迫与神秘少年托马斯·谢泼德一同逃亡，后者或许是他重生后的儿子。",
-   "poster": "https://image.tmdb.org/t/p/w500/9rWX1tRNd1wIf0XnTjd8GOUoTlH.jpg",
-   "videoSrc": "",
-   "yt": "sXKnmgmbkoE",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 516,
-   "createdAt": 1798354840853
-  },
-  {
-   "id": "snap_tv_79744",
-   "tmdbId": 79744,
-   "title": "菜鸟老警",
-   "en": "The Rookie",
-   "year": 2018,
+   "id": "snap_tv_124364",
+   "tmdbId": 124364,
+   "title": "梦魇绝镇",
+   "en": "FROM",
+   "year": 2022,
    "rating": 8.5,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
-    "犯罪",
+    "悬疑",
     "剧情",
-    "喜剧"
+    "奇幻"
    ],
    "region": "美国",
    "director": "—",
@@ -2492,123 +2397,29 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lucy Chen，将会与John有感情发展。Afton Williamson饰演刚被提升为训练警官的Talia Bishop，第一个被指派给她训练的就是菜鸟John﹑ Eric Winter饰演咄咄逼人的训练警官Tim Bradford﹑Richard T. Jones饰演警长Wade Grey，身为警局监管警官的他与John成了死对头。Titus Makin饰演热心的菜鸟Jackson West警官，他父亲是洛杉矶警局的高层指挥官。Alyssa Diaz饰演希望当上警探的训练警官Angela，不过当Jackson West被指派给她时倒成了麻烦，因为他的父亲可是对警局有发言权。Mercedes Mason饰演警监Zoe Andersen，主角那自信无礼的指挥警官。",
-   "poster": "https://image.tmdb.org/t/p/w500/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
+   "desc": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
+   "poster": "https://image.tmdb.org/t/p/w500/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
    "videoSrc": "",
-   "yt": "8BPlx6eK1vc",
+   "yt": "pDHqAj4eJcM",
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2133,
-   "createdAt": 1798354780853
+   "heat": 1726,
+   "createdAt": 1798382308110
   },
   {
-   "id": "snap_tv_37854",
-   "tmdbId": 37854,
-   "title": "航海王",
-   "en": "ワンピース",
-   "year": 1999,
-   "rating": 8.8,
+   "id": "snap_tv_243360",
+   "tmdbId": 243360,
+   "title": "谜探路德维希",
+   "en": "Ludwig",
+   "year": 2024,
+   "rating": 7.8,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
-    "动作",
-    "喜剧",
-    "动画"
-   ],
-   "region": "日本",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "拥有财富、名声、势力，拥有整个世界的海贼王 – 哥尔·D·罗杰，他在临刑前的一句话，让人们趋之若鹜奔向大海。“想要我的财宝吗？想要的话可以全部给你，去找吧！我把所有财宝都放在那里。”于是所有男子汉航向伟大的航路追逐梦想，世界开始迎接“大海贼时代”。",
-   "poster": "https://image.tmdb.org/t/p/w500/f9AFdxegmmWOghgw9E6ebICkstl.jpg",
-   "videoSrc": "",
-   "yt": "1KMcoJBMWE4",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 762,
-   "createdAt": 1798354720853
-  },
-  {
-   "id": "snap_tv_65942",
-   "tmdbId": 65942,
-   "title": "Re：从零开始的异世界生活",
-   "en": "Re:ゼロから始める異世界生活",
-   "year": 2016,
-   "rating": 8.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "动画",
-    "悬疑"
-   ],
-   "region": "日本",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "在异世界陷入迷茫的普通高中生菜月昴，邂逅了一位银发的美少女。但想助她一臂之力的昴，却一次次地遭遇敌袭，背叛、暴力，甚至是死亡……“死亡回归”——无力的少年拥有的唯一能力，能将死后时间倒转回一开始。使用了这般力量，便会失去过去的回忆，可为了守护最重要的人们，昴必须抗争到底。“即使你忘却了我，我也不会遗忘你。”",
-   "poster": "https://image.tmdb.org/t/p/w500/a1pMK4456dF2j5B9xvkjMEGiOOw.jpg",
-   "videoSrc": "",
-   "yt": "P4l9d-rlD4o",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 744,
-   "createdAt": 1798354660853
-  },
-  {
-   "id": "snap_tv_2190",
-   "tmdbId": 2190,
-   "title": "南方公园",
-   "en": "South Park",
-   "year": 1997,
-   "rating": 8.3,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧",
-    "动画"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "讲述科罗拉多州南方公园小镇上，斯坦、凯尔、卡特曼和肯尼四个孩子的生活。他们不断卷入超自然事件、社会冲突和各种荒诞危机，并以孩子的视角面对成年人世界中的政治、宗教、文化和社会问题。",
-   "poster": "https://image.tmdb.org/t/p/w500/aqroh5nCMtxWFKjXEhrqXpe1HPO.jpg",
-   "videoSrc": "",
-   "yt": "1OSXglZg-6E",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 1163,
-   "createdAt": 1798354600853
-  },
-  {
-   "id": "snap_tv_125988",
-   "tmdbId": 125988,
-   "title": "末日地堡",
-   "en": "Silo",
-   "year": 2023,
-   "rating": 8.2,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "奇幻",
+    "悬疑",
+    "犯罪",
     "剧情"
    ],
    "region": "美国",
@@ -2618,15 +2429,139 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "末日后的世界，人类被困在神秘地堡中，与外界隔绝。工程师朱丽叶·尼科尔斯因接连发生的死亡事件展开调查，逐渐揭开地堡社会背后的秘密与真相。该剧基于休·豪伊所著同名畅销科幻系列小说改编。",
-   "poster": "https://image.tmdb.org/t/p/w500/gSvAV1uyOisUNnzND9XQbDTNMg4.jpg",
+   "desc": "约翰·泰勒过着安静的孤独生活，以“路德维希”为笔名，靠设计谜题为生。当他的孪生兄弟詹姆斯从地球上消失后，约翰冒充了他哥哥的身份，试图找到他的下落。",
+   "poster": "https://image.tmdb.org/t/p/w500/9HcfP20TbJJrbjpX1Uw6dLHkgLu.jpg",
    "videoSrc": "",
-   "yt": "8ZYhuvIv1pA",
+   "yt": "imTyEPCAbc8",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 687,
-   "createdAt": 1798354540853
+   "heat": 221,
+   "createdAt": 1798382248110
+  },
+  {
+   "id": "snap_tv_302986",
+   "tmdbId": 302986,
+   "title": "重返你的球场",
+   "en": "너의 그라운드",
+   "year": 2026,
+   "rating": 2,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "韩国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "本剧讲述因一次挫折而停下脚步的棒球选手，在遇见律师出身的经纪人后，重新开启回归赛场旅程的故事。",
+   "poster": "https://image.tmdb.org/t/p/w500/kfHlAMeiLptNio2ESFuhPEJuc5D.jpg",
+   "videoSrc": "",
+   "yt": "j4UIYHK-F28",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 223,
+   "createdAt": 1798382188110
+  },
+  {
+   "id": "snap_tv_258862",
+   "tmdbId": 258862,
+   "title": "神之珠",
+   "en": "신의 구슬",
+   "year": 2026,
+   "rating": 6.9,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "动作"
+   ],
+   "region": "韩国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "1258年，高丽反击蒙古入侵将近三十年，战败迫在眉睫，高丽皇帝下令寻回观音宝珠。一支精锐部队夜别抄离开江都，踏上寻找这最后希望的冒险之旅。他们越过满目疮痍的土地和白头大干，同时得躲避蒙古军的追击。抵达内陆后，他们目睹了高丽被战争蹂躏后的惨状，随即便遭到蒙古最凶残部队的追杀。",
+   "poster": "https://image.tmdb.org/t/p/w500/uRdRBHjJj9mCDwUiJoJfdPNKKUe.jpg",
+   "videoSrc": "",
+   "yt": "7tcOmzjf2m0",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 458,
+   "createdAt": 1798382128110
+  },
+  {
+   "id": "snap_tv_291507",
+   "tmdbId": 291507,
+   "title": "青春共体",
+   "en": "The Body",
+   "year": 2026,
+   "rating": 8,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "悬疑",
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
+   "poster": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
+   "videoSrc": "",
+   "yt": "wl7uj7n7DoY",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 551,
+   "createdAt": 1798382068110
+  },
+  {
+   "id": "snap_tv_30984",
+   "tmdbId": 30984,
+   "title": "死神",
+   "en": "BLEACH",
+   "year": 2004,
+   "rating": 8.3,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "动画",
+    "奇幻"
+   ],
+   "region": "日本",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "高中生黑崎一护意外获得死神之力，从此卷入现世、尸魂界与虚圈之间的纷争。在守护同伴的战斗中，他逐渐揭开自己的身世，并迎来决定三界命运的最终决战。",
+   "poster": "https://image.tmdb.org/t/p/w500/uZM8PIaimoRxQ3vYqzpZOifGE6Y.jpg",
+   "videoSrc": "",
+   "yt": "0c4IoCA5fY0",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 1051,
+   "createdAt": 1798382008110
   },
   {
    "id": "snap_tv_33238",
@@ -2656,7 +2591,7 @@
    "vip": true,
    "status": "published",
    "heat": 4496,
-   "createdAt": 1798354480853
+   "createdAt": 1798381948110
   },
   {
    "id": "snap_tv_94722",
@@ -2686,7 +2621,7 @@
    "vip": true,
    "status": "published",
    "heat": 3612,
-   "createdAt": 1798354420853
+   "createdAt": 1798381888110
   },
   {
    "id": "snap_tv_11890",
@@ -2716,7 +2651,7 @@
    "vip": true,
    "status": "published",
    "heat": 3244,
-   "createdAt": 1798354360853
+   "createdAt": 1798381828110
   },
   {
    "id": "snap_tv_22980",
@@ -2746,7 +2681,7 @@
    "vip": true,
    "status": "published",
    "heat": 2574,
-   "createdAt": 1798354300853
+   "createdAt": 1798381768110
   },
   {
    "id": "snap_tv_2734",
@@ -2778,7 +2713,7 @@
    "vip": true,
    "status": "published",
    "heat": 2969,
-   "createdAt": 1798354240853
+   "createdAt": 1798381708110
   },
   {
    "id": "snap_tv_65733",
@@ -2810,7 +2745,7 @@
    "vip": true,
    "status": "published",
    "heat": 2885,
-   "createdAt": 1798354180853
+   "createdAt": 1798381648110
   },
   {
    "id": "snap_tv_72879",
@@ -2841,7 +2776,7 @@
    "vip": true,
    "status": "published",
    "heat": 2555,
-   "createdAt": 1798354120853
+   "createdAt": 1798381588110
   },
   {
    "id": "snap_tv_1399",
@@ -2873,7 +2808,7 @@
    "vip": true,
    "status": "published",
    "heat": 2670,
-   "createdAt": 1798354060853
+   "createdAt": 1798381528110
   },
   {
    "id": "snap_tv_13945",
@@ -2903,7 +2838,7 @@
    "vip": true,
    "status": "published",
    "heat": 2274,
-   "createdAt": 1798354000853
+   "createdAt": 1798381468110
   },
   {
    "id": "snap_tv_2661",
@@ -2935,7 +2870,7 @@
    "vip": true,
    "status": "published",
    "heat": 2682,
-   "createdAt": 1798353940853
+   "createdAt": 1798381408110
   },
   {
    "id": "snap_tv_549",
@@ -2966,7 +2901,7 @@
    "vip": true,
    "status": "published",
    "heat": 2572,
-   "createdAt": 1798353880853
+   "createdAt": 1798381348110
   },
   {
    "id": "snap_tv_59941",
@@ -2996,7 +2931,7 @@
    "vip": true,
    "status": "published",
    "heat": 2239,
-   "createdAt": 1798353820853
+   "createdAt": 1798381288110
   },
   {
    "id": "snap_tv_50821",
@@ -3027,51 +2962,21 @@
    "vip": true,
    "status": "published",
    "heat": 1878,
-   "createdAt": 1798353760853
+   "createdAt": 1798381228110
   },
   {
-   "id": "snap_tv_57775",
-   "tmdbId": 57775,
-   "title": "樱桃小丸子",
-   "en": "ちびまる子ちゃん",
-   "year": 1990,
-   "rating": 7.7,
+   "id": "snap_tv_456",
+   "tmdbId": 456,
+   "title": "辛普森一家",
+   "en": "The Simpsons",
+   "year": 1989,
+   "rating": 8,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
     "动画",
     "喜剧"
-   ],
-   "region": "日本",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "小丸子是一名小学二年级的女生，她活泼、好动、懒惰、什么事情都拖到最后一刻才做、学习不认真、成绩平平、经常和姐姐斗气、爱幻想、做事没恒心……在小丸子身上我们或多或少都看到了自己童年的影子。如果小丸子算是一个“怪人”的话，那么她的周围可谓“怪人”多多，有点神经质的班长丸尾同学、权利欲极强的女副班长、经常和小丸子一起疯的爷爷，讨人厌的宾治同学等等，这群性格各异、精力充沛的小孩、大人们，每天都在演绎着生活的趣事，伴随着小丸子一天天长大。",
-   "poster": "https://image.tmdb.org/t/p/w500/zKFr5sAMBGwu9Scv5e6v5c7oU1I.jpg",
-   "videoSrc": "",
-   "yt": "QhYZOyOiHKI",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2320,
-   "createdAt": 1798353700853
-  },
-  {
-   "id": "snap_tv_2261",
-   "tmdbId": 2261,
-   "title": "约翰尼·卡森今夜秀",
-   "en": "The Tonight Show Starring Johnny Carson",
-   "year": 1962,
-   "rating": 7.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
    ],
    "region": "美国",
    "director": "—",
@@ -3080,15 +2985,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "《约翰尼·卡森今夜秀》是一部从1962年至1992年由约翰尼·卡森主持的谈话类节目，属于《今夜秀》系列的一部分。该节目最初是在深夜时段播出。在最初的十年间，卡森主持的《今夜秀》以纽约市为基地，并不时前往加利福尼亚州的伯班克录制；直至1972年5月，节目永久迁至伯班克制作。2002年，《约翰尼·卡森今夜秀》在《电视指南》评选的“史上50大电视节目”中位列第12名。",
-   "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+   "desc": "辛普森一家是来自美国普通的五口之家，荷马是春田镇核能工厂的安全检查员，母亲马芝曾经是一个很有思想的女性，自从嫁给荷马后渐渐地适应了主妇生活的定式。巴特是家中的长子，天性顽皮的巴特经常爱玩一些恶作剧，以至于经常惹麻烦。妹妹丽莎是一个很聪明的孩子，同时还是素食主义者，佛教徒，爵士乐。小女马姬是一个永远长不大的孩子。故事设定于虚构小镇春田镇，从许多角度对美国的文化与社会、人的条件和电视本身进行了幽默的嘲讽，经久不衰。",
+   "poster": "https://image.tmdb.org/t/p/w500/muSolUGIvAjrH7VynyJwOyMAtsY.jpg",
    "videoSrc": "",
-   "yt": "zyl4Vvjc7pI",
+   "yt": "_jgYEYERYFQ",
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1893,
-   "createdAt": 1798353640853
+   "heat": 2304,
+   "createdAt": 1798381168110
   },
   {
    "id": "snap_tv_37606",
@@ -3120,7 +3025,68 @@
    "vip": true,
    "status": "published",
    "heat": 2210,
-   "createdAt": 1798353580853
+   "createdAt": 1798381108110
+  },
+  {
+   "id": "snap_tv_57775",
+   "tmdbId": 57775,
+   "title": "樱桃小丸子",
+   "en": "ちびまる子ちゃん",
+   "year": 1990,
+   "rating": 7.7,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "喜剧"
+   ],
+   "region": "日本",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "小丸子是一名小学二年级的女生，她活泼、好动、懒惰、什么事情都拖到最后一刻才做、学习不认真、成绩平平、经常和姐姐斗气、爱幻想、做事没恒心……在小丸子身上我们或多或少都看到了自己童年的影子。如果小丸子算是一个“怪人”的话，那么她的周围可谓“怪人”多多，有点神经质的班长丸尾同学、权利欲极强的女副班长、经常和小丸子一起疯的爷爷，讨人厌的宾治同学等等，这群性格各异、精力充沛的小孩、大人们，每天都在演绎着生活的趣事，伴随着小丸子一天天长大。",
+   "poster": "https://image.tmdb.org/t/p/w500/zKFr5sAMBGwu9Scv5e6v5c7oU1I.jpg",
+   "videoSrc": "",
+   "yt": "QhYZOyOiHKI",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2320,
+   "createdAt": 1798381048110
+  },
+  {
+   "id": "snap_tv_2261",
+   "tmdbId": 2261,
+   "title": "约翰尼·卡森今夜秀",
+   "en": "The Tonight Show Starring Johnny Carson",
+   "year": 1962,
+   "rating": 7.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "《约翰尼·卡森今夜秀》是一部从1962年至1992年由约翰尼·卡森主持的谈话类节目，属于《今夜秀》系列的一部分。该节目最初是在深夜时段播出。在最初的十年间，卡森主持的《今夜秀》以纽约市为基地，并不时前往加利福尼亚州的伯班克录制；直至1972年5月，节目永久迁至伯班克制作。2002年，《约翰尼·卡森今夜秀》在《电视指南》评选的“史上50大电视节目”中位列第12名。",
+   "poster": "https://image.tmdb.org/t/p/w500/uSvET5YUvHNDIeoCpErrbSmasFb.jpg",
+   "videoSrc": "",
+   "yt": "zyl4Vvjc7pI",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1893,
+   "createdAt": 1798380988110
   },
   {
    "id": "snap_tv_2224",
@@ -3150,7 +3116,7 @@
    "vip": true,
    "status": "published",
    "heat": 1982,
-   "createdAt": 1798353520853
+   "createdAt": 1798380928110
   },
   {
    "id": "snap_tv_1416",
@@ -3180,7 +3146,7 @@
    "vip": true,
    "status": "published",
    "heat": 2193,
-   "createdAt": 1798353460853
+   "createdAt": 1798380868110
   },
   {
    "id": "snap_tv_14424",
@@ -3211,7 +3177,7 @@
    "vip": true,
    "status": "published",
    "heat": 1654,
-   "createdAt": 1798353400853
+   "createdAt": 1798380808110
   },
   {
    "id": "snap_tv_498",
@@ -3241,7 +3207,7 @@
    "vip": true,
    "status": "published",
    "heat": 1866,
-   "createdAt": 1798353340853
+   "createdAt": 1798380748110
   },
   {
    "id": "snap_tv_5920",
@@ -3273,7 +3239,7 @@
    "vip": true,
    "status": "published",
    "heat": 2205,
-   "createdAt": 1798353280853
+   "createdAt": 1798380688110
   },
   {
    "id": "snap_tv_4614",
@@ -3305,7 +3271,39 @@
    "vip": true,
    "status": "published",
    "heat": 2135,
-   "createdAt": 1798353220853
+   "createdAt": 1798380628110
+  },
+  {
+   "id": "snap_tv_79744",
+   "tmdbId": 79744,
+   "title": "菜鸟老警",
+   "en": "The Rookie",
+   "year": 2018,
+   "rating": 8.5,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "犯罪",
+    "剧情",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "　　Alexi Hawley执笔﹑Liz Friedlander导演的ABC警察剧《菜鸟老警 The Rookie》过去被直接预订成剧，由《灵书妙探 Castle》男主Nathan Fillion主演。《菜鸟老警》根据真人真事改编，Nathan Fillion饰演主角John Nolan，他是洛杉矶警局里最老的菜鸟警察。John离开了舒适的小城镇，来到洛杉矶追求自己的警察梦；此刻他身边的其他菜鸟都是二十出头，被上司认为只是遇上中年危机的主角，得跟年轻的同伴一样应付这个危险﹑滑稽﹑不可预测的世界。《黑暗物质 Dark Matter》主演Melissa O’Neil饰演女主 - 洛杉矶菜鸟警察Lucy Chen，将会与John有感情发展。Afton Williamson饰演刚被提升为训练警官的Talia Bishop，第一个被指派给她训练的就是菜鸟John﹑ Eric Winter饰演咄咄逼人的训练警官Tim Bradford﹑Richard T. Jones饰演警长Wade Grey，身为警局监管警官的他与John成了死对头。Titus Makin饰演热心的菜鸟Jackson West警官，他父亲是洛杉矶警局的高层指挥官。Alyssa Diaz饰演希望当上警探的训练警官Angela，不过当Jackson West被指派给她时倒成了麻烦，因为他的父亲可是对警局有发言权。Mercedes Mason饰演警监Zoe Andersen，主角那自信无礼的指挥警官。",
+   "poster": "https://image.tmdb.org/t/p/w500/8Q7RFUOxaZzJMXc5MZExfaUm22y.jpg",
+   "videoSrc": "",
+   "yt": "8BPlx6eK1vc",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2133,
+   "createdAt": 1798380568110
   },
   {
    "id": "snap_tv_1434",
@@ -3336,7 +3334,7 @@
    "vip": true,
    "status": "published",
    "heat": 2056,
-   "createdAt": 1798353160853
+   "createdAt": 1798380508110
   },
   {
    "id": "snap_tv_206559",
@@ -3366,7 +3364,7 @@
    "vip": true,
    "status": "published",
    "heat": 1679,
-   "createdAt": 1798353100853
+   "createdAt": 1798380448110
   },
   {
    "id": "snap_tv_61818",
@@ -3396,37 +3394,7 @@
    "vip": true,
    "status": "published",
    "heat": 1760,
-   "createdAt": 1798353040853
-  },
-  {
-   "id": "snap_tv_63770",
-   "tmdbId": 63770,
-   "title": "斯蒂芬·科尔伯特深夜秀",
-   "en": "The Late Show with Stephen Colbert",
-   "year": 2015,
-   "rating": 6.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "斯蒂芬·科尔伯特将他标志性的讽刺和喜剧带到了《斯蒂芬·科尔伯特深夜秀》中，这是一档排名第一的深夜节目。在节目中，他与各种各样的嘉宾谈论政治、娱乐、商业、音乐、科技等领域的新闻和热点话题。该节目由乐队指挥乔恩·巴蒂斯特（Jon Batiste）和他的乐队“留下的人”（Stay Human）伴奏，这档获得艾美奖提名的节目在著名的埃德·沙利文剧院播出。斯蒂芬·科尔伯特、克里斯·利赫特（Chris Licht）、汤姆·珀塞尔（Tom Purcell）和乔恩·斯图尔特（Jon Stewart）担任执行制片人。巴里·朱利安（Barry Julien）和丹尼斯·雷里格（Denise Rehrig）担任联合执行制片人。",
-   "poster": "https://image.tmdb.org/t/p/w500/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
-   "videoSrc": "",
-   "yt": "aPIf3YMiUwc",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1702,
-   "createdAt": 1798352980853
+   "createdAt": 1798380388110
   },
   {
    "id": "snap_tv_107113",
@@ -3458,7 +3426,37 @@
    "vip": true,
    "status": "published",
    "heat": 1869,
-   "createdAt": 1798352920853
+   "createdAt": 1798380328110
+  },
+  {
+   "id": "snap_tv_63770",
+   "tmdbId": 63770,
+   "title": "斯蒂芬·科尔伯特深夜秀",
+   "en": "The Late Show with Stephen Colbert",
+   "year": 2015,
+   "rating": 6.1,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "斯蒂芬·科尔伯特将他标志性的讽刺和喜剧带到了《斯蒂芬·科尔伯特深夜秀》中，这是一档排名第一的深夜节目。在节目中，他与各种各样的嘉宾谈论政治、娱乐、商业、音乐、科技等领域的新闻和热点话题。该节目由乐队指挥乔恩·巴蒂斯特（Jon Batiste）和他的乐队“留下的人”（Stay Human）伴奏，这档获得艾美奖提名的节目在著名的埃德·沙利文剧院播出。斯蒂芬·科尔伯特、克里斯·利赫特（Chris Licht）、汤姆·珀塞尔（Tom Purcell）和乔恩·斯图尔特（Jon Stewart）担任执行制片人。巴里·朱利安（Barry Julien）和丹尼斯·雷里格（Denise Rehrig）担任联合执行制片人。",
+   "poster": "https://image.tmdb.org/t/p/w500/9jkThAGYj2yp8jsS6Nriy5mzKFT.jpg",
+   "videoSrc": "",
+   "yt": "aPIf3YMiUwc",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1702,
+   "createdAt": 1798380268110
   },
   {
    "id": "snap_tv_4057",
@@ -3490,7 +3488,7 @@
    "vip": true,
    "status": "published",
    "heat": 1885,
-   "createdAt": 1798352860853
+   "createdAt": 1798380208110
   },
   {
    "id": "snap_tv_1622",
@@ -3522,7 +3520,7 @@
    "vip": true,
    "status": "published",
    "heat": 1894,
-   "createdAt": 1798352800853
+   "createdAt": 1798380148110
   },
   {
    "id": "snap_tv_15226",
@@ -3554,7 +3552,7 @@
    "vip": true,
    "status": "published",
    "heat": 1479,
-   "createdAt": 1798352740853
+   "createdAt": 1798380088110
   },
   {
    "id": "snap_tv_34860",
@@ -3586,7 +3584,38 @@
    "vip": true,
    "status": "published",
    "heat": 1881,
-   "createdAt": 1798352680853
+   "createdAt": 1798380028110
+  },
+  {
+   "id": "snap_tv_1433",
+   "tmdbId": 1433,
+   "title": "美国老爹",
+   "en": "American Dad!",
+   "year": 2005,
+   "rating": 7,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "本剧聚焦于史密斯一家和他们三位同住伙伴组成的古怪活宝阵容：父亲、丈夫兼养家糊口的斯坦·史密斯；他的另一半、家庭主妇弗朗辛·史密斯；读大学的女儿海莉·史密斯；以及读高中的儿子史蒂夫·史密斯。史密斯家之外，还有三位主要角色：由海莉的男友变成丈夫的杰夫·费舍尔；被困在金鱼身体里的宠物克劳斯；以及最抢眼的那位疯疯癫癫的外星人罗杰——他「满是伪装、厚颜无耻和惊人之举」。",
+   "poster": "https://image.tmdb.org/t/p/w500/8Qm0d9Wf34SCblk9hENYbMprKTD.jpg",
+   "videoSrc": "",
+   "yt": "apr31MFjg08",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1609,
+   "createdAt": 1798379968110
   },
   {
    "id": "snap_tv_4656",
@@ -3616,7 +3645,7 @@
    "vip": true,
    "status": "published",
    "heat": 1405,
-   "createdAt": 1798352620853
+   "createdAt": 1798379908110
   },
   {
    "id": "snap_tv_764",
@@ -3648,38 +3677,7 @@
    "vip": true,
    "status": "published",
    "heat": 1684,
-   "createdAt": 1798352560853
-  },
-  {
-   "id": "snap_tv_1433",
-   "tmdbId": 1433,
-   "title": "美国老爹",
-   "en": "American Dad!",
-   "year": 2005,
-   "rating": 7,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "动画",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "本剧聚焦于史密斯一家和他们三位同住伙伴组成的古怪活宝阵容：父亲、丈夫兼养家糊口的斯坦·史密斯；他的另一半、家庭主妇弗朗辛·史密斯；读大学的女儿海莉·史密斯；以及读高中的儿子史蒂夫·史密斯。史密斯家之外，还有三位主要角色：由海莉的男友变成丈夫的杰夫·费舍尔；被困在金鱼身体里的宠物克劳斯；以及最抢眼的那位疯疯癫癫的外星人罗杰——他「满是伪装、厚颜无耻和惊人之举」。",
-   "poster": "https://image.tmdb.org/t/p/w500/8Qm0d9Wf34SCblk9hENYbMprKTD.jpg",
-   "videoSrc": "",
-   "yt": "apr31MFjg08",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1609,
-   "createdAt": 1798352500853
+   "createdAt": 1798379848110
   },
   {
    "id": "snap_tv_291",
@@ -3709,7 +3707,7 @@
    "vip": false,
    "status": "published",
    "heat": 1157,
-   "createdAt": 1798352440853
+   "createdAt": 1798379788110
   },
   {
    "id": "snap_tv_112470",
@@ -3739,7 +3737,7 @@
    "vip": true,
    "status": "published",
    "heat": 1326,
-   "createdAt": 1798352380853
+   "createdAt": 1798379728110
   },
   {
    "id": "snap_tv_40663",
@@ -3771,7 +3769,7 @@
    "vip": false,
    "status": "published",
    "heat": 1182,
-   "createdAt": 1798352320853
+   "createdAt": 1798379668110
   },
   {
    "id": "snap_tv_70672",
@@ -3801,7 +3799,7 @@
    "vip": false,
    "status": "published",
    "heat": 1113,
-   "createdAt": 1798352260853
+   "createdAt": 1798379608110
   },
   {
    "id": "snap_tv_3034",
@@ -3832,7 +3830,7 @@
    "vip": false,
    "status": "published",
    "heat": 1188,
-   "createdAt": 1798352200853
+   "createdAt": 1798379548110
   },
   {
    "id": "snap_tv_72896",
@@ -3862,7 +3860,7 @@
    "vip": false,
    "status": "published",
    "heat": 1071,
-   "createdAt": 1798352140853
+   "createdAt": 1798379488110
   },
   {
    "id": "snap_tv_16807",
@@ -3892,7 +3890,7 @@
    "vip": false,
    "status": "published",
    "heat": 972,
-   "createdAt": 1798352080853
+   "createdAt": 1798379428110
   },
   {
    "id": "snap_tv_2912",
@@ -3922,7 +3920,7 @@
    "vip": false,
    "status": "published",
    "heat": 994,
-   "createdAt": 1798352020853
+   "createdAt": 1798379368110
   },
   {
    "id": "snap_tv_312359",
@@ -3954,7 +3952,7 @@
    "vip": false,
    "status": "published",
    "heat": 348,
-   "createdAt": 1798351960853
+   "createdAt": 1798379308110
   },
   {
    "id": "snap_tv_276161",
@@ -3986,7 +3984,7 @@
    "vip": false,
    "status": "published",
    "heat": 452,
-   "createdAt": 1798351900853
+   "createdAt": 1798379248110
   },
   {
    "id": "snap_tv_299167",
@@ -4017,7 +4015,7 @@
    "vip": false,
    "status": "published",
    "heat": 288,
-   "createdAt": 1798351840853
+   "createdAt": 1798379188110
   },
   {
    "id": "snap_tv_1396",
@@ -4048,7 +4046,7 @@
    "vip": true,
    "status": "published",
    "heat": 1447,
-   "createdAt": 1798351780853
+   "createdAt": 1798379128110
   },
   {
    "id": "snap_tv_278573",
@@ -4079,7 +4077,7 @@
    "vip": false,
    "status": "published",
    "heat": 185,
-   "createdAt": 1798351720853
+   "createdAt": 1798379068110
   }
  ]
 }
