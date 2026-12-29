@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>帧光 FRAMELIGHT · 每一帧都值得被看见</title>
-<meta name="description" content="帧光 FRAMELIGHT 影视平台 — 精选电影与剧集，会员高清播放，后台可运营。" />
+<meta name="description" content="帧光 FRAMELIGHT — 精选电影与剧集，免费浏览片库、观看预告，收藏你的片单。" />
 <link rel="preconnect" href="https://media.doubao.com" />
 <link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" />
 <style>
@@ -71,7 +71,15 @@ nav.menu a.on::after{content:"";position:absolute;left:0;right:0;bottom:-2px;hei
 .fav-dot{position:absolute;top:-3px;right:-3px;min-width:16px;height:16px;padding:0 4px;border-radius:9px;
   background:var(--red);color:#fff;font-size:10px;font-weight:700;display:none;place-items:center;line-height:1}
 .fav-dot.show{display:grid}
-.menu-toggle{display:none}
+.menu-toggle{display:none;width:38px;height:38px;border-radius:50%;place-items:center;border:1px solid var(--line);background:rgba(255,255,255,.03);flex-shrink:0}
+.menu-toggle svg{width:17px;height:17px}
+.mobile-menu{display:none;position:fixed;top:64px;left:12px;right:12px;z-index:119;flex-direction:column;padding:8px;border:1px solid var(--line-2);border-radius:14px;background:rgba(13,15,21,.97);box-shadow:0 24px 50px -10px rgba(0,0,0,.9)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:12px 14px;border-radius:9px;font-size:15px;color:#c9cedb;cursor:pointer}
+.mobile-menu a:active,.mobile-menu a:hover{background:rgba(255,255,255,.07);color:#fff}
+.register-link{font-size:13px;color:var(--dim);white-space:nowrap;cursor:pointer;padding:6px 2px}
+.register-link:hover{color:#fff}
+.chip small{opacity:.55;font-size:11px;margin-left:4px}
 
 /* 用户区 */
 .user-area{position:relative;margin-left:2px}
@@ -736,7 +744,13 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
 }
 @media(max-width:640px){
   .uname{display:none}
-  .search-box{display:none}
+  .nav{padding:0 16px;gap:10px}
+  .search-box{width:104px;padding:0 10px}
+  .search-box:focus-within{width:138px}
+  .search-box .voice-btn{display:none}
+  .login-btn{padding:0 12px}
+  .register-link{display:none}
+  #favBtn{display:none}
   .suggest{width:calc(100vw - 32px);left:16px!important}
   .hero-desc{font-size:13.5px;-webkit-line-clamp:4}
   .btn{height:46px;padding:0 20px;font-size:13.5px}
@@ -777,10 +791,27 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
         <input id="searchInput" type="text" placeholder="搜索影片、演员、类型" autocomplete="off"/>
         <button class="voice-btn" id="navVoice" type="button" title="语音搜索"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3.4a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0v-5a3 3 0 0 1 3-3Z"/><path d="M5.6 11a6.4 6.4 0 0 0 12.8 0M12 17.4V21M9.2 21h5.6"/></svg></button>
       </div>
+      <button class="icon-btn" id="favBtn" type="button" title="我的片单" aria-label="我的片单" onclick="openDrawer()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3.5h12a1 1 0 0 1 1 1V21l-7-4.2L5 21V4.5a1 1 0 0 1 1-1Z"/></svg>
+        <span class="fav-dot" id="favDot">0</span>
+      </button>
       <div class="user-area" id="userArea"></div>
+      <button class="menu-toggle" id="menuToggle" type="button" title="菜单" aria-label="打开菜单" aria-expanded="false" onclick="toggleMobileMenu(event)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
     </div>
   </div>
 </header>
+
+<nav class="mobile-menu" id="mobileMenu" aria-label="移动端导航">
+  <a onclick="closeMobileMenu();goHome()">首页</a>
+  <a onclick="closeMobileMenu();navTo('library')">片库</a>
+  <a onclick="closeMobileMenu();navTo('chart')">高分榜</a>
+  <a onclick="closeMobileMenu();setKind('电影');navTo('library')">电影</a>
+  <a onclick="closeMobileMenu();setKind('剧集');navTo('library')">剧集</a>
+  <a onclick="closeMobileMenu();openDrawer()">我的片单</a>
+  <a onclick="closeMobileMenu();focusHomeSearch()">搜索</a>
+</nav>
 
 <div class="announce" id="announce">
   <div class="wrap">
@@ -806,7 +837,7 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
     </div>
   </section>
 
-  <section class="hero" id="hero" style="display:none">
+  <section class="hero" id="hero">
     <img class="hero-bg on" id="heroBgA" alt="" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Em29bbRZzoV2oSxH45RcDXmXnnf" />
     <img class="hero-bg" id="heroBgB" alt="" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Em29bbRZzoV2oSxH45RcDXmXnnf" />
     <div class="hero-veil"></div>
@@ -820,7 +851,7 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
     </div>
   </section>
 
-  <section class="section wrap reveal" id="hot" style="display:none">
+  <section class="section wrap reveal" id="hot">
     <div class="sec-head">
       <div>
         <div class="sec-title">正在热播 <small>Now Streaming</small></div>
@@ -844,7 +875,7 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
     <div class="grid" id="grid"></div>
   </section>
 
-  <section class="section wrap reveal" id="chart" style="display:none">
+  <section class="section wrap reveal" id="chart">
     <div class="sec-head">
       <div>
         <div class="sec-title">帧光高分榜 <small>Top Rated</small></div>
@@ -884,7 +915,7 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
           <h4>账号</h4>
           <a onclick="goAuth('login')">登录</a>
           <a onclick="goAuth('register')">注册</a>
-          <a onclick="goAccount()">我的会员</a>
+          <a onclick="goAccount()">我的账号</a>
           <a onclick="goAdmin()">后台管理</a>
         </div>
         <div class="foot-col">
@@ -995,7 +1026,7 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
       </div>
     </div>
     <h2 class="auth-title" id="authTitle">欢迎回来</h2>
-    <p class="auth-sub" id="authSub">登录后可以开通会员、同步片单</p>
+    <p class="auth-sub" id="authSub">登录后管理你的片单，全部内容免费观看</p>
     <form id="authForm" autocomplete="off">
       <div class="field" id="nickField" style="display:none">
         <label>昵称</label>
@@ -1013,9 +1044,7 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
       <div class="auth-err" id="authErr"></div>
     </form>
     <div class="auth-switch" id="authSwitch"></div>
-    <div class="auth-hint" id="authHint">
-      演示环境内置管理员：<code>admin@framelight.app</code> / <code>admin8888</code>，登录后可在「后台管理」维护片库。
-    </div>
+    <div class="auth-hint" id="authHint">账号只保存在本机浏览器。首次注册的账号将成为本机管理员，可在「后台管理」维护片库。</div>
   </div>
 </section>
 
@@ -1032,10 +1061,7 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
             </div>
           </div>
           <div class="vip-state" id="vipState"></div>
-          <div class="sec-title" style="font-size:18px;margin-bottom:14px">选择套餐</div>
-          <div class="plans" id="plans"></div>
-          <button class="btn btn-primary" style="width:100%;justify-content:center" id="payBtn" onclick="startPay()">立即开通</button>
-          <p class="pay-note">演示环境不接入真实支付：点击后直接完成开通，仅用于验证会员流程与权限拦截。接入真实支付需要后端配合（见交付的后端工程）。</p>
+          <p class="pay-note">帧光全部内容免费开放，无需开通会员。登录只是为了在本机保存你的片单与账号信息。</p>
         </div>
         <div class="acct-card" style="margin-top:18px">
           <div class="sec-title" style="font-size:18px;margin-bottom:8px">消费记录</div>
@@ -1044,13 +1070,12 @@ table.tbl tr:hover td{background:rgba(255,255,255,.025)}
       </div>
       <div>
         <div class="acct-card">
-          <div class="sec-title" style="font-size:16px;margin-bottom:12px">会员权益</div>
+          <div class="sec-title" style="font-size:16px;margin-bottom:12px">免费说明</div>
           <div style="font-size:12.5px;color:#a3a9b7;line-height:2">
-            · 解锁全部会员专享影片<br/>
-            · 4K 与杜比视界画质标记<br/>
-            · 剧集全集无限制观看<br/>
-            · 片单云端同步（后端版）<br/>
-            · 新片优先观看
+            · 全部影片免费浏览与观看预告<br/>
+            · 无会员墙，无付费套餐<br/>
+            · 片单保存在本机浏览器<br/>
+            · 未配置正片的影片播放公开预告片
           </div>
         </div>
         <div class="acct-card" style="margin-top:18px">
@@ -1307,14 +1332,11 @@ function buildSeedFilms(){
     tmdbId: f.tid, yt: f.yt || '', bili: f.bili || '', voiceZh: '', keep: !!f.keep
   }));
 }
-/* 超级 VIP：管理员默认持有，有效期到 2099 年底，等同永久 */
-const SUPER_VIP_UNTIL = Date.UTC(2099, 11, 31);
-const isSuperVip = u => !!(u && (u.vipUntil || 0) >= SUPER_VIP_UNTIL);
 
 function defaultConfig(){
   return {
     siteName:'帧光', announce:'',
-    tmdbKey:'b267829202f8cd7429a7fab380fe8b17', tmdbLang:'zh-CN', apiBase:'', tmdbProxy:'',
+    tmdbKey:'', tmdbLang:'zh-CN', apiBase:'', tmdbProxy:'',
     indexUrl:'https://cdn.jsdelivr.net/gh/majorjoe/framelight-data@main/data/search-index.json',
     snapshotUrl:'https://cdn.jsdelivr.net/gh/majorjoe/framelight-data@main/data/tmdb-snapshot.json',
     heroIds:[]
@@ -1372,11 +1394,6 @@ const IDB = {
    3. 全局状态
    ========================================================= */
 const APP = { films:[], users:[], orders:[], config:defaultConfig(), user:null, ready:false };
-const PLANS = {
-  month:{ id:'month', name:'月卡会员', price:19, days:30, desc:'按月开通，随时可停' },
-  year:{ id:'year', name:'年卡会员', price:168, days:365, desc:'折合 14 元 / 月', ribbon:'最划算' }
-};
-let payPlanId = 'year';
 let CURRENT_VIEW = 'home';
 let returnTo = null;
 
@@ -1421,17 +1438,8 @@ async function boot(){
   let state = await IDB.get('state');
 
   if(!state || !Array.isArray(state.films) || !state.films.length){
-    const salt = newSalt();
-    const admin = {
-      id:'u_admin', email:'admin@framelight.app', nick:'管理员',
-      pass: await hashPass('admin8888', salt), salt, role:'admin', vipUntil:SUPER_VIP_UNTIL, createdAt:Date.now()
-    };
-    const salt2 = newSalt();
-    const demo = {
-      id:'u_demo', email:'demo@framelight.app', nick:'小满',
-      pass: await hashPass('demo1234', salt2), salt: salt2, role:'user', vipUntil:0, createdAt:Date.now()
-    };
-    state = { films:buildSeedFilms(), users:[admin, demo], orders:[], config:defaultConfig() };
+    /* 不再内置任何默认账号：首次注册的账号自动成为本机管理员（见 doAuth） */
+    state = { films:buildSeedFilms(), users:[], orders:[], config:defaultConfig() };
     await IDB.set('state', state);
   }
 
@@ -1441,6 +1449,13 @@ async function boot(){
   APP.users = state.users || [];
   APP.orders = state.orders || [];
   APP.config = Object.assign(defaultConfig(), state.config || {});
+  /* 一次性清理：旧版本把 TMDB Key 写死在页面并存进了本机配置，这里清掉。
+     之后如需直连 TMDB，请在后台「站点设置」填自己的 Key（只存本机）。 */
+  if(!localStorage.getItem('fl_no_embedded_tmdb_key_v1')){
+    if(APP.config.tmdbKey){ APP.config.tmdbKey = ''; }
+    localStorage.setItem('fl_no_embedded_tmdb_key_v1', '1');
+    await persist();
+  }
   if(!Array.isArray(APP.config.heroIds)) APP.config.heroIds = defaultConfig().heroIds;
   if(!APP.config.snapshotUrl) APP.config.snapshotUrl = defaultConfig().snapshotUrl;
 
@@ -1458,12 +1473,6 @@ async function boot(){
     }
   }
 
-  // 管理员自动持有超级 VIP（含老数据升级）
-  const adminUser = APP.users.find(x => x.role === 'admin');
-  if(adminUser && !isSuperVip(adminUser)){
-    adminUser.vipUntil = SUPER_VIP_UNTIL;
-    await persist();
-  }
 
   /* 一次性接入开放版权点播源（公有领域 / CC 授权，可合法分发） */
   if(!localStorage.getItem('fl_open_src_v1')){
@@ -1530,7 +1539,6 @@ async function boot(){
 }
 
 const publicUser = u => ({ id:u.id, email:u.email, nick:u.nick, role:u.role, vipUntil:u.vipUntil||0, createdAt:u.createdAt });
-const isVip = () => !!(APP.user && APP.user.vipUntil && APP.user.vipUntil > Date.now());
 const isAdmin = () => !!(APP.user && APP.user.role === 'admin');
 
 function applyConfig(){
@@ -1549,21 +1557,24 @@ function renderUserArea(){
   const box = $('#userArea');
   if(!box) return;
   if(!APP.user){
-    box.innerHTML = '';
+    box.innerHTML =
+      '<div style="display:flex;align-items:center;gap:8px">' +
+        '<a class="register-link" onclick="goAuth(\'register\')">注册</a>' +
+        '<button class="login-btn" type="button" onclick="goAuth(\'login\')">登录</button>' +
+      '</div>';
     return;
   }
   const u = APP.user;
-  const vip = isVip();
   const initial = (u.nick || u.email || 'U').slice(0,1).toUpperCase();
   box.innerHTML =
     '<div class="uchip" onclick="toggleUMenu(event)">' +
-      '<div class="uavatar' + (vip?' vip':'') + '">' + initial + '</div>' +
+      '<div class="uavatar">' + initial + '</div>' +
       '<div class="uname">' + esc(u.nick || u.email) + '</div>' +
     '</div>' +
     '<div class="umenu" id="umenu">' +
       '<div class="umenu-h"><b>' + esc(u.nick || '用户') + '</b>' +
-        '<span>' + (isSuperVip(u) ? '超级 VIP · 长期有效' : (vip ? '会员有效期至 ' + fmtDate(u.vipUntil) : '普通用户 · 未开通会员')) + '</span></div>' +
-      '<a onclick="goAccount()">' + CROWN + '我的会员</a>' +
+        '<span>' + (isAdmin() ? '本机管理员' : '全部内容免费观看') + '</span></div>' +
+      '<a onclick="goAccount()">' + USER_IC + '我的账号</a>' +
       '<a onclick="openDrawer()">' + STAR + '我的片单</a>' +
       (isAdmin() ? '<a onclick="goAdmin()">' + GEAR + '后台管理</a>' : '') +
       '<a class="danger" onclick="logout()">' + OUT + '退出登录</a>' +
@@ -1576,7 +1587,24 @@ function toggleUMenu(e){
 document.addEventListener('click', e=>{
   const m = $('#umenu');
   if(m && !e.target.closest('.user-area')) m.classList.remove('open');
+  const mm = $('#mobileMenu');
+  if(mm && mm.classList.contains('open') && !e.target.closest('#mobileMenu') && !e.target.closest('#menuToggle')) closeMobileMenu();
 });
+function toggleMobileMenu(e){
+  if(e) e.stopPropagation();
+  const mm = $('#mobileMenu'); if(!mm) return;
+  const open = mm.classList.toggle('open');
+  const t = $('#menuToggle'); if(t) t.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+function closeMobileMenu(){
+  const mm = $('#mobileMenu'); if(mm) mm.classList.remove('open');
+  const t = $('#menuToggle'); if(t) t.setAttribute('aria-expanded', 'false');
+}
+function focusHomeSearch(){
+  if(CURRENT_VIEW !== 'home') showView('home');
+  window.scrollTo({top:0, behavior:'smooth'});
+  setTimeout(()=>{ const i = $('#hsInput'); if(i) i.focus(); }, 80);
+}
 
 /* =========================================================
    6. 视图切换
@@ -1621,7 +1649,13 @@ function navTo(id){
 /* =========================================================
    7. 首页渲染
    ========================================================= */
-const GENRES = ['全部','科幻','悬疑','剧情','动作','爱情','动画','犯罪','惊悚','家庭','冒险','战争','青春'];
+/* 类型筛选按当前片库数据动态生成，不再写死（避免和数据对不上） */
+function genreCounts(){
+  const counts = {};
+  pubFilms().forEach(f => (f.genres || []).forEach(g => { if(g) counts[g] = (counts[g] || 0) + 1; }));
+  return Object.keys(counts).sort((a,b)=>counts[b]-counts[a] || a.localeCompare(b,'zh'))
+    .map(g => ({ name:g, count:counts[g] }));
+}
 /* 每次打开站点换一批：页面加载时随机一次，页面内保持稳定 */
 const OPEN_SEED = (Date.now() ^ Math.floor(Math.random() * 0x7fffffff)) >>> 0;
 function seededShuffle(arr, seed){
@@ -1650,7 +1684,6 @@ function cardHTML(f, opts){
     '<div class="card-art">' +
       '<img src="' + esc(f.poster) + '" alt="' + esc(f.title) + ' 海报"/>' +
       (opts.rank ? '<div class="card-rank">' + opts.rank + '</div>' : '') +
-      (f.vip ? '<div class="card-vip">VIP</div>' : '') +
       (f.badge ? '<div class="card-badge">' + esc(f.badge) + '</div>' : '') +
       '<div class="card-score">' + STAR + (Number(f.rating)||0).toFixed(1) + '</div>' +
       '<div class="card-play"><div class="play-circle">' + PLAY + '</div></div>' +
@@ -1680,7 +1713,7 @@ function renderHero(){
   if(!bgA.getAttribute('src')) bgA.src = heroList[0].poster;
   if(!bgB.getAttribute('src')) bgB.src = heroList[0].poster;
   const f = heroList[heroIdx];
-  const eyebrow = ['本周编辑精选','独家上线','会员专享','新片速递','高分口碑'][heroIdx % 5];
+  const eyebrow = ['本周编辑精选','编辑推荐','免费观看','新片速递','高分口碑'][heroIdx % 5];
   $('#heroCopy').innerHTML =
     '<div class="eyebrow">' + eyebrow + '</div>' +
     '<h1 class="hero-title">' + esc(f.title) + '</h1>' +
@@ -1690,7 +1723,6 @@ function renderHero(){
       '<span class="sep"></span><span>' + f.year + '</span>' +
       '<span class="sep"></span><span>' + esc((f.genres||[]).join(' / ')) + '</span>' +
       '<span class="sep"></span><span>' + esc(f.duration) + '</span>' +
-      (f.vip ? '<span class="pill">会员专享</span>' : '') +
       (f.tags||[]).slice(0,2).map(t=>'<span class="pill">' + esc(t) + '</span>').join('') +
     '</div>' +
     '<p class="hero-desc">' + esc(f.desc) + '</p>' +
@@ -1726,13 +1758,16 @@ function stopHeroAuto(){ if(heroTimer){ clearInterval(heroTimer); heroTimer = nu
 
 /* 筛选 */
 function renderFilters(){
+  const genres = genreCounts();
+  /* 当前选中的类型在数据里已不存在时自动回落到「全部」 */
+  if(state.genre !== '全部' && !genres.some(g => g.name === state.genre)) state.genre = '全部';
   let html = '';
   html += '<button class="chip' + (state.kind==='全部' && state.genre==='全部' ? ' on':'') + '" data-k="全部">全部</button>';
   html += '<button class="chip' + (state.kind==='电影' ? ' on':'') + '" data-k="电影">电影</button>';
   html += '<button class="chip' + (state.kind==='剧集' ? ' on':'') + '" data-k="剧集">剧集</button>';
   html += '<span style="width:1px;height:18px;background:var(--line);margin:0 4px"></span>';
-  GENRES.slice(1).forEach(g=>{
-    html += '<button class="chip' + (state.genre===g ? ' on':'') + '" data-g="' + g + '">' + g + '</button>';
+  genres.forEach(g=>{
+    html += '<button class="chip' + (state.genre===g.name ? ' on':'') + '" data-g="' + esc(g.name) + '">' + esc(g.name) + '<small>' + g.count + '</small></button>';
   });
   html += '<div class="sort-wrap"><span>排序</span><select id="sortSel">' +
     '<option value="random">随便看看（每次打开都不同）</option><option value="new">最新优先</option><option value="hot">热度优先</option><option value="rating">评分优先</option>' +
@@ -1742,10 +1777,13 @@ function renderFilters(){
   $('#sortSel').addEventListener('change', e=>{ state.sort = e.target.value; renderGrid(); });
   $$('#filters .chip').forEach(c=>{
     c.addEventListener('click', ()=>{
+      /* 形式（电影/剧集）与类型可叠加；再次点击已选中的可取消该项 */
       if(c.dataset.k){
         if(c.dataset.k === '全部'){ state.kind='全部'; state.genre='全部'; }
-        else { state.kind = c.dataset.k; state.genre = '全部'; }
-      } else { state.genre = c.dataset.g; state.kind = '全部'; }
+        else state.kind = (state.kind === c.dataset.k ? '全部' : c.dataset.k);
+      } else {
+        state.genre = (state.genre === c.dataset.g ? '全部' : c.dataset.g);
+      }
       renderFilters(); renderGrid();
     });
   });
@@ -1819,7 +1857,7 @@ function renderGrid(){
   if(!list.length){
     const _q = (homeQuery || '').trim();
     if(!_q){
-      $('#grid').innerHTML = '<div class="empty"><b>没有匹配的作品</b>换个关键词，或清空搜索看看全部</div>';
+      $('#grid').innerHTML = '<div class="empty"><b>没有匹配的作品</b>当前筛选下暂无内容，换个类型，或点「全部」看看全部片库</div>';
       return;
     }
     const _e = encodeURIComponent(_q);
@@ -2094,7 +2132,7 @@ async function openOnlineItem(x){
 }
 
 function setKind(kind){
-  state.kind = kind; state.genre = '全部';
+  state.kind = kind;
   renderFilters(); renderGrid();
 }
 function renderHot(){
@@ -2264,7 +2302,6 @@ function openDetail(id){
           '<span class="sc">' + STAR + (Number(f.rating)||0).toFixed(1) + '</span>' +
           '<span>' + f.year + '</span><span>·</span><span>' + esc(f.region||'') + '</span><span>·</span>' +
           '<span>' + esc(f.duration||'') + '</span>' +
-          (f.vip ? '<span class="tag" style="border-color:rgba(243,193,105,.6);color:var(--gold)">VIP 专享</span>' : '') +
           (f.genres||[]).map(g=>'<span class="tag">' + esc(g) + '</span>').join('') +
           (f.tags||[]).map(t=>'<span class="tag">' + esc(t) + '</span>').join('') +
         '</div>' +
@@ -2612,7 +2649,7 @@ function goAuth(mode, from){
 function renderAuth(){
   const isReg = authMode === 'register';
   $('#authTitle').textContent = isReg ? '创建账号' : '欢迎回来';
-  $('#authSub').textContent = isReg ? '注册后即可开通会员，解锁会员专享影片' : '登录后可以开通会员、同步片单';
+  $('#authSub').textContent = isReg ? '注册后管理你的片单，全部内容免费观看' : '登录后管理你的片单，全部内容免费观看';
   $('#nickField').style.display = isReg ? 'block' : 'none';
   $('#authSubmit').textContent = isReg ? '注 册' : '登 录';
   $('#authErr').textContent = '';
@@ -2640,7 +2677,10 @@ async function doAuth(e){
       const salt = newSalt();
       const u = {
         id: uid('u'), email, nick: nick || email.split('@')[0],
-        pass: await hashPass(pass, salt), salt, role:'user', vipUntil:0, createdAt:Date.now()
+        pass: await hashPass(pass, salt), salt,
+        /* 本机还没有任何账号时，首个注册者成为管理员（替代旧版内置管理员） */
+        role: APP.users.length === 0 ? 'admin' : 'user',
+        vipUntil:0, createdAt:Date.now()
       };
       APP.users.push(u);
       await persist();
@@ -2668,8 +2708,7 @@ function afterLogin(){
   toast('欢迎回来，' + (APP.user.nick || APP.user.email));
   const target = returnTo;
   returnTo = null;
-  if(target === 'pay') goAccount(true);
-  else if(target === 'admin' && isAdmin()) goAdmin();
+  if(target === 'admin' && isAdmin()) goAdmin();
   else goHome();
 }
 function logout(){
@@ -2682,11 +2721,10 @@ function logout(){
 }
 
 /* =========================================================
-   13. 会员中心
+   13. 我的账号
    ========================================================= */
-function goAccount(keepPlan){
-  if(!APP.user){ goAuth('login', 'pay'); return; }
-  if(!keepPlan) payPlanId = payPlanId || 'year';
+function goAccount(){
+  if(!APP.user){ goAuth('login'); return; }
   renderAccount();
   showView('account');
   if(location.hash !== '#/account') history.replaceState(null, '', '#/account');
@@ -2694,94 +2732,25 @@ function goAccount(keepPlan){
 function renderAccount(){
   const u = APP.user;
   if(!u) return;
-  const vip = isVip();
-  const svip = isSuperVip(u);
   $('#acctAvatar').textContent = (u.nick || u.email).slice(0,1).toUpperCase();
-  $('#acctAvatar').className = 'acct-avatar' + (vip ? ' vip' : '');
-  $('#acctName').innerHTML = esc(u.nick || '用户') + (svip ? '<span class="pill" style="font-size:10px">超级VIP</span>' : (vip ? '<span class="pill" style="font-size:10px">会员</span>' : ''));
+  $('#acctAvatar').className = 'acct-avatar';
+  $('#acctName').innerHTML = esc(u.nick || '用户') + (u.role === 'admin' ? '<span class="pill" style="font-size:10px">管理员</span>' : '');
   $('#acctMail').textContent = u.email + ' · ' + (u.role === 'admin' ? '管理员' : '普通用户');
   $('#acctAdminBtn').style.display = u.role === 'admin' ? 'block' : 'none';
 
-  $('#vipState').className = 'vip-state' + (vip ? '' : ' off');
-  $('#vipState').innerHTML = svip
-    ? '<h5>会员状态</h5><div class="big">' + CROWN + ' 超级 VIP</div>' +
-      '<p>管理员特权账号，全部 VIP 专享影片无限制观看，长期有效</p>'
-    : vip
-    ? '<h5>会员状态</h5><div class="big">' + CROWN + ' 会员生效中</div>' +
-      '<p>有效期至 ' + fmtDate(u.vipUntil) + '（剩余 ' + Math.max(0, Math.ceil((u.vipUntil - Date.now())/86400000)) + ' 天）</p>'
-    : '<h5>会员状态</h5><div class="big">尚未开通会员</div><p>开通后可观看全部 VIP 专享影片</p>';
-
-  $('#plans').innerHTML = Object.values(PLANS).map(p=>
-    '<div class="plan' + (payPlanId === p.id ? ' on' : '') + '" onclick="selectPlan(\'' + p.id + '\')">' +
-      (p.ribbon ? '<div class="ribbon">' + p.ribbon + '</div>' : '') +
-      '<b>' + p.name + '</b>' +
-      '<div class="price">¥' + p.price + '<i>/ ' + (p.days === 30 ? '月' : '年') + '</i></div>' +
-      '<div class="desc">' + p.desc + '<br/>有效期 ' + p.days + ' 天</div>' +
-    '</div>'
-  ).join('');
+  $('#vipState').className = 'vip-state';
+  $('#vipState').innerHTML =
+    '<h5>观看状态</h5><div class="big">' + CROWN + ' 全部免费开放</div>' +
+    '<p>片库与预告对所有人免费，无需开通会员；片单保存在本机浏览器。</p>';
 
   const list = APP.orders.filter(o=>o.uid === u.id).slice().reverse();
   $('#orderList').innerHTML = list.length
     ? list.map(o=>'<div class="history-item"><div class="hi-l">' + esc(o.planName) + ' · ¥' + o.amount + '</div><div class="hi-r">' + fmtDateTime(o.createdAt) + '</div></div>').join('')
     : '<p style="font-size:12.5px;color:var(--dim-2);padding:14px 0">还没有消费记录</p>';
 }
-function selectPlan(id){ payPlanId = id; renderAccount(); }
-function startPay(){
-  if(!APP.user){ goAuth('login', 'pay'); return; }
-  const p = PLANS[payPlanId];
-  openSheet(
-    '<div class="sheet-head"><h3>确认开通</h3><button class="modal-close" style="position:static" onclick="closeSheet()">' + CLOSE + '</button></div>' +
-    '<div class="sheet-body">' +
-      '<div class="pay-line"><span>套餐</span><b>' + p.name + '</b></div>' +
-      '<div class="pay-line"><span>有效期</span><span>' + p.days + ' 天</span></div>' +
-      '<div class="pay-line"><span>账号</span><span>' + esc(APP.user.email) + '</span></div>' +
-      '<div class="pay-line"><span>应付金额</span><b>¥' + p.price + '</b></div>' +
-      '<p style="font-size:11.5px;color:var(--dim-2);line-height:1.8;margin-top:16px">演示环境为模拟支付：确认后立刻开通会员并生成一条订单记录。真实收款需要后端接入支付渠道。</p>' +
-    '</div>' +
-    '<div class="sheet-foot"><button class="act" onclick="closeSheet()">再看看</button>' +
-      '<button class="btn btn-primary btn-sm" onclick="confirmPay()">确认支付 ¥' + p.price + '</button></div>',
-    'pay-modal'
-  );
-}
-async function confirmPay(){
-  const p = PLANS[payPlanId];
-  if(!APP.user){ closeSheet(); goAuth('login','pay'); return; }
-  const u = APP.users.find(x=>x.id === APP.user.id);
-  if(!u){ toast('账号状态异常，请重新登录'); return; }
-  const base = Math.max(Date.now(), u.vipUntil || 0);
-  u.vipUntil = base + p.days * 86400000;
-  APP.user = publicUser(u);
-  const order = {
-    id: uid('o'), uid:u.id, email:u.email, plan:p.id, planName:p.name,
-    amount:p.price, days:p.days, status:'paid', createdAt:Date.now()
-  };
-  APP.orders.push(order);
-  await persist();
-  closeSheet();
-  renderUserArea();
-  renderAccount();
-  renderAll();
-  toast('开通成功，会员有效期至 ' + fmtDate(u.vipUntil));
-}
-function openVipGate(msg){
-  openSheet(
-    '<div class="sheet-head"><h3>会员专享</h3><button class="modal-close" style="position:static" onclick="closeSheet()">' + CLOSE + '</button></div>' +
-    '<div class="sheet-body">' +
-      '<div style="display:flex;align-items:center;gap:14px;margin-bottom:18px">' +
-        '<div class="pay-ic">' + CROWN + '</div>' +
-        '<div style="font-size:15px;font-weight:500">' + esc(msg) + '</div>' +
-      '</div>' +
-      '<p style="font-size:12.5px;color:var(--dim-2);line-height:1.9">开通会员即可观看全部 VIP 专享影片：年卡 ¥168（约 14 元/月），月卡 ¥19。演示环境可直接模拟开通。</p>' +
-    '</div>' +
-    '<div class="sheet-foot"><button class="act" onclick="closeSheet()">稍后</button>' +
-      (APP.user
-        ? '<button class="btn btn-primary btn-sm" onclick="closeSheet();goAccount()">去开通会员</button>'
-        : '<button class="btn btn-primary btn-sm" onclick="closeSheet();goAuth(\'login\',\'pay\')">登录后开通</button>') +
-    '</div>'
-  , 'pay-modal');
-}
+/* 付费会员流程已移除：全部内容免费开放（旧订单记录仍在账号页展示） */
 
-/* =========================================================
+/* ========================================================
    14. 通用面板
    ========================================================= */
 function openSheet(html, cls){
@@ -2988,7 +2957,9 @@ async function grantVip(id){
 async function toggleRole(id){
   const u = APP.users.find(x=>x.id === id);
   if(!u) return;
-  if(u.email === 'admin@framelight.app'){ toast('内置管理员的角色不可修改'); return; }
+  if(u.role === 'admin' && APP.users.filter(x=>x.role==='admin').length <= 1){
+    toast('至少保留一位管理员'); return;
+  }
   u.role = u.role === 'admin' ? 'user' : 'admin';
   await persist();
   if(APP.user && APP.user.id === id){ APP.user = publicUser(u); renderUserArea(); }
@@ -3095,18 +3066,16 @@ function importData(input){
 }
 async function resetSeed(){
   if(!confirm('恢复演示数据会覆盖当前所有影片、用户和订单，确定继续？')) return;
-  const salt = newSalt();
-  const admin = { id:'u_admin', email:'admin@framelight.app', nick:'管理员',
-    pass: await hashPass('admin8888', salt), salt, role:'admin', vipUntil:0, createdAt:Date.now() };
+  /* 不再种入默认管理员：重置后首次注册的账号成为本机管理员 */
   APP.films = buildSeedFilms();
-  APP.users = [admin];
+  APP.users = [];
   APP.orders = [];
   APP.config = defaultConfig();
   APP.user = null;
   clearSession();
   await persist();
   renderUserArea(); applyConfig(); renderAll(); goHome();
-  toast('已恢复演示数据');
+  toast('已恢复演示数据，请重新注册账号（首个账号为管理员）');
 }
 const TMDB_GENRE = {28:'动作',12:'冒险',16:'动画',35:'喜剧',80:'犯罪',99:'纪录',18:'剧情',10751:'家庭',14:'奇幻',36:'历史',27:'恐怖',10402:'音乐',9648:'悬疑',10749:'爱情',878:'科幻',10770:'电视电影',53:'惊悚',10752:'战争',37:'西部'};
 async function syncTMDB(){
