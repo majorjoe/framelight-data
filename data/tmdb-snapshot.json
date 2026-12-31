@@ -1,5 +1,5 @@
 {
- "exportedAt": "2026-12-30T21:50:47.405Z",
+ "exportedAt": "2026-12-31T00:57:07.798Z",
  "source": "tmdb",
  "lang": "zh-CN",
  "count": 130,
@@ -40,8 +40,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 9227,
-   "createdAt": 1798667447405
+   "heat": 9192,
+   "createdAt": 1798678627798
   },
   {
    "id": "snap_mv_1170608",
@@ -72,8 +72,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2995,
-   "createdAt": 1798667387405
+   "heat": 3143,
+   "createdAt": 1798678567798
   },
   {
    "id": "snap_mv_1300968",
@@ -104,8 +104,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2656,
-   "createdAt": 1798667327405
+   "heat": 2793,
+   "createdAt": 1798678507798
   },
   {
    "id": "snap_mv_1248832",
@@ -135,8 +135,70 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1452,
-   "createdAt": 1798667267405
+   "heat": 1551,
+   "createdAt": 1798678447798
+  },
+  {
+   "id": "snap_mv_1567605",
+   "tmdbId": 1567605,
+   "title": "寒夜怪谈",
+   "en": "Ebenezer",
+   "year": 2026,
+   "rating": 7.5,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "奇幻",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一位年迈的吝啬商人遭遇故友亡灵及圣诞过去、现在与未来的幽灵造访，被迫直面自己的过往，并踏上一段寻求幸福与救赎的超自然旅程。改编自查尔斯·狄更斯小说《圣诞颂歌》。",
+   "poster": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
+   "videoSrc": "",
+   "yt": "D-n-lqKVr78",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1620,
+   "createdAt": 1798678387798
+  },
+  {
+   "id": "snap_mv_1457866",
+   "tmdbId": 1457866,
+   "title": "克里夫·布斯的惊险再冒险",
+   "en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "year": 2026,
+   "rating": 7.2,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "喜剧",
+    "犯罪"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
+   "poster": "https://image.tmdb.org/t/p/w500/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+   "videoSrc": "",
+   "yt": "fJH-wfSXnWg",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2192,
+   "createdAt": 1798678327798
   },
   {
    "id": "snap_mv_969681",
@@ -167,22 +229,23 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2540,
-   "createdAt": 1798667207405
+   "heat": 2635,
+   "createdAt": 1798678267798
   },
   {
-   "id": "snap_mv_1567605",
-   "tmdbId": 1567605,
-   "title": "寒夜怪谈",
-   "en": "Ebenezer",
+   "id": "snap_mv_1562642",
+   "tmdbId": 1562642,
+   "title": "鬼影战士",
+   "en": "Ghost Soldier",
    "year": 2026,
    "rating": 7.5,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
    "genres": [
-    "奇幻",
-    "喜剧"
+    "动作",
+    "惊悚",
+    "战争"
    ],
    "region": "美国",
    "director": "—",
@@ -191,46 +254,15 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "一位年迈的吝啬商人遭遇故友亡灵及圣诞过去、现在与未来的幽灵造访，被迫直面自己的过往，并踏上一段寻求幸福与救赎的超自然旅程。改编自查尔斯·狄更斯小说《圣诞颂歌》。",
-   "poster": "https://image.tmdb.org/t/p/w500/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
+   "desc": "亨利·“菲兹”·菲茨杰拉德独自隐居家乡，过着与世隔绝的生活。当一家实力雄厚的外国企业企图强占当地居民的土地时，他被迫挺身而出。身为前特种部队士兵和先进武器研发人员，他凭借精湛的军事技能展开反击。",
+   "poster": "https://image.tmdb.org/t/p/w500/joSkX4O55b68q5gDRlHuQGtGVa2.jpg",
    "videoSrc": "",
-   "yt": "D-n-lqKVr78",
+   "yt": "UKaWzMf9Ybc",
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1651,
-   "createdAt": 1798667147405
-  },
-  {
-   "id": "snap_mv_1457866",
-   "tmdbId": 1457866,
-   "title": "克里夫·布斯的惊险再冒险",
-   "en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-   "year": 2026,
-   "rating": 7.2,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "喜剧",
-    "犯罪"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
-   "poster": "https://image.tmdb.org/t/p/w500/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
-   "videoSrc": "",
-   "yt": "fJH-wfSXnWg",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2321,
-   "createdAt": 1798667087405
+   "heat": 1971,
+   "createdAt": 1798678207798
   },
   {
    "id": "snap_mv_1368337",
@@ -261,39 +293,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1662,
-   "createdAt": 1798667027405
-  },
-  {
-   "id": "snap_mv_1562642",
-   "tmdbId": 1562642,
-   "title": "鬼影战士",
-   "en": "Ghost Soldier",
-   "year": 2026,
-   "rating": 7.5,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "动作",
-    "惊悚"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "亨利·“菲兹”·菲茨杰拉德独自隐居家乡，过着与世隔绝的生活。当一家实力雄厚的外国企业企图强占当地居民的土地时，他被迫挺身而出。身为前特种部队士兵和先进武器研发人员，他凭借精湛的军事技能展开反击。",
-   "poster": "https://image.tmdb.org/t/p/w500/joSkX4O55b68q5gDRlHuQGtGVa2.jpg",
-   "videoSrc": "",
-   "yt": "UKaWzMf9Ybc",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1959,
-   "createdAt": 1798666967405
+   "heat": 1732,
+   "createdAt": 1798678147798
   },
   {
    "id": "snap_mv_1421903",
@@ -322,39 +323,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1302,
-   "createdAt": 1798666907405
-  },
-  {
-   "id": "snap_mv_1400336",
-   "tmdbId": 1400336,
-   "title": "拜见岳父大人4",
-   "en": "Focker In-Law",
-   "year": 2026,
-   "rating": 6.9,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "喜剧",
-    "爱情"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "格雷格得知儿子亨利准备向女友奥利维亚求婚后，焦虑不已。全家都接纳了奥利维亚，连岳父杰克也对她青睐有加。心存怀疑的格雷格试图揭穿她的真面目，一场混乱的周末引发新的家庭纷争。",
-   "poster": "https://image.tmdb.org/t/p/w500/1hUfXjYYhJE0WOoj9weOUEcr2il.jpg",
-   "videoSrc": "",
-   "yt": "9CKu3WoMYCg",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 805,
-   "createdAt": 1798666847405
+   "heat": 1336,
+   "createdAt": 1798678087798
   },
   {
    "id": "snap_mv_940009",
@@ -362,7 +332,7 @@
    "title": "雷·古恩：黑暗星城",
    "en": "Ray Gunn",
    "year": 2026,
-   "rating": 7.9,
+   "rating": 7.8,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -385,8 +355,196 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1292,
-   "createdAt": 1798666787405
+   "heat": 1231,
+   "createdAt": 1798678027798
+  },
+  {
+   "id": "snap_mv_1579433",
+   "tmdbId": 1579433,
+   "title": "跨界任务2",
+   "en": "크로스 2",
+   "year": 2026,
+   "rating": 6.9,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "喜剧"
+   ],
+   "region": "韩国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "生活看似恢复平静，谁料曾是特工的家庭主夫姜武与身为刑警的爱妻美善又接到一项秘密任务：找回失落的朝鲜王室宝藏。",
+   "poster": "https://image.tmdb.org/t/p/w500/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg",
+   "videoSrc": "",
+   "yt": "aDrr_NnPoAY",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 575,
+   "createdAt": 1798677967798
+  },
+  {
+   "id": "snap_mv_1391239",
+   "tmdbId": 1391239,
+   "title": "首演",
+   "en": "The Debut",
+   "year": 2026,
+   "rating": 7.3,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "音乐",
+    "喜剧",
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一个性格内向害羞的女子意外被选中出演一部社区原创音乐剧，该剧的导演神秘莫测、固执己见，而她走向了极端，完全迷失在了这个角色里。",
+   "poster": "https://image.tmdb.org/t/p/w500/jyjdBt7wak4rukZK0K9cDfZM0BQ.jpg",
+   "videoSrc": "",
+   "yt": "lF9n06SMDPU",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 378,
+   "createdAt": 1798677907798
+  },
+  {
+   "id": "snap_mv_1145110",
+   "tmdbId": 1145110,
+   "title": "国王",
+   "en": "किंग",
+   "year": 2026,
+   "rating": 5.7,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "惊悚"
+   ],
+   "region": "印度",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "导师和弟子踏上了危险的旅程，在压倒性的困难和无情的环境中，将他们的生存技能推到了极限。",
+   "poster": "https://image.tmdb.org/t/p/w500/uRJAI0Lu8Yj225e9OyodzrHK6jw.jpg",
+   "videoSrc": "",
+   "yt": "6AEju7_sZxg",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 1867,
+   "createdAt": 1798677847798
+  },
+  {
+   "id": "snap_mv_1585239",
+   "tmdbId": 1585239,
+   "title": "夜店小子",
+   "en": "Club Kid",
+   "year": 2026,
+   "rating": 7.7,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一个事业失败的派对发起人被迫照顾一个他此前根本不知道自己有的儿子，人生面临大转折。",
+   "poster": "https://image.tmdb.org/t/p/w500/qqyBaNdquQ7dZAngX50uYBtTElG.jpg",
+   "videoSrc": "",
+   "yt": "guKEdb_iRXw",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 548,
+   "createdAt": 1798677787798
+  },
+  {
+   "id": "snap_mv_1400336",
+   "tmdbId": 1400336,
+   "title": "拜见岳父大人4",
+   "en": "Focker In-Law",
+   "year": 2026,
+   "rating": 6.8,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "喜剧",
+    "爱情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "格雷格得知儿子亨利准备向女友奥利维亚求婚后，焦虑不已。全家都接纳了奥利维亚，连岳父杰克也对她青睐有加。心存怀疑的格雷格试图揭穿她的真面目，一场混乱的周末引发新的家庭纷争。",
+   "poster": "https://image.tmdb.org/t/p/w500/1hUfXjYYhJE0WOoj9weOUEcr2il.jpg",
+   "videoSrc": "",
+   "yt": "9CKu3WoMYCg",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 964,
+   "createdAt": 1798677727798
+  },
+  {
+   "id": "snap_mv_791523",
+   "tmdbId": 791523,
+   "title": "荒野丛林",
+   "en": "Wildwood",
+   "year": 2026,
+   "rating": 8.2,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "动画",
+    "奇幻",
+    "冒险"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "普鲁和同班同学柯蒂斯误入一片禁忌魔法森林，林中遍布魔法生灵、忠心伙伴与强大劲敌。二人踏上一场凶险万分的营救之旅，要从神秘女子亚历山德拉统领的鸦群手中，救出被掳走的婴儿弟弟麦克。",
+   "poster": "https://image.tmdb.org/t/p/w500/akNZ99hHnUHy7V25GHykEzpeL4d.jpg",
+   "videoSrc": "",
+   "yt": "bJQGtSeLPII",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 691,
+   "createdAt": 1798677667798
   },
   {
    "id": "snap_mv_1260649",
@@ -417,8 +575,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2155,
-   "createdAt": 1798666727405
+   "heat": 2218,
+   "createdAt": 1798677607798
   },
   {
    "id": "snap_mv_1339713",
@@ -448,70 +606,8 @@
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 860,
-   "createdAt": 1798666667405
-  },
-  {
-   "id": "snap_mv_1585239",
-   "tmdbId": 1585239,
-   "title": "夜店小子",
-   "en": "Club Kid",
-   "year": 2026,
-   "rating": 7.7,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "一个事业失败的派对发起人被迫照顾一个他此前根本不知道自己有的儿子，人生面临大转折。",
-   "poster": "https://image.tmdb.org/t/p/w500/qqyBaNdquQ7dZAngX50uYBtTElG.jpg",
-   "videoSrc": "",
-   "yt": "guKEdb_iRXw",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 578,
-   "createdAt": 1798666607405
-  },
-  {
-   "id": "snap_mv_1145110",
-   "tmdbId": 1145110,
-   "title": "国王",
-   "en": "किंग",
-   "year": 2026,
-   "rating": 5.7,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "动作",
-    "惊悚"
-   ],
-   "region": "印度",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "导师和弟子踏上了危险的旅程，在压倒性的困难和无情的环境中，将他们的生存技能推到了极限。",
-   "poster": "https://image.tmdb.org/t/p/w500/uRJAI0Lu8Yj225e9OyodzrHK6jw.jpg",
-   "videoSrc": "",
-   "yt": "6AEju7_sZxg",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2001,
-   "createdAt": 1798666547405
+   "heat": 934,
+   "createdAt": 1798677547798
   },
   {
    "id": "snap_mv_1423191",
@@ -542,103 +638,8 @@
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 809,
-   "createdAt": 1798666487405
-  },
-  {
-   "id": "snap_mv_1579433",
-   "tmdbId": 1579433,
-   "title": "跨界任务2",
-   "en": "크로스 2",
-   "year": 2026,
-   "rating": 7.1,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "动作",
-    "喜剧"
-   ],
-   "region": "韩国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "生活看似恢复平静，谁料曾是特工的家庭主夫姜武与身为刑警的爱妻美善又接到一项秘密任务：找回失落的朝鲜王室宝藏。",
-   "poster": "https://image.tmdb.org/t/p/w500/peOB5VutUpyxp8PynTQZ2rd1i3w.jpg",
-   "videoSrc": "",
-   "yt": "aDrr_NnPoAY",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 581,
-   "createdAt": 1798666427405
-  },
-  {
-   "id": "snap_mv_1375441",
-   "tmdbId": 1375441,
-   "title": "黄金时段",
-   "en": "Primetime",
-   "year": 2026,
-   "rating": 6.6,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "惊悚",
-    "剧情",
-    "犯罪"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "聚焦电视主持人克里斯·汉森与他推出的一档真人秀节目“猎捕恋童癖”，该节目利用人员在网络上伪装成未成年人，引诱恋童癖进入摄影棚，并将其逮捕。",
-   "poster": "https://image.tmdb.org/t/p/w500/6rjSYr7NoSWKwzSZbuHogNXgF1O.jpg",
-   "videoSrc": "",
-   "yt": "C0NZa01qTRU",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 421,
-   "createdAt": 1798666367405
-  },
-  {
-   "id": "snap_mv_1400940",
-   "tmdbId": 1400940,
-   "title": "泥面人",
-   "en": "Clayface",
-   "year": 2026,
-   "rating": 7.7,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "恐怖",
-    "惊悚",
-    "科幻"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
-   "poster": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
-   "videoSrc": "",
-   "yt": "f7jlCqdtwdM",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 722,
-   "createdAt": 1798666307405
+   "heat": 836,
+   "createdAt": 1798677487798
   },
   {
    "id": "snap_mv_1620334",
@@ -670,7 +671,7 @@
    "vip": true,
    "status": "published",
    "heat": 3459,
-   "createdAt": 1798666247405
+   "createdAt": 1798677427798
   },
   {
    "id": "snap_mv_771",
@@ -701,7 +702,7 @@
    "vip": true,
    "status": "published",
    "heat": 1614,
-   "createdAt": 1798666187405
+   "createdAt": 1798677367798
   },
   {
    "id": "snap_mv_693134",
@@ -732,7 +733,7 @@
    "vip": true,
    "status": "published",
    "heat": 1475,
-   "createdAt": 1798666127405
+   "createdAt": 1798677307798
   },
   {
    "id": "snap_mv_671",
@@ -763,7 +764,7 @@
    "vip": true,
    "status": "published",
    "heat": 1445,
-   "createdAt": 1798666067405
+   "createdAt": 1798677247798
   },
   {
    "id": "snap_mv_1623160",
@@ -795,7 +796,7 @@
    "vip": true,
    "status": "published",
    "heat": 1443,
-   "createdAt": 1798666007405
+   "createdAt": 1798677187798
   },
   {
    "id": "snap_mv_438631",
@@ -826,7 +827,7 @@
    "vip": false,
    "status": "published",
    "heat": 1128,
-   "createdAt": 1798665947405
+   "createdAt": 1798677127798
   },
   {
    "id": "snap_mv_755898",
@@ -857,7 +858,7 @@
    "vip": false,
    "status": "published",
    "heat": 1095,
-   "createdAt": 1798665887405
+   "createdAt": 1798677067798
   },
   {
    "id": "snap_mv_687163",
@@ -889,7 +890,7 @@
    "vip": false,
    "status": "published",
    "heat": 1059,
-   "createdAt": 1798665827405
+   "createdAt": 1798677007798
   },
   {
    "id": "snap_mv_1322273",
@@ -897,7 +898,7 @@
    "title": "逐星征途",
    "en": "ఆకాశం లో ఒక తార",
    "year": 2026,
-   "rating": 8.2,
+   "rating": 8.1,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -920,7 +921,7 @@
    "vip": false,
    "status": "published",
    "heat": 1054,
-   "createdAt": 1798665767405
+   "createdAt": 1798676947798
   },
   {
    "id": "snap_mv_1318314",
@@ -928,7 +929,7 @@
    "title": "இரண்டு வானம்",
    "en": "இரண்டு வானம்",
    "year": 2026,
-   "rating": 9.8,
+   "rating": 9.7,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -952,7 +953,7 @@
    "vip": false,
    "status": "published",
    "heat": 1002,
-   "createdAt": 1798665707405
+   "createdAt": 1798676887798
   },
   {
    "id": "snap_mv_299536",
@@ -984,7 +985,7 @@
    "vip": false,
    "status": "published",
    "heat": 911,
-   "createdAt": 1798665647405
+   "createdAt": 1798676827798
   },
   {
    "id": "snap_mv_656908",
@@ -1016,7 +1017,7 @@
    "vip": false,
    "status": "published",
    "heat": 878,
-   "createdAt": 1798665587405
+   "createdAt": 1798676767798
   },
   {
    "id": "snap_mv_157336",
@@ -1048,7 +1049,7 @@
    "vip": false,
    "status": "published",
    "heat": 871,
-   "createdAt": 1798665527405
+   "createdAt": 1798676707798
   },
   {
    "id": "snap_mv_27205",
@@ -1080,7 +1081,7 @@
    "vip": false,
    "status": "published",
    "heat": 811,
-   "createdAt": 1798665467405
+   "createdAt": 1798676647798
   },
   {
    "id": "snap_mv_1003598",
@@ -1112,7 +1113,7 @@
    "vip": false,
    "status": "published",
    "heat": 811,
-   "createdAt": 1798665407405
+   "createdAt": 1798676587798
   },
   {
    "id": "snap_mv_872585",
@@ -1144,7 +1145,7 @@
    "vip": false,
    "status": "published",
    "heat": 798,
-   "createdAt": 1798665347405
+   "createdAt": 1798676527798
   },
   {
    "id": "snap_mv_772",
@@ -1176,7 +1177,39 @@
    "vip": false,
    "status": "published",
    "heat": 728,
-   "createdAt": 1798665287405
+   "createdAt": 1798676467798
+  },
+  {
+   "id": "snap_mv_1400940",
+   "tmdbId": 1400940,
+   "title": "泥面人",
+   "en": "Clayface",
+   "year": 2026,
+   "rating": 7.7,
+   "duration": "待补",
+   "kind": "电影",
+   "episodes": 0,
+   "genres": [
+    "恐怖",
+    "惊悚",
+    "科幻"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "好莱坞新星马特·哈根遭犯罪头目毁容后，为恢复容貌接受先进治疗，却意外陷入疯狂，走上复仇之路。改编自DC漫画旗下角色泥面人及相关漫画。",
+   "poster": "https://image.tmdb.org/t/p/w500/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
+   "videoSrc": "",
+   "yt": "f7jlCqdtwdM",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 722,
+   "createdAt": 1798676407798
   },
   {
    "id": "snap_mv_24428",
@@ -1208,7 +1241,7 @@
    "vip": false,
    "status": "published",
    "heat": 711,
-   "createdAt": 1798665227405
+   "createdAt": 1798676347798
   },
   {
    "id": "snap_mv_1480276",
@@ -1240,7 +1273,7 @@
    "vip": false,
    "status": "published",
    "heat": 707,
-   "createdAt": 1798665167405
+   "createdAt": 1798676287798
   },
   {
    "id": "snap_mv_1765072",
@@ -1248,7 +1281,7 @@
    "title": "一切如你所见",
    "en": "You Can See Everything",
    "year": 2026,
-   "rating": 8.2,
+   "rating": 8.3,
    "duration": "待补",
    "kind": "电影",
    "episodes": 0,
@@ -1270,39 +1303,7 @@
    "vip": false,
    "status": "published",
    "heat": 706,
-   "createdAt": 1798665107405
-  },
-  {
-   "id": "snap_mv_791523",
-   "tmdbId": 791523,
-   "title": "荒野丛林",
-   "en": "Wildwood",
-   "year": 2026,
-   "rating": 8.2,
-   "duration": "待补",
-   "kind": "电影",
-   "episodes": 0,
-   "genres": [
-    "动画",
-    "奇幻",
-    "冒险"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "普鲁和同班同学柯蒂斯误入一片禁忌魔法森林，林中遍布魔法生灵、忠心伙伴与强大劲敌。二人踏上一场凶险万分的营救之旅，要从神秘女子亚历山德拉统领的鸦群手中，救出被掳走的婴儿弟弟麦克。",
-   "poster": "https://image.tmdb.org/t/p/w500/akNZ99hHnUHy7V25GHykEzpeL4d.jpg",
-   "videoSrc": "",
-   "yt": "bJQGtSeLPII",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 702,
-   "createdAt": 1798665047405
+   "createdAt": 1798676227798
   },
   {
    "id": "snap_mv_299534",
@@ -1334,7 +1335,7 @@
    "vip": false,
    "status": "published",
    "heat": 695,
-   "createdAt": 1798664987405
+   "createdAt": 1798676167798
   },
   {
    "id": "snap_mv_1286656",
@@ -1365,7 +1366,7 @@
    "vip": false,
    "status": "published",
    "heat": 656,
-   "createdAt": 1798664927405
+   "createdAt": 1798676107798
   },
   {
    "id": "snap_mv_1560520",
@@ -1397,7 +1398,7 @@
    "vip": false,
    "status": "published",
    "heat": 356,
-   "createdAt": 1798664867405
+   "createdAt": 1798676047798
   },
   {
    "id": "snap_mv_980431",
@@ -1429,7 +1430,7 @@
    "vip": false,
    "status": "published",
    "heat": 392,
-   "createdAt": 1798664807405
+   "createdAt": 1798675987798
   },
   {
    "id": "snap_mv_1007757",
@@ -1461,7 +1462,7 @@
    "vip": false,
    "status": "published",
    "heat": 275,
-   "createdAt": 1798664747405
+   "createdAt": 1798675927798
   },
   {
    "id": "snap_mv_1632181",
@@ -1492,7 +1493,7 @@
    "vip": false,
    "status": "published",
    "heat": 100,
-   "createdAt": 1798664687405
+   "createdAt": 1798675867798
   },
   {
    "id": "snap_mv_1311031",
@@ -1524,7 +1525,7 @@
    "vip": false,
    "status": "published",
    "heat": 318,
-   "createdAt": 1798664627405
+   "createdAt": 1798675807798
   },
   {
    "id": "snap_mv_278",
@@ -1555,7 +1556,7 @@
    "vip": false,
    "status": "published",
    "heat": 592,
-   "createdAt": 1798664567405
+   "createdAt": 1798675747798
   },
   {
    "id": "snap_mv_1621552",
@@ -1587,7 +1588,7 @@
    "vip": false,
    "status": "published",
    "heat": 188,
-   "createdAt": 1798664507405
+   "createdAt": 1798675687798
   },
   {
    "id": "snap_mv_238",
@@ -1618,7 +1619,7 @@
    "vip": false,
    "status": "published",
    "heat": 580,
-   "createdAt": 1798664447405
+   "createdAt": 1798675627798
   },
   {
    "id": "snap_mv_389",
@@ -1648,7 +1649,7 @@
    "vip": false,
    "status": "published",
    "heat": 301,
-   "createdAt": 1798664387405
+   "createdAt": 1798675567798
   },
   {
    "id": "snap_mv_240",
@@ -1679,7 +1680,7 @@
    "vip": false,
    "status": "published",
    "heat": 322,
-   "createdAt": 1798664327405
+   "createdAt": 1798675507798
   },
   {
    "id": "snap_mv_424",
@@ -1711,7 +1712,7 @@
    "vip": false,
    "status": "published",
    "heat": 297,
-   "createdAt": 1798664267405
+   "createdAt": 1798675447798
   },
   {
    "id": "snap_mv_1218925",
@@ -1743,7 +1744,7 @@
    "vip": false,
    "status": "published",
    "heat": 253,
-   "createdAt": 1798664207405
+   "createdAt": 1798675387798
   },
   {
    "id": "snap_mv_155",
@@ -1775,7 +1776,7 @@
    "vip": false,
    "status": "published",
    "heat": 600,
-   "createdAt": 1798664147405
+   "createdAt": 1798675327798
   },
   {
    "id": "snap_mv_129",
@@ -1807,7 +1808,7 @@
    "vip": false,
    "status": "published",
    "heat": 467,
-   "createdAt": 1798664087405
+   "createdAt": 1798675267798
   },
   {
    "id": "snap_mv_1232449",
@@ -1838,7 +1839,7 @@
    "vip": false,
    "status": "published",
    "heat": 191,
-   "createdAt": 1798664027405
+   "createdAt": 1798675207798
   },
   {
    "id": "snap_mv_122",
@@ -1870,7 +1871,7 @@
    "vip": false,
    "status": "published",
    "heat": 427,
-   "createdAt": 1798663967405
+   "createdAt": 1798675147798
   },
   {
    "id": "snap_mv_497",
@@ -1902,7 +1903,7 @@
    "vip": false,
    "status": "published",
    "heat": 293,
-   "createdAt": 1798663907405
+   "createdAt": 1798675087798
   },
   {
    "id": "snap_mv_936075",
@@ -1933,7 +1934,7 @@
    "vip": false,
    "status": "published",
    "heat": 489,
-   "createdAt": 1798663847405
+   "createdAt": 1798675027798
   },
   {
    "id": "snap_mv_1630423",
@@ -1965,7 +1966,7 @@
    "vip": false,
    "status": "published",
    "heat": 106,
-   "createdAt": 1798663787405
+   "createdAt": 1798674967798
   },
   {
    "id": "snap_tv_224377",
@@ -1996,7 +1997,37 @@
    "vip": true,
    "status": "published",
    "heat": 6594,
-   "createdAt": 1798663727405
+   "createdAt": 1798674907798
+  },
+  {
+   "id": "snap_tv_337372",
+   "tmdbId": 337372,
+   "title": "埃什夫·泰克",
+   "en": "Eşref Tek",
+   "year": 2026,
+   "rating": 9,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "土耳其",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "2018年，为寻找儿时恋人露雅，埃什夫前往塞浦路斯，并在那里结识卡迪尔。两人将友谊延续至伊斯坦布尔，逐渐卷入当地黑暗的地下犯罪世界。面对势力纷争与复杂的人际关系，埃什夫也由此走上改变命运的道路。",
+   "poster": "https://image.tmdb.org/t/p/w500/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
+   "videoSrc": "",
+   "yt": "McbQb0OTFLI",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 14461,
+   "createdAt": 1798674847798
   },
   {
    "id": "snap_tv_259909",
@@ -2028,68 +2059,7 @@
    "vip": true,
    "status": "published",
    "heat": 1296,
-   "createdAt": 1798663667405
-  },
-  {
-   "id": "snap_tv_337372",
-   "tmdbId": 337372,
-   "title": "埃什夫·泰克",
-   "en": "Eşref Tek",
-   "year": 2026,
-   "rating": 9,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "土耳其",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "2018年，为寻找儿时恋人露雅，埃什夫前往塞浦路斯，并在那里结识卡迪尔。两人将友谊延续至伊斯坦布尔，逐渐卷入当地黑暗的地下犯罪世界。面对势力纷争与复杂的人际关系，埃什夫也由此走上改变命运的道路。",
-   "poster": "https://image.tmdb.org/t/p/w500/A4Hc8XPc6c96OUzCpq5zCSauXTU.jpg",
-   "videoSrc": "",
-   "yt": "McbQb0OTFLI",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 14461,
-   "createdAt": 1798663607405
-  },
-  {
-   "id": "snap_tv_82596",
-   "tmdbId": 82596,
-   "title": "艾米丽在巴黎",
-   "en": "Emily in Paris",
-   "year": 2020,
-   "rating": 7.5,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "芝加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理想工作，她一面拥抱充满挑战的新生活，一面努力兼顾职业、友情和爱情。",
-   "poster": "https://image.tmdb.org/t/p/w500/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg",
-   "videoSrc": "",
-   "yt": "lptctjAT-Mk",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 2058,
-   "createdAt": 1798663547405
+   "createdAt": 1798674787798
   },
   {
    "id": "snap_tv_124364",
@@ -2121,7 +2091,38 @@
    "vip": true,
    "status": "published",
    "heat": 2154,
-   "createdAt": 1798663487405
+   "createdAt": 1798674727798
+  },
+  {
+   "id": "snap_tv_82596",
+   "tmdbId": 82596,
+   "title": "艾米丽在巴黎",
+   "en": "Emily in Paris",
+   "year": 2020,
+   "rating": 7.5,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情",
+    "喜剧"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "芝加哥市场营销主管艾米丽·库珀得到一份在巴黎供职的理想工作，她一面拥抱充满挑战的新生活，一面努力兼顾职业、友情和爱情。",
+   "poster": "https://image.tmdb.org/t/p/w500/2J6vGuR0Ba7b9i2kTNdjPNQ43uj.jpg",
+   "videoSrc": "",
+   "yt": "lptctjAT-Mk",
+   "bili": "",
+   "vip": true,
+   "status": "published",
+   "heat": 2058,
+   "createdAt": 1798674667798
   },
   {
    "id": "snap_tv_296244",
@@ -2153,7 +2154,7 @@
    "vip": false,
    "status": "published",
    "heat": 674,
-   "createdAt": 1798663427405
+   "createdAt": 1798674607798
   },
   {
    "id": "snap_tv_73223",
@@ -2185,70 +2186,7 @@
    "vip": false,
    "status": "published",
    "heat": 530,
-   "createdAt": 1798663367405
-  },
-  {
-   "id": "snap_tv_64840",
-   "tmdbId": 64840,
-   "title": "信号",
-   "en": "시그널",
-   "year": 2016,
-   "rating": 8.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "悬疑",
-    "奇幻"
-   ],
-   "region": "韩国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "一台连接过去与现在的老式无线电，让生活在不同时代的刑警取得联系。他们跨越时空追查陈年悬案，试图揭开真相、改变命运。",
-   "poster": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
-   "videoSrc": "",
-   "yt": "JnX9ctyNrAI",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 580,
-   "createdAt": 1798663307405
-  },
-  {
-   "id": "snap_tv_291507",
-   "tmdbId": 291507,
-   "title": "青春共体",
-   "en": "The Body",
-   "year": 2026,
-   "rating": 8.1,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "悬疑",
-    "剧情"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
-   "poster": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-   "videoSrc": "",
-   "yt": "wl7uj7n7DoY",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 585,
-   "createdAt": 1798663247405
+   "createdAt": 1798674547798
   },
   {
    "id": "snap_tv_254630",
@@ -2280,7 +2218,7 @@
    "vip": false,
    "status": "published",
    "heat": 488,
-   "createdAt": 1798663187405
+   "createdAt": 1798674487798
   },
   {
    "id": "snap_tv_456",
@@ -2311,7 +2249,7 @@
    "vip": true,
    "status": "published",
    "heat": 2290,
-   "createdAt": 1798663127405
+   "createdAt": 1798674427798
   },
   {
    "id": "snap_tv_256726",
@@ -2341,7 +2279,70 @@
    "vip": true,
    "status": "published",
    "heat": 1585,
-   "createdAt": 1798663067405
+   "createdAt": 1798674367798
+  },
+  {
+   "id": "snap_tv_291507",
+   "tmdbId": 291507,
+   "title": "青春共体",
+   "en": "The Body",
+   "year": 2026,
+   "rating": 8.1,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "悬疑",
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
+   "poster": "https://image.tmdb.org/t/p/w500/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
+   "videoSrc": "",
+   "yt": "wl7uj7n7DoY",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 585,
+   "createdAt": 1798674307798
+  },
+  {
+   "id": "snap_tv_64840",
+   "tmdbId": 64840,
+   "title": "信号",
+   "en": "시그널",
+   "year": 2016,
+   "rating": 8.1,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "犯罪",
+    "悬疑",
+    "奇幻"
+   ],
+   "region": "韩国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "一台连接过去与现在的老式无线电，让生活在不同时代的刑警取得联系。他们跨越时空追查陈年悬案，试图揭开真相、改变命运。",
+   "poster": "https://image.tmdb.org/t/p/w500/ch9wtPm9cQBTrR5jcCoc5OvyRUP.jpg",
+   "videoSrc": "",
+   "yt": "JnX9ctyNrAI",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 580,
+   "createdAt": 1798674247798
   },
   {
    "id": "snap_tv_292741",
@@ -2373,7 +2374,68 @@
    "vip": false,
    "status": "published",
    "heat": 695,
-   "createdAt": 1798663007405
+   "createdAt": 1798674187798
+  },
+  {
+   "id": "snap_tv_248830",
+   "tmdbId": 248830,
+   "title": "Stick",
+   "en": "Stick",
+   "year": 2025,
+   "rating": 7.4,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "喜剧",
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
+   "poster": "https://image.tmdb.org/t/p/w500/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
+   "videoSrc": "",
+   "yt": "72oB_zVF_6o",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 447,
+   "createdAt": 1798674127798
+  },
+  {
+   "id": "snap_tv_250307",
+   "tmdbId": 250307,
+   "title": "匹兹堡医护前线",
+   "en": "The Pitt",
+   "year": 2025,
+   "rating": 8.7,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "剧情"
+   ],
+   "region": "美国",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "聚焦匹兹堡创伤医疗中心急诊科的一群医护人员，他们每天在人员短缺、资源紧张和高强度救治中争分夺秒。医生、护士和实习生不仅要面对生死攸关的急救，也要处理各自的压力、创伤与人生困境。",
+   "poster": "https://image.tmdb.org/t/p/w500/dwJBWiGGvB4aEqUPnsFfJvsMugh.jpg",
+   "videoSrc": "",
+   "yt": "ufR_08V38sQ",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 906,
+   "createdAt": 1798674067798
   },
   {
    "id": "snap_tv_84773",
@@ -2404,7 +2466,7 @@
    "vip": false,
    "status": "published",
    "heat": 1062,
-   "createdAt": 1798662947405
+   "createdAt": 1798674007798
   },
   {
    "id": "snap_tv_213375",
@@ -2435,69 +2497,7 @@
    "vip": false,
    "status": "published",
    "heat": 526,
-   "createdAt": 1798662887405
-  },
-  {
-   "id": "snap_tv_250307",
-   "tmdbId": 250307,
-   "title": "匹兹堡医护前线",
-   "en": "The Pitt",
-   "year": 2025,
-   "rating": 8.7,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "聚焦匹兹堡创伤医疗中心急诊科的一群医护人员，他们每天在人员短缺、资源紧张和高强度救治中争分夺秒。医生、护士和实习生不仅要面对生死攸关的急救，也要处理各自的压力、创伤与人生困境。",
-   "poster": "https://image.tmdb.org/t/p/w500/dwJBWiGGvB4aEqUPnsFfJvsMugh.jpg",
-   "videoSrc": "",
-   "yt": "ufR_08V38sQ",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 906,
-   "createdAt": 1798662827405
-  },
-  {
-   "id": "snap_tv_153312",
-   "tmdbId": 153312,
-   "title": "塔尔萨之王",
-   "en": "Tulsa King",
-   "year": 2022,
-   "rating": 8.3,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "犯罪",
-    "剧情",
-    "喜剧"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
-   "poster": "https://image.tmdb.org/t/p/w500/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
-   "videoSrc": "",
-   "yt": "aaQSScwZPbA",
-   "bili": "",
-   "vip": true,
-   "status": "published",
-   "heat": 1731,
-   "createdAt": 1798662767405
+   "createdAt": 1798673947798
   },
   {
    "id": "snap_tv_224021",
@@ -2529,53 +2529,21 @@
    "vip": false,
    "status": "published",
    "heat": 368,
-   "createdAt": 1798662707405
+   "createdAt": 1798673887798
   },
   {
-   "id": "snap_tv_224372",
-   "tmdbId": 224372,
-   "title": "七王国的骑士",
-   "en": "A Knight of the Seven Kingdoms",
-   "year": 2026,
-   "rating": 8.4,
-   "duration": "剧集",
-   "kind": "剧集",
-   "episodes": 0,
-   "genres": [
-    "剧情",
-    "奇幻",
-    "动作"
-   ],
-   "region": "美国",
-   "director": "—",
-   "cast": [],
-   "tags": [
-    "TMDB"
-   ],
-   "badge": "",
-   "desc": "在疯王被推翻的一百年前，维斯特洛大陆上，一位年轻、天真却勇敢的骑士邓肯爵士，与他身材矮小的侍从伊戈踏上冒险旅程。这对搭档将面对强敌、命运与各种危险挑战。改编自乔治·R·R·马丁的同名小说集。",
-   "poster": "https://image.tmdb.org/t/p/w500/iCSojpvw1i8gLa3f18bonavB4aJ.jpg",
-   "videoSrc": "",
-   "yt": "sItUCKJQLTU",
-   "bili": "",
-   "vip": false,
-   "status": "published",
-   "heat": 379,
-   "createdAt": 1798662647405
-  },
-  {
-   "id": "snap_tv_248830",
-   "tmdbId": 248830,
-   "title": "Stick",
-   "en": "Stick",
-   "year": 2025,
-   "rating": 7.4,
+   "id": "snap_tv_130853",
+   "tmdbId": 130853,
+   "title": "坏猴子",
+   "en": "Bad Monkey",
+   "year": 2024,
+   "rating": 7.2,
    "duration": "剧集",
    "kind": "剧集",
    "episodes": 0,
    "genres": [
     "喜剧",
-    "剧情"
+    "犯罪"
    ],
    "region": "美国",
    "director": "—",
@@ -2584,15 +2552,47 @@
     "TMDB"
    ],
    "badge": "",
-   "desc": "前职业高尔夫球手普莱斯·卡希尔在职业生涯受挫、婚姻破裂后，决定培养一名天赋出众却问题缠身的17岁少年桑提。在高尔夫球场内外，两人逐渐建立起特殊的关系，也各自寻找人生的新方向。",
-   "poster": "https://image.tmdb.org/t/p/w500/mmYoSZ23E3KcBaRpYkdSO6DRgTw.jpg",
+   "desc": "佛罗里达州前警探安德鲁·扬西因一条被游客发现的人类断臂，意外卷入一桩谋杀案。随着调查深入，他逐渐揭开当地贪腐、贪婪与环境破坏交织的黑暗秘密。",
+   "poster": "https://image.tmdb.org/t/p/w500/hE0F8gAafaNWadntvcnkWFt6SFj.jpg",
    "videoSrc": "",
-   "yt": "72oB_zVF_6o",
+   "yt": "RokJ4M2UjNc",
    "bili": "",
    "vip": false,
    "status": "published",
-   "heat": 447,
-   "createdAt": 1798662587405
+   "heat": 1193,
+   "createdAt": 1798673827798
+  },
+  {
+   "id": "snap_tv_30984",
+   "tmdbId": 30984,
+   "title": "死神",
+   "en": "BLEACH",
+   "year": 2004,
+   "rating": 8.3,
+   "duration": "剧集",
+   "kind": "剧集",
+   "episodes": 0,
+   "genres": [
+    "动作",
+    "动画",
+    "奇幻"
+   ],
+   "region": "日本",
+   "director": "—",
+   "cast": [],
+   "tags": [
+    "TMDB"
+   ],
+   "badge": "",
+   "desc": "高中生黑崎一护意外获得死神之力，从此卷入现世、尸魂界与虚圈之间的纷争。在守护同伴的战斗中，他逐渐揭开自己的身世，并迎来决定三界命运的最终决战。",
+   "poster": "https://image.tmdb.org/t/p/w500/uZM8PIaimoRxQ3vYqzpZOifGE6Y.jpg",
+   "videoSrc": "",
+   "yt": "0c4IoCA5fY0",
+   "bili": "",
+   "vip": false,
+   "status": "published",
+   "heat": 895,
+   "createdAt": 1798673767798
   },
   {
    "id": "snap_tv_65733",
@@ -2623,8 +2623,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 6815,
-   "createdAt": 1798662527405
+   "heat": 6362,
+   "createdAt": 1798673707798
   },
   {
    "id": "snap_tv_57775",
@@ -2654,8 +2654,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 5868,
-   "createdAt": 1798662467405
+   "heat": 5097,
+   "createdAt": 1798673647798
   },
   {
    "id": "snap_tv_153485",
@@ -2686,8 +2686,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 5078,
-   "createdAt": 1798662407405
+   "heat": 6410,
+   "createdAt": 1798673587798
   },
   {
    "id": "snap_tv_33238",
@@ -2716,8 +2716,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 4507,
-   "createdAt": 1798662347405
+   "heat": 4260,
+   "createdAt": 1798673527798
   },
   {
    "id": "snap_tv_34860",
@@ -2748,8 +2748,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 4118,
-   "createdAt": 1798662287405
+   "heat": 4878,
+   "createdAt": 1798673467798
   },
   {
    "id": "snap_tv_2661",
@@ -2780,8 +2780,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 4095,
-   "createdAt": 1798662227405
+   "heat": 4489,
+   "createdAt": 1798673407798
   },
   {
    "id": "snap_tv_91759",
@@ -2812,8 +2812,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 3860,
-   "createdAt": 1798662167405
+   "heat": 3038,
+   "createdAt": 1798673347798
   },
   {
    "id": "snap_tv_30623",
@@ -2843,8 +2843,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 3848,
-   "createdAt": 1798662107405
+   "heat": 3239,
+   "createdAt": 1798673287798
   },
   {
    "id": "snap_tv_15844",
@@ -2874,8 +2874,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 3445,
-   "createdAt": 1798662047405
+   "heat": 2940,
+   "createdAt": 1798673227798
   },
   {
    "id": "snap_tv_18495",
@@ -2905,8 +2905,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 3396,
-   "createdAt": 1798661987405
+   "heat": 3832,
+   "createdAt": 1798673167798
   },
   {
    "id": "snap_tv_5092",
@@ -2935,8 +2935,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 3292,
-   "createdAt": 1798661927405
+   "heat": 3909,
+   "createdAt": 1798673107798
   },
   {
    "id": "snap_tv_9537",
@@ -2966,8 +2966,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 3217,
-   "createdAt": 1798661867405
+   "heat": 4161,
+   "createdAt": 1798673047798
   },
   {
    "id": "snap_tv_130990",
@@ -2996,8 +2996,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 3197,
-   "createdAt": 1798661807405
+   "heat": 2359,
+   "createdAt": 1798672987798
   },
   {
    "id": "snap_tv_60572",
@@ -3028,8 +3028,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 3093,
-   "createdAt": 1798661747405
+   "heat": 3511,
+   "createdAt": 1798672927798
   },
   {
    "id": "snap_tv_2734",
@@ -3060,8 +3060,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2943,
-   "createdAt": 1798661687405
+   "heat": 2887,
+   "createdAt": 1798672867798
   },
   {
    "id": "snap_tv_15226",
@@ -3092,8 +3092,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2863,
-   "createdAt": 1798661627405
+   "heat": 2609,
+   "createdAt": 1798672807798
   },
   {
    "id": "snap_tv_72974",
@@ -3122,8 +3122,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2848,
-   "createdAt": 1798661567405
+   "heat": 3009,
+   "createdAt": 1798672747798
   },
   {
    "id": "snap_tv_65270",
@@ -3152,8 +3152,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2773,
-   "createdAt": 1798661507405
+   "heat": 2625,
+   "createdAt": 1798672687798
   },
   {
    "id": "snap_tv_549",
@@ -3184,7 +3184,7 @@
    "vip": true,
    "status": "published",
    "heat": 2691,
-   "createdAt": 1798661447405
+   "createdAt": 1798672627798
   },
   {
    "id": "snap_tv_57911",
@@ -3216,7 +3216,7 @@
    "vip": true,
    "status": "published",
    "heat": 2568,
-   "createdAt": 1798661387405
+   "createdAt": 1798672567798
   },
   {
    "id": "snap_tv_67384",
@@ -3247,7 +3247,7 @@
    "vip": true,
    "status": "published",
    "heat": 2567,
-   "createdAt": 1798661327405
+   "createdAt": 1798672507798
   },
   {
    "id": "snap_tv_107113",
@@ -3279,7 +3279,7 @@
    "vip": true,
    "status": "published",
    "heat": 2562,
-   "createdAt": 1798661267405
+   "createdAt": 1798672447798
   },
   {
    "id": "snap_tv_30983",
@@ -3311,7 +3311,7 @@
    "vip": true,
    "status": "published",
    "heat": 2522,
-   "createdAt": 1798661207405
+   "createdAt": 1798672387798
   },
   {
    "id": "snap_tv_79744",
@@ -3343,7 +3343,7 @@
    "vip": true,
    "status": "published",
    "heat": 2518,
-   "createdAt": 1798661147405
+   "createdAt": 1798672327798
   },
   {
    "id": "snap_tv_4614",
@@ -3375,7 +3375,7 @@
    "vip": true,
    "status": "published",
    "heat": 2498,
-   "createdAt": 1798661087405
+   "createdAt": 1798672267798
   },
   {
    "id": "snap_tv_94722",
@@ -3405,7 +3405,7 @@
    "vip": true,
    "status": "published",
    "heat": 2487,
-   "createdAt": 1798661027405
+   "createdAt": 1798672207798
   },
   {
    "id": "snap_tv_228091",
@@ -3437,7 +3437,7 @@
    "vip": true,
    "status": "published",
    "heat": 2476,
-   "createdAt": 1798660967405
+   "createdAt": 1798672147798
   },
   {
    "id": "snap_tv_5920",
@@ -3469,7 +3469,7 @@
    "vip": true,
    "status": "published",
    "heat": 2453,
-   "createdAt": 1798660907405
+   "createdAt": 1798672087798
   },
   {
    "id": "snap_tv_1434",
@@ -3500,7 +3500,7 @@
    "vip": true,
    "status": "published",
    "heat": 2370,
-   "createdAt": 1798660847405
+   "createdAt": 1798672027798
   },
   {
    "id": "snap_tv_65282",
@@ -3530,7 +3530,7 @@
    "vip": true,
    "status": "published",
    "heat": 2369,
-   "createdAt": 1798660787405
+   "createdAt": 1798671967798
   },
   {
    "id": "snap_tv_1416",
@@ -3560,7 +3560,7 @@
    "vip": true,
    "status": "published",
    "heat": 2281,
-   "createdAt": 1798660727405
+   "createdAt": 1798671907798
   },
   {
    "id": "snap_tv_37606",
@@ -3592,7 +3592,7 @@
    "vip": true,
    "status": "published",
    "heat": 2256,
-   "createdAt": 1798660667405
+   "createdAt": 1798671847798
   },
   {
    "id": "snap_tv_84791",
@@ -3624,7 +3624,7 @@
    "vip": true,
    "status": "published",
    "heat": 2244,
-   "createdAt": 1798660607405
+   "createdAt": 1798671787798
   },
   {
    "id": "snap_tv_52910",
@@ -3654,7 +3654,7 @@
    "vip": true,
    "status": "published",
    "heat": 2232,
-   "createdAt": 1798660547405
+   "createdAt": 1798671727798
   },
   {
    "id": "snap_tv_764",
@@ -3686,7 +3686,7 @@
    "vip": true,
    "status": "published",
    "heat": 2178,
-   "createdAt": 1798660487405
+   "createdAt": 1798671667798
   },
   {
    "id": "snap_tv_4057",
@@ -3718,7 +3718,7 @@
    "vip": true,
    "status": "published",
    "heat": 2162,
-   "createdAt": 1798660427405
+   "createdAt": 1798671607798
   },
   {
    "id": "snap_tv_72896",
@@ -3748,7 +3748,7 @@
    "vip": true,
    "status": "published",
    "heat": 2158,
-   "createdAt": 1798660367405
+   "createdAt": 1798671547798
   },
   {
    "id": "snap_tv_11890",
@@ -3777,8 +3777,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2102,
-   "createdAt": 1798660307405
+   "heat": 1661,
+   "createdAt": 1798671487798
   },
   {
    "id": "snap_tv_154770",
@@ -3807,8 +3807,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2081,
-   "createdAt": 1798660247405
+   "heat": 2012,
+   "createdAt": 1798671427798
   },
   {
    "id": "snap_tv_70672",
@@ -3837,8 +3837,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 2045,
-   "createdAt": 1798660187405
+   "heat": 2171,
+   "createdAt": 1798671367798
   },
   {
    "id": "snap_tv_40663",
@@ -3869,8 +3869,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1986,
-   "createdAt": 1798660127405
+   "heat": 2125,
+   "createdAt": 1798671307798
   },
   {
    "id": "snap_tv_22980",
@@ -3899,8 +3899,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1978,
-   "createdAt": 1798660067405
+   "heat": 1797,
+   "createdAt": 1798671247798
   },
   {
    "id": "snap_tv_78648",
@@ -3929,8 +3929,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1771,
-   "createdAt": 1798660007405
+   "heat": 1924,
+   "createdAt": 1798671187798
   },
   {
    "id": "snap_tv_2224",
@@ -3959,8 +3959,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1625,
-   "createdAt": 1798659947405
+   "heat": 1487,
+   "createdAt": 1798671127798
   },
   {
    "id": "snap_tv_91121",
@@ -3989,8 +3989,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1620,
-   "createdAt": 1798659887405
+   "heat": 1769,
+   "createdAt": 1798671067798
   },
   {
    "id": "snap_tv_72879",
@@ -4020,8 +4020,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1603,
-   "createdAt": 1798659827405
+   "heat": 1252,
+   "createdAt": 1798671007798
   },
   {
    "id": "snap_tv_61818",
@@ -4050,8 +4050,8 @@
    "bili": "",
    "vip": true,
    "status": "published",
-   "heat": 1599,
-   "createdAt": 1798659767405
+   "heat": 1489,
+   "createdAt": 1798670947798
   },
   {
    "id": "snap_tv_312359",
@@ -4083,7 +4083,7 @@
    "vip": false,
    "status": "published",
    "heat": 390,
-   "createdAt": 1798659707405
+   "createdAt": 1798670887798
   }
  ]
 }
